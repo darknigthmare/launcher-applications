@@ -1,16 +1,16 @@
 # Mon Launcher
 
-Version du dépôt **1.18.0** · **158 fiches, dont 145 jeux** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
+Version du dépôt **1.18.0** · **160 fiches, dont 147 jeux** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
 
-## Version 1.18 — Hébergements des jeux (13 novembre 2026)
+## Version 1.18 — Jeux Vercel reliés (16 novembre 2026)
 
-Les cinq projets Vercel sont créés et liés à leurs dépôts. **DIVA PULSE**, **Dernière Ligne** et **Massilia Cyberpunk 0.78** disposent de productions publiques contrôlées : fichiers et empreintes source, parcours natifs dans Chromium, musique ou combat et déplacement réel selon le jeu. Les adresses et les preuves sont suivies dans le [rapport de déploiement](docs/WEB_GAME_DEPLOYMENTS_2026-11-13.md).
+**Angel of the Dead** et **ORDRE DE CENDRE — ImperiumMarch** rejoignent le catalogue. Les cinq jeux auparavant distribués localement disposent maintenant d’un lien Vercel public vérifié : DIVA PULSE, Dernière Ligne, Fallout Mistral, Parallaxe et Massilia Cyberpunk. La fiche historique de Ragtime Rumble retrouve son édition originale, distincte de Complete Tour.
 
-Les sources d’hébergement complet de **Fallout Mistral** et de **Parallaxe** sont préparées séparément. Fallout conserve ses données cartographiques ; Parallaxe dispose d’un stockage de salons durable isolé, avec contrôle de révision atomique. **Le quota Hobby Vercel de 100 déploiements par jour bloque leurs nouvelles publications**, ainsi que la nouvelle publication du launcher. La production du launcher reste donc en **1.17** tant que ce quota n’est pas rétabli. Aucun forfait payant n’est activé.
+Le contrôle rapproche **169 projets existants et 853 alias**, puis le nouveau projet Angel, avec les fiches du launcher. Les huit destinations ajoutées ou corrigées correspondent à un déploiement de production READY, au bon dépôt et à une réponse HTTP200 identifiée. Les sites non ludiques, laboratoires et doubles publications restent distingués des jeux.
 
-Cette PR prépare les liens web : **Jouer** pour les productions vérifiées ; **Publication en attente** désactivé pour celles qui ne le sont pas. Les anciens liens GitHub enregistrés sont migrés. Les 27 illustrations acceptées, 118 textes diégétiques, galeries natives, favoris et personnalisations sont conservés. Les versions de captures historiques restent distinctes des nouvelles versions hébergées. Cache PWA **shell v34 / médias v5**. [Note de livraison 1.18](docs/RELEASE_1.18.0_2026-11-13.md).
+Les 158 fiches antérieures, leurs médias et leurs preuves de capture restent conservés. Les deux nouveaux jeux ont un bouton Jouer actif et une mention Visuels à venir, sans fausse capture. La migration met à jour les anciennes adresses en gardant les favoris et les noms personnalisés. Cache PWA v34.
 
----
+Voir la [preuve des raccordements](docs/link-proof/vercel-catalogue-2026-11-16.json) et le [bilan de version](docs/RELEASE_1.18.0_2026-11-16.md).
 
 ## Version 1.17 — Illustrations et récits des jeux (13 novembre 2026)
 

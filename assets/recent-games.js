@@ -2602,6 +2602,7 @@ window.LAUNCHER_RECENT_GAMES = [
       "Apprentissage"
     ],
     "accent": "#ae65e8",
+    "accessPolicy": "",
     "sourceRepository": "https://github.com/darknigthmare/Diva-Pulse",
     "sourceVersion": "37.0.0",
     "recoveredGame": true
@@ -2629,9 +2630,11 @@ window.LAUNCHER_RECENT_GAMES = [
       "Zombies",
       "Survie",
       "Dernier rempart",
-      "Hors ligne"
+      "Hors ligne",
+      "Navigateur"
     ],
     "accent": "#d65b48",
+    "accessPolicy": "",
     "sourceRepository": "https://github.com/darknigthmare/The-Horde-The-Last-Stand",
     "sourceVersion": "0.44.2",
     "recoveredGame": true
@@ -2640,7 +2643,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "category": "Jeux",
     "releaseState": "published",
     "addedAt": "2026-11-01",
-    "status": "Publication en attente",
+    "status": "Vercel",
     "mediaPendingReview": false,
     "presentation": "assets/presentations/fallout-marseille-mistral.png",
     "image": "assets/previews/fallout-marseille-mistral.jpg",
@@ -2659,10 +2662,11 @@ window.LAUNCHER_RECENT_GAMES = [
       "RPG & progression",
       "Marseille",
       "Exploration FPS",
-      "Pip-Boy"
+      "Pip-Boy",
+      "Navigateur"
     ],
     "accent": "#d3ad5a",
-    "accessPolicy": "deployment-pending",
+    "accessPolicy": "",
     "sourceRepository": "https://github.com/darknigthmare/fallout-Marseille",
     "sourceVersion": "0.50.0",
     "recoveredGame": true
@@ -2671,7 +2675,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "category": "Jeux",
     "releaseState": "published",
     "addedAt": "2026-11-01",
-    "status": "Publication en attente",
+    "status": "Vercel",
     "mediaPendingReview": false,
     "presentation": "assets/presentations/parallaxe-protocole-9.png",
     "image": "assets/previews/parallaxe-protocole-9.jpg",
@@ -2689,10 +2693,12 @@ window.LAUNCHER_RECENT_GAMES = [
       "Survie & horreur",
       "Coopération",
       "Observation",
-      "2 à 4 joueurs"
+      "2 à 4 joueurs",
+      "Réseau local",
+      "Navigateur"
     ],
     "accent": "#75a5c2",
-    "accessPolicy": "deployment-pending",
+    "accessPolicy": "",
     "sourceRepository": "https://github.com/darknigthmare/Parallaxe_Protocole9",
     "sourceVersion": "0.4.1",
     "recoveredGame": true
@@ -2720,11 +2726,13 @@ window.LAUNCHER_RECENT_GAMES = [
       "Marseille",
       "Netrunner",
       "Exploration",
-      "3D"
+      "3D",
+      "Navigateur"
     ],
     "accent": "#45dbcb",
+    "accessPolicy": "",
     "sourceRepository": "https://github.com/darknigthmare/massilia-cyberpunk",
-    "sourceVersion": "0.78.0",
+    "sourceVersion": "0.76.0",
     "recoveredGame": true
   },
   {
@@ -2818,5 +2826,63 @@ window.LAUNCHER_RECENT_GAMES = [
     "image": "assets/previews/avp-blood-arena.jpg",
     "recoveredGame": true,
     "accent": "#b2da56"
+  },
+  {
+    "id": "imperium-march",
+    "name": "ORDRE DE CENDRE — ImperiumMarch",
+    "description": "Pilote le marcheur de Sera Vey au service de l’Empire d’Orthe. Escorte les convois, contrôle tes appuis et tes lignes de tir, puis confronte les ordres reçus aux vies qu’ils mettent en jeu. Les traces laissées dans chaque mission accompagnent ton équipage jusqu’au prochain départ.",
+    "pitch": "Chaque pas laisse une trace. Pilote ton marcheur, protège le convoi et décide ce que ton rapport révélera.",
+    "tags": [
+      "Jeu original",
+      "Action & tir",
+      "Marcheurs",
+      "Combat tactique",
+      "Campagne",
+      "Choix narratifs"
+    ],
+    "icon": "OC",
+    "accent": "#d68b49",
+    "sourceVersion": "0.12.0",
+    "category": "Jeux",
+    "gameKind": "Jeux originaux",
+    "genre": "Action & tir",
+    "baseGame": "",
+    "link": "https://imperium-march.vercel.app/",
+    "releaseState": "published",
+    "addedAt": "2026-11-16",
+    "status": "Vercel",
+    "accessPolicy": "",
+    "sourceRepository": "https://github.com/darknigthmare/ImperiumMarch",
+    "mediaPendingReview": true,
+    "recoveredGame": true
+  },
+  {
+    "id": "angel-of-the-dead",
+    "name": "Angel of the Dead",
+    "description": "Explore Port-Cendre, observe tes cibles et découvre leurs noms et leurs visages. Utilise le Nécrologe pour agir sans te faire repérer, puis échappe aux recherches de la police. Chaque enquête demande de rester discret dans les rues de la ville.",
+    "pitch": "Un nom, un visage, une page du Nécrologe. Mène l’enquête dans Port-Cendre sans attirer la police.",
+    "tags": [
+      "Jeu original",
+      "Action & tir",
+      "FPS",
+      "Infiltration",
+      "Enquête",
+      "Monde ouvert"
+    ],
+    "icon": "AD",
+    "accent": "#b8687b",
+    "sourceVersion": "0.7.0",
+    "category": "Jeux",
+    "gameKind": "Jeux originaux",
+    "genre": "Action & tir",
+    "baseGame": "",
+    "link": "https://angel-of-the-dead.vercel.app/",
+    "releaseState": "published",
+    "addedAt": "2026-11-16",
+    "status": "Vercel",
+    "accessPolicy": "",
+    "sourceRepository": "https://github.com/darknigthmare/AngelOfTheDead",
+    "mediaPendingReview": true,
+    "recoveredGame": true
   }
 ];

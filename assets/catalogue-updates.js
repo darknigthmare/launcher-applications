@@ -1,22 +1,25 @@
 window.LAUNCHER_RELEASES = [
-{
-  "version": "1.18.0",
-  "date": "2026-11-13",
-  "title": "Nouveaux hébergements des jeux",
-  "highlights": [
-    "DIVA PULSE et Dernière Ligne ouvrent maintenant leur version web publique avec Jouer. Les anciens liens de fichiers enregistrés dans le navigateur sont remplacés en conservant les favoris et les noms personnalisés.",
-    "Massilia Cyberpunk dispose de sa version web 0.78 et de ses 168 cellules cartographiques fournies. Les illustrations et captures du catalogue restent conservées.",
-    "Les cinq projets de jeu sont créés. Fallout Mistral et Parallaxe restent en publication en attente tant que leur nouvelle version web complète ne peut pas être vérifiée.",
-    "Le catalogue distingue les jeux disponibles des publications en attente et conserve les sources, les versions des captures et les preuves des déploiements. Cache PWA shell v34 / médias v5."
-  ],
-  "appIds": [
-    "diva-pulse",
-    "derniere-ligne-zero-repli",
-    "massilia-cyberpunk",
-    "fallout-marseille-mistral",
-    "parallaxe-protocole-9"
-  ]
-},
+  {
+    "version": "1.18.0",
+    "date": "2026-11-16",
+    "title": "Tous les jeux publiés à portée de clic",
+    "highlights": [
+      "Angel of the Dead et ORDRE DE CENDRE rejoignent le catalogue : 160 fiches dont 147 jeux.",
+      "DIVA PULSE, Dernière Ligne, Fallout Mistral, Parallaxe et Massilia Cyberpunk s’ouvrent maintenant sur leur version Vercel vérifiée.",
+      "Ragtime Rumble retrouve l’adresse de son édition originale ; Complete Tour conserve sa fiche et son accès distincts.",
+      "Les favoris, personnalisations et galeries existantes sont conservés. Les deux nouvelles fiches annoncent leurs visuels à venir."
+    ],
+    "appIds": [
+      "imperium-march",
+      "diva-pulse",
+      "derniere-ligne-zero-repli",
+      "fallout-marseille-mistral",
+      "parallaxe-protocole-9",
+      "massilia-cyberpunk",
+      "angel-of-the-dead",
+      "ragtime-rumble"
+    ]
+  },
   {
     "version": "1.17.0",
     "date": "2026-11-13",
