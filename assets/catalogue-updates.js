@@ -1,5 +1,29 @@
 window.LAUNCHER_RELEASES = [
   {
+    "version": "1.19.0",
+    "date": "2026-12-01",
+    "title": "Les jeux et leurs univers dès l’accueil",
+    "highlights": [
+      "Douze jeux et prototypes rejoignent le catalogue. Chaque édition indique son mode de lancement.",
+      "Combine genre, univers, collection et recherche. Le rayon Combat & versus rassemble les jeux de duel.",
+      "Les couvertures renouvelées présentent les écrans, personnages et décors des projets."
+    ],
+    "appIds": [
+      "gear-of-wars-combats",
+      "halo-combats",
+      "the-tower-descent",
+      "the-eyes",
+      "aliens-survivor",
+      "death-stranding-2d",
+      "infernal-versus",
+      "cqc-versus-legacy",
+      "matrix-protocole-de-combat",
+      "arenes-immunitaires",
+      "resonance-boss-battle",
+      "stargate-chevron"
+    ]
+  },
+  {
     "version": "1.18.0",
     "date": "2026-11-16",
     "title": "Tous les jeux publiés à portée de clic",

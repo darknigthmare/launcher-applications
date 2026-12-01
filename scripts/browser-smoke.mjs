@@ -30,7 +30,7 @@ async function selectMedia(id,label){
  return browser.evaluate(`(()=>{selectApp(${JSON.stringify(id)});const a=apps.find(a=>a.id===${JSON.stringify(id)});const index=mediaTargets(a).findIndex(t=>t.label===${JSON.stringify(label)});if(index<0)throw Error('Missing media '+${JSON.stringify(label)});document.querySelector('.media-dot[data-detail-media="'+index+'"]').click();return index;})()`);
 }
 try {
- await browser.waitFor("typeof apps !== 'undefined' && illustrationsLoaded && apps.find(a=>a.id==='resident-evil-bow-protocol')?.captureType==='real-module-ui'");
+ await browser.waitFor("typeof apps !== 'undefined' && illustrationsLoaded && nativeCoversLoaded && apps.find(a=>a.id==='resident-evil-bow-protocol')?.captureType==='real-module-ui'");
  await verify(`apps.every(a=>a.illustration===(${JSON.stringify(approvedIllustrations)}[a.id] ? new URL(${JSON.stringify(approvedIllustrations)}[a.id],document.baseURI).href : ''))`,'Only reviewed illustrations become official covers');
  await browser.waitFor(`(async()=>Boolean(navigator.serviceWorker.controller) && (await caches.keys()).includes(${JSON.stringify(expectedShellCache)}))()`,30000);
  await verify(`(async()=>{const c=await caches.open(${JSON.stringify(expectedShellCache)});return !!(await c.match('/assets/app-gallery.json')) && !!(await c.match('/assets/recent-games.js'));})()`,'Updated PWA shell caches current catalogue and gallery');
@@ -45,21 +45,27 @@ try {
  await verify("(()=>{const links=[...document.querySelectorAll('#details a[data-launch-app=\"parallaxe-protocole-9\"]')];const address=links.find(a=>a.textContent.trim()==='https://parallaxe-protocole-9.vercel.app/');return !!address && address.href==='https://parallaxe-protocole-9.vercel.app/' && address.target==='_blank' && address.relList.contains('noopener') && address.relList.contains('noreferrer') && document.getElementById('details').textContent.includes('Adresse Vercel');})()",'Parallaxe details show the explicit safe production address as well as Play');
  for(const id of ['imperium-march','angel-of-the-dead']){
   await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
-  await verify(`(()=>{const a=apps.find(a=>a.id===${JSON.stringify(id)});return a.mediaPendingReview && !a.image && !a.presentation && !a.illustration && document.querySelector('.detail-media-label').textContent==='Visuels à venir';})()`,'New game stays playable without invented media: '+id);
+  await verify(`(()=>{const a=apps.find(a=>a.id===${JSON.stringify(id)});const cover=nativeCovers.get(a.id);return cover && mediaTargets(a)[0].url===cover.url && document.querySelector('.detail-media-label').textContent===cover.label;})()`,'Reviewed source cover appears on a game with a pending gallery: '+id);
  }
+ for (const id of ['the-eyes','gear-of-wars-combats','aliens-survivor']) {
+  await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
+  await verify(`(()=>{const a=apps.find(app=>app.id===${JSON.stringify(id)});const link=document.querySelector('#details a.primary-button');return link?.href===a.link && link.textContent.startsWith('Télécharger') && document.querySelector('#details').textContent.includes(a.launchInstructions)})()`, 'Confirmed local archive with instructions: '+id);
+ }
+ await browser.evaluate("selectApp('stargate-chevron')");
+ await verify("!!document.querySelector('#details button.primary-button:disabled') && !document.querySelector('#details a.primary-button')",'Undistributed game does not expose a launch URL');
  await browser.evaluate("localStorage.setItem(storeKey,JSON.stringify([{id:'diva-pulse',name:'Ma bibliothèque de rythme',link:'https://github.com/darknigthmare/Diva-Pulse',accessPolicy:'local-download',status:'GitHub · téléchargement local'},{id:'ragtime-rumble',name:'Ragtime Rumble — Complete Tour',link:'https://ragtime-rumble-complete-tour.vercel.app'}]));localStorage.setItem(favoriteKey,JSON.stringify(['diva-pulse','ragtime-rumble']))");
  await browser.call('Page.reload',{ignoreCache:true});
- await browser.waitFor("typeof apps!=='undefined' && illustrationsLoaded && apps.length===160");
+ await browser.waitFor("typeof apps!=='undefined' && illustrationsLoaded && apps.length===starterApps.length && nativeCoversLoaded");
  await browser.evaluate("selectApp('diva-pulse')");
  await verify("apps.find(a=>a.id==='diva-pulse').name==='Ma bibliothèque de rythme' && favorites.has('diva-pulse') && !apps.find(a=>a.id==='diva-pulse').accessPolicy && document.querySelector('#details a.primary-button')?.href==='https://diva-pulse.vercel.app/'",'Old local-only saved card gains public play and preserves custom name and favorite');
  await verify("apps.find(a=>a.id==='ragtime-rumble').name==='Ragtime Rumble — Édition originale' && apps.find(a=>a.id==='ragtime-rumble').link==='https://ragtime-rumble.vercel.app/' && apps.find(a=>a.id==='ragtime-rumble-complete-tour').link!==apps.find(a=>a.id==='ragtime-rumble').link && favorites.has('ragtime-rumble')",'Former official Ragtime label and URL migrate without merging distinct editions');
  await browser.evaluate("localStorage.setItem(storeKey,JSON.stringify([{id:'ragtime-rumble',name:'Mon boss musical'}]))");
  await browser.call('Page.reload',{ignoreCache:true});
- await browser.waitFor("typeof apps!=='undefined' && illustrationsLoaded && apps.length===160");
+ await browser.waitFor("typeof apps!=='undefined' && illustrationsLoaded && apps.length===starterApps.length && nativeCoversLoaded");
  await verify("apps.find(a=>a.id==='ragtime-rumble').name==='Mon boss musical'",'Ragtime custom name survives edition correction');
  await browser.evaluate("localStorage.clear()");
  await browser.call('Page.reload',{ignoreCache:true});
- await browser.waitFor("typeof apps!=='undefined' && illustrationsLoaded && apps.length===160");
+ await browser.waitFor("typeof apps!=='undefined' && illustrationsLoaded && apps.length===starterApps.length && nativeCoversLoaded");
  await verify("!adminMode && apps.every(a=>!a.previousPresentation && !a.previousPreview && !a.previousScreenshots.length)",'Public galleries omit historical archives');
  await selectMedia('resident-evil-bow-protocol','Écran titre réel du jeu');
  await verify("document.querySelector('.detail-media-label').textContent==='Écran titre réel du jeu' && !document.getElementById('details').textContent.includes('Codec, Side Ops')",'BOW native title and captions match game');

@@ -1559,13 +1559,13 @@ window.LAUNCHER_RECENT_GAMES = [
     "name": "MEME BATTLE — Internet Legends",
     "category": "Jeux",
     "gameKind": "Fan games",
-    "genre": "Action & tir",
+    "genre": "Combat & versus",
     "baseGame": "Mèmes historiques d’Internet",
     "description": "Trollface, Nyan Cat, Doge et les autres légendes du Web se retrouvent dans l'arène. Enchaîne attaques, garde et combos, charge ta viralité et déclenche le super de ton combattant. Affronte les rivaux de l'Arcade ou défie un autre joueur en duel local.",
     "pitch": "Charge ta viralité, trouve l'ouverture et impose ton mème dans l'arène.",
     "tags": [
       "Fan game",
-      "Action & tir",
+      "Combat & versus",
       "Rythme",
       "Action"
     ],
@@ -2166,13 +2166,13 @@ window.LAUNCHER_RECENT_GAMES = [
     "name": "NEON//CLASH: ARENA PROTOCOL",
     "category": "Jeux",
     "gameKind": "Jeux originaux",
-    "genre": "Action & tir",
+    "genre": "Combat & versus",
     "baseGame": "",
     "description": "Dans l'arène néon, alterne attaque et garde pendant une manche chronométrée. Marque des points à l'offensive, réduis la pression en défendant et cherche le meilleur score avant la dernière seconde.",
     "pitch": "Lis l’adversaire, casse son rythme et impose ton protocole dans l’arène néon.",
     "tags": [
       "Jeu original",
-      "Action & tir",
+      "Combat & versus",
       "Arène",
       "Combat",
       "Arcade"
@@ -2235,7 +2235,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#bb3348",
     "presentation": "assets/presentations/the-house-of-the-dead-25d.webp",
-    "image": "assets/previews/the-house-of-the-dead-25d.webp"
+    "image": "assets/previews/the-house-of-the-dead-25d.webp",
+    "includedModes": [
+      "Dossier Curien (sources du projet)"
+    ]
   },
   {
     "id": "gearstorm-boss-circuit",
@@ -2286,7 +2289,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#67d8c5",
     "presentation": "assets/presentations/aliens-tantalus-frontier.webp",
-    "image": "assets/previews/aliens-tantalus-frontier.webp"
+    "image": "assets/previews/aliens-tantalus-frontier.webp",
+    "includedModes": [
+      "Xeno Trials"
+    ]
   },
   {
     "category": "Jeux",
@@ -2315,7 +2321,10 @@ window.LAUNCHER_RECENT_GAMES = [
       "Fan game"
     ],
     "accent": "#4276c4",
-    "recoveredGame": true
+    "recoveredGame": true,
+    "includedModes": [
+      "Armax Relay Clash — Les Dettes de Nacre"
+    ]
   },
   {
     "category": "Jeux",
@@ -2328,7 +2337,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "id": "resident-evil-bow-protocol",
     "name": "RESIDENT EVIL — B.O.W. PROTOCOL",
     "gameKind": "Fan games",
-    "genre": "Action & tir",
+    "genre": "Combat & versus",
     "baseGame": "Resident Evil",
     "icon": "RE",
     "link": "https://resident-evil-bow-protocol.vercel.app/",
@@ -2356,7 +2365,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "id": "digital-circus-encore",
     "name": "DIGITAL CIRCUS — ENCORE",
     "gameKind": "Fan games",
-    "genre": "Action & tir",
+    "genre": "Combat & versus",
     "baseGame": "The Amazing Digital Circus",
     "icon": "DC",
     "link": "https://digital-circus-encore.vercel.app/",
@@ -2557,7 +2566,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "id": "silent-hill-halo-of-flesh",
     "name": "SILENT HILL — HALO OF FLESH",
     "gameKind": "Fan games",
-    "genre": "Survie & horreur",
+    "genre": "Combat & versus",
     "baseGame": "Silent Hill",
     "icon": "SH",
     "link": "https://silent-hill-halo-of-flesh-darknigthmares-projects.vercel.app/",
@@ -2884,5 +2893,326 @@ window.LAUNCHER_RECENT_GAMES = [
     "sourceRepository": "https://github.com/darknigthmare/AngelOfTheDead",
     "mediaPendingReview": true,
     "recoveredGame": true
+  },
+  {
+    "id": "gear-of-wars-combats",
+    "name": "Gears of War Combats",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Combat & versus",
+    "baseGame": "Gears of War",
+    "description": "Marcus Fenix affronte RAAM, puis se mesure au Berserker et au King Raven en simulation. Alterne la garde, l’esquive et le tir, et cale ta recharge active au bon instant pour garder l’avantage.",
+    "pitch": "Trois rencontres sur Sera pour éprouver ta garde, ta visée et ta recharge active.",
+    "tags": [
+      "Combat 2D",
+      "Boss",
+      "Gears of War",
+      "Recharge active"
+    ],
+    "icon": "GW",
+    "accent": "#c75250",
+    "sourceRepository": "https://github.com/darknigthmare/gear-of-wars-combats",
+    "link": "https://github.com/darknigthmare/gear-of-wars-combats/archive/refs/heads/main.zip",
+    "distributionLabel": "Télécharger le prototype",
+    "launchInstructions": "Extrais le ZIP puis ouvre prototype/Gears_Combats_Prototype.html dans ton navigateur.",
+    "addedAt": "2026-12-01",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "status": "Prototype HTML · ZIP"
+  },
+  {
+    "id": "halo-combats",
+    "name": "Halo Combats",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Combat & versus",
+    "baseGame": "Halo",
+    "description": "Un Spartan entre dans l’arène face à un Élite. Trouve ta portée en entraînement, dispute le duel, puis attaque les jambes du Scarab pour rejoindre son pont et briser son noyau.",
+    "pitch": "Du duel face à l’Élite jusqu’au pont du Scarab, ton bouclier décide du rythme.",
+    "tags": [
+      "Combat 2D",
+      "Halo",
+      "Boss",
+      "Entraînement"
+    ],
+    "icon": "HC",
+    "accent": "#74c7c2",
+    "sourceRepository": "https://github.com/darknigthmare/halo-combats-",
+    "link": "https://github.com/darknigthmare/halo-combats-/archive/refs/heads/main.zip",
+    "distributionLabel": "Télécharger le prototype",
+    "launchInstructions": "Extrais le ZIP puis ouvre prototype/halo_combats_prototype.html pour jouer. Le laboratoire des équipes se trouve dans prototype/halo_extensions_v10.html.",
+    "addedAt": "2026-12-01",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "status": "Prototype HTML · ZIP"
+  },
+  {
+    "id": "the-tower-descent",
+    "name": "The Tower Descent",
+    "category": "Jeux",
+    "gameKind": "Jeux originaux",
+    "genre": "Aventure & exploration",
+    "baseGame": "",
+    "description": "Un séisme a frappé les tours de l’île de Nacre. Dans la tour Aube, cherche les personnes isolées, dégage un passage entre les étages et escorte les rescapés jusqu’au refuge.",
+    "pitch": "La voie de secours traverse les étages. À toi de la rouvrir pour les survivants.",
+    "tags": [
+      "Secours",
+      "Exploration 3D",
+      "Catastrophe",
+      "Escorte"
+    ],
+    "icon": "TD",
+    "accent": "#e1a06a",
+    "sourceRepository": "https://github.com/darknigthmare/The-Descents",
+    "link": "https://github.com/darknigthmare/The-Descents/raw/refs/heads/main/releases/The-Tower-Descent-v0.12-Windows-x64.zip",
+    "distributionLabel": "Télécharger pour Windows",
+    "launchInstructions": "Extrais le ZIP sur Windows puis lance JOUER_CINEMATIQUE.cmd ou JOUER_COMPATIBILITE.cmd.",
+    "addedAt": "2026-12-01",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "status": "Windows x64 · 0.12"
+  },
+  {
+    "id": "the-eyes",
+    "name": "THE EYES",
+    "category": "Jeux",
+    "gameKind": "Jeux originaux",
+    "genre": "Survie & horreur",
+    "baseGame": "",
+    "description": "L’Œil reste immobile au centre de l’observatoire. Il suffit pourtant que tu traverses son champ de vision pour qu’il commande pièges et ombres. Brise les trois sceaux en solitaire ou guide quatre alliés jusqu’à la sortie.",
+    "pitch": "Échappe au regard de l’Œil et ramène ton escouade hors de l’observatoire.",
+    "tags": [
+      "Horreur asymétrique",
+      "Infiltration",
+      "Escouade",
+      "3D"
+    ],
+    "icon": "TE",
+    "accent": "#b398db",
+    "sourceRepository": "https://github.com/darknigthmare/THE_EYES",
+    "link": "https://github.com/darknigthmare/THE_EYES/releases/download/v0.5.0/THE_EYES_v0.5.0_Windows_x64.zip",
+    "distributionLabel": "Télécharger pour Windows",
+    "launchInstructions": "Extrais toute l’archive sur Windows puis lance THE_EYES.exe.",
+    "addedAt": "2026-12-01",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "status": "Windows x64 · 0.5.0"
+  },
+  {
+    "id": "aliens-survivor",
+    "name": "Aliens: Survivor",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Survie & horreur",
+    "baseGame": "Alien",
+    "description": "Dans le hangar d’un avant-poste, le Guerrier prépare sa griffe et un Chestburster file vers un conduit. Chaque contrat change ta priorité. Esquive, place une sentinelle ou ferme le clapet pour extraire le spécimen vivant.",
+    "pitch": "Garde un œil sur le détecteur et une voie libre vers l’extraction.",
+    "tags": [
+      "Survivor-like",
+      "Alien",
+      "Extraction",
+      "Hordes",
+      "Contrats"
+    ],
+    "icon": "AS",
+    "accent": "#9fc672",
+    "sourceRepository": "https://github.com/darknigthmare/Aliens-Survivor",
+    "link": "https://github.com/darknigthmare/Aliens-Survivor/archive/refs/heads/main.zip",
+    "distributionLabel": "Télécharger le prototype",
+    "launchInstructions": "Extrais le ZIP. Depuis le dossier du projet, lance python3 -m http.server 8000 puis ouvre http://localhost:8000/prototype/.",
+    "addedAt": "2026-12-01",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "status": "Prototype local · ZIP"
+  },
+  {
+    "id": "death-stranding-2d",
+    "name": "Death Stranding 2D",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Aventure & exploration",
+    "baseGame": "Death Stranding",
+    "description": "Retrouve La Ligne silencieuse ou entre dans le simulateur des Échos de la Grève. Sam, Fragile et Higgs y croisent leurs techniques dans des duels où cordes, cargaisons et distance de garde changent l’issue du combat.",
+    "pitch": "Choisis La Ligne silencieuse ou les duels des Échos de la Grève.",
+    "tags": [
+      "Death Stranding",
+      "Campagne",
+      "Combat 2D",
+      "Duel",
+      "Relais"
+    ],
+    "icon": "DS",
+    "accent": "#a3bfcc",
+    "sourceRepository": "https://github.com/darknigthmare/Death-Stranding-2D",
+    "link": "https://github.com/darknigthmare/Death-Stranding-2D/archive/refs/heads/main.zip",
+    "distributionLabel": "Télécharger le prototype",
+    "launchInstructions": "Extrais le ZIP entier, conserve ses sous-dossiers puis ouvre JOUER.html dans ton navigateur.",
+    "addedAt": "2026-12-01",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "status": "Édition HTML · ZIP",
+    "includedModes": [
+      "La Ligne silencieuse",
+      "Échos de la Grève"
+    ]
+  },
+  {
+    "id": "infernal-versus",
+    "name": "Hellbound — Infernal Versus",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Combat & versus",
+    "baseGame": "Hazbin Hotel / Helluva Boss",
+    "description": "Depuis la Pentagram Arena, choisis un combattant de Hazbin Hotel ou de Helluva Boss et entre en scène. Tenues, techniques et décors suivent le casting des deux séries.",
+    "pitch": "Les pensionnaires de l’hôtel et les démons de Helluva Boss se donnent rendez-vous dans l’arène.",
+    "tags": [
+      "Combat 2D",
+      "Hazbin Hotel",
+      "Helluva Boss",
+      "Duel"
+    ],
+    "icon": "IV",
+    "accent": "#e5778a",
+    "sourceRepository": "https://github.com/darknigthmare/hellbound-hotel-manager",
+    "link": "https://hellbound-hotel-manager.vercel.app/combat.html",
+    "addedAt": "2026-12-01",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "status": "Web"
+  },
+  {
+    "id": "cqc-versus-legacy",
+    "name": "CQC Versus Legacy",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Combat & versus",
+    "baseGame": "Metal Gear",
+    "description": "Choisis ton agent et sa période, puis entre en duel, en entraînement ou dans les chroniques de Metal Gear. Les adversaires gardent leur spécialité, des explosifs de Fatman aux objets que manipule Psycho Mantis.",
+    "pitch": "Entre dans les chroniques de Metal Gear, un duel à la fois.",
+    "tags": [
+      "Combat 2D",
+      "Metal Gear",
+      "Arcade",
+      "Chroniques"
+    ],
+    "icon": "CQ",
+    "accent": "#a8be96",
+    "sourceRepository": "https://github.com/darknigthmare/shadow-codec-ops",
+    "link": "https://shadow-codec-ops.vercel.app/cqc/index.html",
+    "addedAt": "2026-12-01",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "status": "Web",
+    "includedModes": [
+      "VEILBREAK — La dette des soldats"
+    ]
+  },
+  {
+    "id": "matrix-protocole-de-combat",
+    "name": "Matrix — Protocole de combat",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Combat & versus",
+    "baseGame": "Matrix",
+    "description": "Depuis le Construct, charge une simulation de duel ou rejoins le district de Nacre. Entre Matrix et Reloaded, dix protagonistes tentent de sauver des itinéraires menacés par une purge.",
+    "pitch": "Prends le relais dans le Construct avant que la purge n’efface les routes de Nacre.",
+    "tags": [
+      "Combat 2D",
+      "Matrix",
+      "Relais",
+      "Campagne",
+      "Boss Rush"
+    ],
+    "icon": "MX",
+    "accent": "#6db995",
+    "link": "https://xion-operator-node.vercel.app/matrix-combat",
+    "addedAt": "2026-12-01",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "status": "Web"
+  },
+  {
+    "id": "arenes-immunitaires",
+    "name": "Cells at Work! — Arènes immunitaires",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Combat & versus",
+    "baseGame": "Cells at Work!",
+    "description": "Choisis ta cellule et défends sa place dans une arène du corps humain. Enchaîne les coups confirmés, gère ta jauge d’ATP et passe de l’histoire d’une cellule au tournoi ou aux rencontres de boss.",
+    "pitch": "Une cellule, une jauge d’ATP et des adversaires à neutraliser.",
+    "tags": [
+      "Combat 2D",
+      "Cells at Work!",
+      "Tournoi",
+      "Boss Rush",
+      "Versus local"
+    ],
+    "icon": "AI",
+    "accent": "#ed8f91",
+    "link": "https://cells-at-work-immune-alert.vercel.app/fight",
+    "addedAt": "2026-12-01",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "status": "Web"
+  },
+  {
+    "id": "resonance-boss-battle",
+    "name": "Half-Life Resonance — Boss Battle",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Action & tir",
+    "baseGame": "Half-Life",
+    "description": "Choisis l’un des six pilotes, adapte ton équipement d’arène et engage un Strider, un Dropship, un Gunship ou Gargantua. Les objectifs changent avec l’adversaire en opération libre, en entraînement et en Boss Rush.",
+    "pitch": "Quatre rencontres de Half-Life à maîtriser aux commandes de ton pilote.",
+    "tags": [
+      "Half-Life",
+      "Boss Rush",
+      "Arène",
+      "Action",
+      "Entraînement"
+    ],
+    "icon": "HL",
+    "accent": "#e5a45e",
+    "sourceRepository": "https://github.com/darknigthmare/combine-administrator-simulator",
+    "link": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+    "addedAt": "2026-12-01",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "status": "Web"
+  },
+  {
+    "id": "stargate-chevron",
+    "name": "Stargate Chevron",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Combat & versus",
+    "baseGame": "Stargate",
+    "description": "Carter et Teal’c entrent dans un tournoi local de huit participants. En entraînement, règle le comportement du mannequin et travaille tes enchaînements avant de reprendre les duels.",
+    "pitch": "Carter et Teal’c s’affrontent dans un prototype de combat en arène.",
+    "tags": [
+      "Stargate",
+      "Combat 2D",
+      "Tournoi",
+      "Prototype"
+    ],
+    "icon": "SC",
+    "accent": "#83b6d1",
+    "link": "",
+    "addedAt": "2026-12-01",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "upcoming",
+    "status": "En préparation"
   }
 ];
