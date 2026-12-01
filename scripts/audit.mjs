@@ -384,7 +384,7 @@ for (const [id, repository] of connectedGames) {
 assert(apps.find((app) => app.id === "ragtime-rumble")?.link !== apps.find((app) => app.id === "ragtime-rumble-complete-tour")?.link,
   "Ragtime Rumble original et Complete Tour conservent deux destinations distinctes");
 
-assert(gameGenreGroups.length === 8, "la navigation Jeux contient huit genres principaux");
+assert(gameGenreGroups.length === 9, "la navigation Jeux contient neuf genres principaux");
 
 const starterGameIds = new Set(
   apps.filter((app) => app?.category === "Jeux").map((app) => app.id)
@@ -395,7 +395,7 @@ for (const group of gameGenreGroups) {
   assert(Boolean(group?.name), "chaque genre possède un nom");
   assert(!genreNames.has(group?.name), `genre unique: ${group?.name || "inconnu"}`);
   genreNames.add(group?.name);
-  assert(Array.isArray(group?.ids) && group.ids.length > 0, `genre non vide: ${group?.name || "inconnu"}`);
+  assert(Array.isArray(group?.ids) && (group.ids.length > 0 || recentApps.some((app) => app.genre === group.name)), `genre non vide: ${group?.name || "inconnu"}`);
 
   for (const id of group?.ids || []) {
     assert(starterGameIds.has(id), `le genre ${group.name} référence un jeu historique: ${id}`);
@@ -412,7 +412,7 @@ for (const id of starterGameIds) {
 const recentGameIds = new Set(recentApps.filter((app) => app?.category === "Jeux").map((app) => app.id));
 for (const app of recentApps) {
   assert(app?.category === "Jeux", `le jeu récent reste dans Jeux: ${app?.id || "entrée inconnue"}`);
-  assert(genreNames.has(app?.genre), `genre récent parmi les huit genres pour ${app?.id || "entrée inconnue"}`);
+  assert(genreNames.has(app?.genre), `genre récent parmi les genres pour ${app?.id || "entrée inconnue"}`);
 }
 
 const validGameKinds = new Set(["Jeux originaux", "Fan games"]);
@@ -501,8 +501,8 @@ for (const app of apps) {
   }
   if (app.mediaPendingReview) {
     assert(!app.image && !app.presentation, `aucun visuel synthétique ou non vérifié n'est attribué à ${app.id}`);
-    assert(app.category === "Jeux" && releaseState === "published" && Boolean(app.link),
-      `jeu sans visuel authentifié avec lien publié et catégorie Jeux: ${app.id}`);
+    assert(app.category === "Jeux" && (releaseState === "published" ? Boolean(app.link) : !app.link),
+      `jeu en attente de galerie avec disponibilité cohérente: ${app.id}`);
     continue;
   }
   assert(Boolean(app.image), `aperçu renseigné pour ${app.id}`);
@@ -772,6 +772,26 @@ const illustrationFiles = await exists("assets/illustrations")
     .filter((name) => rasterExtensionPattern.test(name)).map((name) => `assets/illustrations/${name}`)
   : [];
 for (const file of illustrationFiles) assert(illustrationPaths.has(file), `illustration référencée par sa revue: ${file}`);
+
+const { covers } = JSON.parse(await readFile(path.join(root, "assets/native-covers.json"), "utf8"));
+const coverIds = new Set();
+const coverFiles = new Set(await readdir(path.join(root, "assets/covers")));
+for (const cover of covers) {
+  assert(ids.has(cover.id) && !coverIds.has(cover.id), `couverture attribuée à une fiche unique : ${cover.id}`);
+  coverIds.add(cover.id);
+  const filename = cover.id + ".webp";
+  assert(cover.asset === "assets/covers/" + filename && coverFiles.delete(filename), `fichier de couverture référencé : ${cover.id}`);
+  assert(Boolean(cover.label) && cover.source.startsWith("https://"), `origine et légende de la couverture : ${cover.id}`);
+  if (await exists(cover.asset)) {
+    await assertRasterFormat(cover.asset);
+    const bytes = await readFile(path.join(root, cover.asset));
+    assert(createHash("sha256").update(bytes).digest("hex") === cover.sha256, `empreinte de couverture : ${cover.id}`);
+  }
+}
+assert(!coverFiles.size, "toutes les couvertures livrées ont une provenance");
+for (const app of apps.filter((item) => item.distributionLabel)) {
+  assert(app.link?.endsWith(".zip") && Boolean(app.launchInstructions), `archive et consignes de lancement pour ${app.id}`);
+}
 
 const archiveDocument = JSON.parse(await readFile(path.join(root, "assets", "app-gallery-admin.json"), "utf8"));
 const archiveMap = archiveDocument.previousPresentations || {};
@@ -1554,7 +1574,7 @@ for (const asset of appShell) {
 assert(appShell.includes("/assets/openai-art-manifest.json"), "le manifeste OpenAI fait partie du shell hors ligne");
 assert(appShell.includes("/assets/illustration-manifest.json"), "la revue des nouvelles illustrations fait partie du shell hors ligne");
 assert(appShellBytes <= 5 * 1024 * 1024, "le préchargement APP_SHELL reste inférieur à 5 Mo");
-assert(serviceWorker.includes('const CACHE_NAME = "launcher-shell-v35"'), "le cache applicatif v1.18 utilise launcher-shell-v35");
+assert(serviceWorker.includes('const CACHE_NAME = "launcher-shell-v36"'), "le cache applicatif v1.19 utilise launcher-shell-v36");
 assert(serviceWorker.includes('const RUNTIME_CACHE = "launcher-media-runtime-v4"'), "le cache média renouvelé utilise launcher-media-runtime-v4");
 assert(serviceWorker.includes("const MAX_RUNTIME_ENTRIES = 120"), "le cache média différé est borné");
 const mediaRuleMatch = serviceWorker.match(/if\s*\((\/(?:\\.|[^/\n])+\/[a-z]*)\.test\(url\.pathname\)\)/);

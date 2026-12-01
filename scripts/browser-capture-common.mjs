@@ -7,7 +7,7 @@ import { join } from "node:path";
 import { setTimeout as sleep } from "node:timers/promises";
 
 export async function openNativeBrowser(url, {width=1280,height=720,timeout=120000,webgl=false}={}) {
-  const chromium=["/usr/bin/google-chrome","/usr/bin/google-chrome-stable","/usr/bin/chromium","/usr/bin/chromium-browser"].find(existsSync);
+  const chromium=[process.env.LAUNCHER_CHROMIUM,"/usr/bin/google-chrome","/usr/bin/google-chrome-stable","/usr/bin/chromium","/usr/bin/chromium-browser"].find((candidate) => candidate && existsSync(candidate));
   if(!chromium)throw new Error("Aucun Chrome/Chromium : impossible de générer des captures réelles");
   const profile=await mkdtemp(join(tmpdir(),"launcher-native-capture-"));
   const port=9300+process.pid%700;

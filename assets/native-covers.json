@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 1,
+  "covers": [
+    {
+      "id": "aliens-survivor",
+      "label": "Guerrier xénomorphe · modèle du prototype",
+      "source": "https://raw.githubusercontent.com/darknigthmare/Aliens-Survivor/main/masters/warrior_claw_ready_southeast.png",
+      "sourceSha256": "4a48e7dfa9ebfc2b03a299b1ff2d49e3f4ca20ceae7658332c6de2090351f81b",
+      "asset": "assets/covers/aliens-survivor.webp",
+      "sha256": "d333c566347c261442ff25df882215e5038692f1060c7efc3e60b65da63e603a"
+    },
+    {
+      "id": "aliens-tantalus-frontier",
+      "asset": "assets/covers/aliens-tantalus-frontier.webp",
+      "label": "Illustration de l’écran titre de Tantalus Frontier",
+      "source": "https://raw.githubusercontent.com/darknigthmare/aliens-tantalus-frontier/main/assets/openai/ui/title/tantalus-frontier-title-background-v61.png",
+      "sha256": "5fff6846b6d6cb1bbfa78eed33366b1d576344c736dd904838f95ac3fe0459e6",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/aliens-tantalus-frontier/main/assets/openai/ui/title/tantalus-frontier-title-background-v61.png",
+          "sha256": "d4efffd8f2038d07184909ebf8eab7bedff6860b1eef41e974946710f170b9c8"
+        }
+      ]
+    },
+    {
+      "id": "angel-of-the-dead",
+      "asset": "assets/covers/angel-of-the-dead.webp",
+      "label": "Le Nécrologe · pages du menu du jeu",
+      "source": "https://angel-of-the-dead.vercel.app/src/intro.js",
+      "sha256": "b8e1ae7501bf39d2f6aa733d4a1fd76c155e8e6c38c3f8e1d00bce8d985d0f98",
+      "nativeDimensions": [
+        1536,
+        1075
+      ],
+      "sources": [
+        {
+          "source": "https://angel-of-the-dead.vercel.app/src/intro.js",
+          "sha256": "096f23e303335d573d4dd81694f74b1efae97b8aaa1944ae8326f62297322dcb"
+        },
+        {
+          "source": "https://angel-of-the-dead.vercel.app/src/settings.js",
+          "sha256": "05551bed8c524bdd75514636d68f38c496f3a328c1f10dbfce54e1eb501409ea"
+        },
+        {
+          "source": "https://angel-of-the-dead.vercel.app/src/data.js",
+          "sha256": "bdd91df903da1a50cb75a9b955b4e1baedd35db269de361c15aa70aceb64c14f"
+        },
+        {
+          "source": "https://angel-of-the-dead.vercel.app/src/i18n.js",
+          "sha256": "6aba30cdf293c68c2ddd1d3aa12364362a16ea82a173d431583916cd32174523"
+        }
+      ]
+    },
+    {
+      "id": "apertire-enrichment-os",
+      "asset": "assets/covers/apertire-enrichment-os.webp",
+      "label": "Aperture Enrichment OS · illustration du tableau de bord",
+      "source": "https://raw.githubusercontent.com/darknigthmare/apertire-enrichment-os/master/public/visuals/dashboard/dashboard-hero.webp",
+      "sha256": "cc7a1400ab74ddc5ee246bbb25e511544cf9a3ce033a4fa65c779b6d1c79f519",
+      "sourceSha256": "8abf88bb22f0302c3a2c4e128d253032e02382f079d3f445108a52c6ddccc825"
+    },
+    {
+      "id": "arenes-immunitaires",
+      "asset": "assets/covers/arenes-immunitaires.webp",
+      "label": "U-1146 et AE-3803 dans l’artère · illustration composée avec les visuels du jeu",
+      "source": "https://cells-at-work-immune-alert.vercel.app/public/fight/arenas/artery/layer-0.svg",
+      "sha256": "cc56f399c9ac421ebcf223e3e1a780ef5f3d150c0900f01c7c54d6bac16237f7",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sources": [
+        {
+          "source": "https://cells-at-work-immune-alert.vercel.app/public/fight/arenas/artery/layer-0.svg",
+          "sha256": "7e4ef3eaab902ed03b0885f6ed5bf61fa0690ec86bf1ad6b28dcfc6e6a22f1f1"
+        },
+        {
+          "source": "https://cells-at-work-immune-alert.vercel.app/public/fight/arenas/artery/layer-1.svg",
+          "sha256": "5b3de972772a93d4d96d116e9dd4310ade1b6c7626a29b47dc5caec0a883073a"
+        },
+        {
+          "source": "https://cells-at-work-immune-alert.vercel.app/public/fight/arenas/artery/layer-2.svg",
+          "sha256": "042b493ff1ce037fc7474405ee163a644291fe1f17df157c4dacf3a733920170"
+        },
+        {
+          "source": "https://cells-at-work-immune-alert.vercel.app/public/fight/sprites/neutrophil/guard.svg",
+          "sha256": "a2f472d694ad6933ce819ccb34b41586572b1ff87fda3ff0d6fb43e23ad057a0"
+        },
+        {
+          "source": "https://cells-at-work-immune-alert.vercel.app/public/fight/sprites/erythrocyte/idle.svg",
+          "sha256": "e6d05cc7b4e999e9f77beede08321fb76387383e0df9ff046442cfac2703a3c3"
+        }
+      ]
+    },
+    {
+      "id": "avp-blood-arena",
+      "label": "Dock 17 — sélection d’un Colonial Marine face à la Ruche",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/avp-blood-arena/02.png",
+      "sourceSha256": "9c305f0c062e905c937c9d0c2aab07206332a3f7a1aefea76f7f96c6088337b4",
+      "asset": "assets/covers/avp-blood-arena.webp",
+      "sha256": "12270448fa4b42768044d6e8711444694edf2e636d785d8a89676c28b202b4c5"
+    },
+    {
+      "id": "avp-hunt-hive-tcg",
+      "asset": "assets/covers/avp-hunt-hive-tcg.webp",
+      "label": "Hunt // Hive · illustration du menu du jeu",
+      "source": "https://avp-hunt-hive-tcg.vercel.app/assets/art/scenes/home-hero-v1.webp",
+      "sha256": "0cf880d671cfc7134b97779316a4f088a49d42b79aee97a528eb30100ddc3aa2",
+      "nativeDimensions": [
+        1440,
+        810
+      ],
+      "sources": [
+        {
+          "source": "https://avp-hunt-hive-tcg.vercel.app/assets/art/scenes/home-hero-v1.webp",
+          "sha256": "ee2a61cfa71072984d375d801096e1e8c58db2538437d807fe2b5ed3b8f77ba3"
+        }
+      ]
+    },
+    {
+      "id": "backrooms-liminal-escape",
+      "label": "Backrooms · illustration du jeu",
+      "source": "https://backrooms-liminal-escape.vercel.app/assets/liminal-key-art.webp",
+      "sourceSha256": "f9e54c026d5790ba390bffbc9af0c7497dea58e9b1457ca3d7435a3c063dd325",
+      "asset": "assets/covers/backrooms-liminal-escape.webp",
+      "sha256": "6651f92993edd531be01455d2206f9f35b1ef6cb04d042ebb922dcda8da7f327"
+    },
+    {
+      "id": "bounce-arena-prototype-fan-jouable",
+      "label": "Bounce Arena · illustration du jeu",
+      "source": "https://bounce-arena-prototype-fan-jouable.vercel.app/assets/social-card.jpg",
+      "sourceSha256": "2f622d62a1d1af8cb91325eed0b99463d3d64c42111697bf824a877878f74451",
+      "asset": "assets/covers/bounce-arena-prototype-fan-jouable.webp",
+      "sha256": "47527fa0ebd44b858d3f238d0e9ba6e7ac978133fd34f46f8b1055e5fbbde014"
+    },
+    {
+      "id": "cainos",
+      "label": "Encore — quatorze combattants et douze arènes",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/cainos/04.png",
+      "sourceSha256": "d1d55ef00fb865c8d9d3a77a0b58af7f2812a2e33f5517183485f37f03cb4bd4",
+      "asset": "assets/covers/cainos.webp",
+      "sha256": "0178efb551d4dfed42da8116fc7420f8150ea35995f299f9410e260453d86517"
+    },
+    {
+      "id": "cells-at-work-immune-alert",
+      "asset": "assets/covers/cells-at-work-immune-alert.webp",
+      "label": "Écran titre de Cellules au travail · Alerte Immunitaire",
+      "source": "https://cells-at-work-immune-alert.vercel.app/docs/screenshots/menu.png",
+      "sha256": "c96871e4c4b2f5881704271d9b3556227e9cab55cf4af08a3bfae849e142e9bd",
+      "sourceSha256": "5bd618363e4dc69f1543ef601db6d9c6eeb878265f1e0f81b0e6ba5ae2af7cbd",
+      "nativeDimensions": [
+        1050,
+        865
+      ]
+    },
+    {
+      "id": "cqc-versus-legacy",
+      "asset": "assets/covers/cqc-versus-legacy.webp",
+      "label": "CQC Versus · illustration du mode Versus",
+      "source": "https://shadow-codec-ops.vercel.app/cqc/assets/menu-art/versus-v1.png",
+      "sha256": "a5ec694811a148792c65b2168776daa742af016bc6ae9823825525c5b1451cd5",
+      "nativeDimensions": [
+        1536,
+        1024
+      ],
+      "sources": [
+        {
+          "source": "https://shadow-codec-ops.vercel.app/cqc/assets/menu-art/versus-v1.png",
+          "sha256": "48e971ff76ffea287aa37d998d1f03efc7d4d96ffaa16a68b38e648ebf1974c8"
+        }
+      ]
+    },
+    {
+      "id": "death-stranding-2d",
+      "label": "Échos de la Grève · combat en équipe",
+      "source": "https://raw.githubusercontent.com/darknigthmare/Death-Stranding-2D/main/docs/combat/production/20261127-team-gameplay/team-renders/two-teams-ready.webp",
+      "sourceSha256": "deac366e159fc848b4ddaccaf702eeca80518e26416411eec5d9b6fc8d3aa5d7",
+      "asset": "assets/covers/death-stranding-2d.webp",
+      "sha256": "933dbf4ed235f79de847b6c6feb35291220135d5f8bc9a53df9fad762b61dd77"
+    },
+    {
+      "id": "digirift-go",
+      "asset": "assets/covers/digirift-go.webp",
+      "label": "Rencontre avec un familier dans DIGIRIFT GO",
+      "source": "https://digirift-go.vercel.app/qa/v0.6/02-encounter.png",
+      "sha256": "d0a899c2b3c7fadd836fe2f778466ca65503709987e93ab93d15bae5cfecf2e6",
+      "sourceSha256": "a843e33e7fa7bcd6ec8ee7cf4b43f60b566f47ac865e049ffb53af6e5c6094e2",
+      "nativeDimensions": [
+        390,
+        844
+      ]
+    },
+    {
+      "id": "digital-circus-encore",
+      "label": "Entraînement — déplacement réel de Pomni face à Jax",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/digital-circus-encore/04.png",
+      "sourceSha256": "d73ae3435a9c45fac3d4dbb0de993667959d741aed16dbc2016bff1451a21ba7",
+      "asset": "assets/covers/digital-circus-encore.webp",
+      "sha256": "906f60fe4546db48b3fb8ec544575d912250c5e30ea6d12250bcfd39e562cd4c"
+    },
+    {
+      "id": "duel-spirits-worldbound",
+      "asset": "assets/covers/duel-spirits-worldbound.webp",
+      "label": "Carte des points de rencontre de Duel Spirits",
+      "source": "https://duel-spirits-worldbound.vercel.app/docs/screenshots/02-map.png",
+      "sha256": "f04d720ec3911dcd08fa7f21a5a23e8404cfed02182fa93341a964adc1585f00",
+      "sourceSha256": "0885d80f60d462eb1ca6e2b9f12a413344a2a0c37b660bf7720933f8059e3aa6",
+      "nativeDimensions": [
+        430,
+        932
+      ]
+    },
+    {
+      "id": "fallout-marseille-mistral",
+      "label": "Canebière–Belsunce — arrivée du mode exploration libre",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/fallout-marseille-mistral/01.png",
+      "sourceSha256": "9bcbffe634958ecf81ef3995fa926eb9f57bcaf5a9ffc089163f5e6fcb04f9b4",
+      "asset": "assets/covers/fallout-marseille-mistral.webp",
+      "sha256": "87ea7b824726865852ebdaa114e6967b9e3323512608fc374bbdd6bd98f6e9df"
+    },
+    {
+      "id": "gear-of-wars-combats",
+      "label": "Gridlock · décor du projet Gears",
+      "source": "https://raw.githubusercontent.com/darknigthmare/gear-of-wars-combats/9565a29350d274d0255b5e65638897fbeeb78046/assets/stages_v6/gridlock_gow4_master.png",
+      "sourceSha256": "6fbba543e665f1ffd101cfe4aabafc8fef17e558863bb93008bef64d3f4a48d6",
+      "asset": "assets/covers/gear-of-wars-combats.webp",
+      "sha256": "dda9a6cf0cb624a2fc646b6038cf3f9c34cb944130485d5e90bfb97830b1c0b9"
+    },
+    {
+      "id": "halo-combats",
+      "label": "Le Cartographe silencieux · décor du projet Halo",
+      "source": "https://raw.githubusercontent.com/darknigthmare/halo-combats-/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/assets/stages_wave10/silent_cartographer_ce_master_v01.png",
+      "sourceSha256": "f2c836dafe6ed83366c1edf1efd33d3ee77696f06be293e77ba79a2c0f45e3ca",
+      "asset": "assets/covers/halo-combats.webp",
+      "sha256": "c4622f0b8a001d4382993c54234b65c42c2d8588b8b9e9a18a25fb3254524829"
+    },
+    {
+      "id": "hellbound-hotel-manager",
+      "asset": "assets/covers/hellbound-hotel-manager.webp",
+      "label": "Façade de l’hôtel · décor de Hellbound Hotel Manager",
+      "source": "https://hellbound-hotel-manager.vercel.app/assets/hotel_exterior.png",
+      "sha256": "058f0ae42ebca40c90f943831035f2357e5d5686defde0960a90082344e0371b",
+      "sourceSha256": "c100984126ece04d292bc5107cad1550c44b587fbcccf7915f6ff4ede8ebbecd",
+      "nativeDimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "hive-ascension",
+      "asset": "assets/covers/hive-ascension.webp",
+      "label": "Écran titre de Hive Ascension · Nouveau cycle",
+      "source": "https://hive-ascension.vercel.app/",
+      "sha256": "e95758fe5f5bbe978b06520942e0dc10803961a2069e70a404ec1fac506fb42c",
+      "sourceSha256": "dedc809cc09585ffd4b5881730547c4796f85a7be43550e9addddcbd87c53a5b",
+      "nativeDimensions": [
+        1120,
+        630
+      ],
+      "sourceKind": "capture de l’écran d’accueil public"
+    },
+    {
+      "id": "hive-ascension-cycle",
+      "asset": "assets/covers/hive-ascension-cycle.webp",
+      "label": "Menu du Cycle Évolutif · transmission de la station MNEMOSYNE",
+      "source": "https://eager-curie.vercel.app/",
+      "sha256": "0c3d7d9358cff4f81aed66514ce47a64d976053a9e1c8db185f9997e19a7f693",
+      "sourceSha256": "7cf97de6066323f5305c09717c7b680d1ae451d1589353c87d23c5d3d6b7fc14",
+      "nativeDimensions": [
+        1152,
+        720
+      ],
+      "sourceKind": "capture de l’écran d’accueil public"
+    },
+    {
+      "id": "imperium-march",
+      "asset": "assets/covers/imperium-march.webp",
+      "label": "Ordre de Cendre · illustration du jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/ImperiumMarch/b5f37f1bb5733ac7c7acd6730b657b25ea532a3d/assets/art/key-art.png",
+      "sha256": "e458a53ea7415cbb222ee65b04d5fd97a22c27393c78bd5a6281e5e3ef0e519e",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/ImperiumMarch/b5f37f1bb5733ac7c7acd6730b657b25ea532a3d/assets/art/key-art.png",
+          "sha256": "8b691dcb9cce0f1a5d27737f470f3aaf7aa8e81e027639a0deb452b420fa7277"
+        }
+      ]
+    },
+    {
+      "id": "infernal-versus",
+      "asset": "assets/covers/infernal-versus.webp",
+      "label": "Charlie et Alastor dans le hall · illustration composée avec les visuels du jeu",
+      "source": "https://hellbound-hotel-manager.vercel.app/assets/stages/hazbin/hotel-lobby.webp",
+      "sha256": "5b5ec146455ff3c4edc08c3bcd85a52f6b8a5be5c8c22761fa748f927f818b2b",
+      "nativeDimensions": [
+        1440,
+        810
+      ],
+      "sources": [
+        {
+          "source": "https://hellbound-hotel-manager.vercel.app/assets/stages/hazbin/hotel-lobby.webp",
+          "sha256": "b605221145bad5d9aaadfa3c9502784e93c231eeee72c0301d28d0810a27aa60"
+        },
+        {
+          "source": "https://hellbound-hotel-manager.vercel.app/assets/sprites/portraits/charlie.png",
+          "sha256": "ad700ff27a5a29d4b8c69e8be460f0dc7007b368c749afa3c95b6c0ea524ca36"
+        },
+        {
+          "source": "https://hellbound-hotel-manager.vercel.app/assets/sprites/portraits/alastor.png",
+          "sha256": "e5bedbcca5b20bdbd23f4669d95de8aa2e1c599bd289681c00e9f6debc1548c2"
+        }
+      ]
+    },
+    {
+      "id": "jawa-the-duskmen",
+      "label": "Le char des sables · illustration du jeu",
+      "source": "https://jawa-the-duskmen.vercel.app/assets/art/title-dusk7-openai.webp",
+      "sourceSha256": "d6e39221c1bee193e3f8ca348ab97846a637037e2291b3464dd47ae0dbcb7c33",
+      "asset": "assets/covers/jawa-the-duskmen.webp",
+      "sha256": "0f9722c7d7363e3e89c18d182eeb60a1fe94e6c8d31802c6f214fb4633547756"
+    },
+    {
+      "id": "jigsaw-mastermind",
+      "asset": "assets/covers/jigsaw-mastermind.webp",
+      "label": "Salle de bains du premier Saw · décor de Jigsaw Mastermind",
+      "source": "https://jigsaw-mastermind.vercel.app/theatre/saw-i-bathroom.jpg",
+      "sha256": "c559218601a9621c29eb8afcc6ea1b3a9ac44967c0b0f5f66b2af4d5abb96fb8",
+      "sourceSha256": "4a27258eb5f7f6e4961637643188b8d0d96bb09688e0aa2f2640c5d87bec6603",
+      "nativeDimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "kc-holographics",
+      "label": "Duel Simulator · aperçu du duel",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/kc-holographics/02.png",
+      "sourceSha256": "1c1cb2889871b8781c61f42ee6cf6f0eaaae77c1a48cd905a0188e2726159f82",
+      "asset": "assets/covers/kc-holographics.webp",
+      "sha256": "1b227c8efa31dc9149b0ec330772e013e2e290f97c5cebed2e9d50dfe34fa669"
+    },
+    {
+      "id": "mass-effect-relay-chronicles",
+      "asset": "assets/covers/mass-effect-relay-chronicles.webp",
+      "label": "La Citadelle · illustration du jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/Mass-Effect-Relay-Chronicles/main/public/assets/citadel-keyart.png",
+      "sha256": "1444afbc659ee00aa1d206c6b9755f9ac4e7d8c7201463006d6aa5f58dfd317d",
+      "nativeDimensions": [
+        1672,
+        940
+      ],
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/Mass-Effect-Relay-Chronicles/main/public/assets/citadel-keyart.png",
+          "sha256": "66b734305b0999b73198a972154cfb61e6b74f5ba0a76c26e45bdd2643fc1ad0"
+        }
+      ]
+    },
+    {
+      "id": "matrix-protocole-de-combat",
+      "asset": "assets/covers/matrix-protocole-de-combat.webp",
+      "label": "Trinity dans le hall · illustration composée avec les visuels du jeu",
+      "source": "https://xion-operator-node.vercel.app/matrix-combat/assets/stages/lobby-1999/background.png",
+      "sha256": "34d3dce70cd1b8d006e90a67ad810bb4160f932f4023b34c0e79bcbbfa3a477e",
+      "nativeDimensions": [
+        1440,
+        810
+      ],
+      "sources": [
+        {
+          "source": "https://xion-operator-node.vercel.app/matrix-combat/assets/stages/lobby-1999/background.png",
+          "sha256": "1ebab931ca84b910ccf35715134e6e584fc8d1c5824429d48e2479cf4bb2df0a"
+        },
+        {
+          "source": "https://xion-operator-node.vercel.app/matrix-combat/assets/fighters/trinity/idle.png",
+          "sha256": "11956c41854c735ae317962a55d61b3b6e2d8eb2a40332b314a9174110602f5e"
+        }
+      ]
+    },
+    {
+      "id": "meme-battle-internet-legends",
+      "asset": "assets/covers/meme-battle-internet-legends.webp",
+      "label": "Trollface contre Nyan Cat · capture du jeu",
+      "source": "https://meme-battle-internet-legends.vercel.app/tests/screenshots/internet-legends-fight.png",
+      "sha256": "f6117c54cb59c51f5e6bb6934314437166d053c55d8d750c332098874336f82f",
+      "nativeDimensions": [
+        1600,
+        1000
+      ],
+      "sources": [
+        {
+          "source": "https://meme-battle-internet-legends.vercel.app/tests/screenshots/internet-legends-fight.png",
+          "sha256": "bb3978a759c936b1440ec2d7df35f3b00d6dc8f2688dac8b8d2592c508b4caf8"
+        }
+      ]
+    },
+    {
+      "id": "mr-bean-total-chaos-collection",
+      "asset": "assets/covers/mr-bean-total-chaos-collection.webp",
+      "label": "Écran titre de Mr Bean · Total Chaos Collection",
+      "source": "https://mr-bean-total-chaos-collection.vercel.app/preview-home.jpg",
+      "sha256": "f4b0595b80addaa8e918e9e8b8b0076d033f3fe40d0705cc0989e5f4c48459c4",
+      "sourceSha256": "f346c6f6af5ba5e999071c0926c420951d85bf6900a18dd6c620a15551dcfe86",
+      "nativeDimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "petits-poissons-red-tide",
+      "label": "Petits Poissons · vue du jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/petits-poissons-red-tide/01.webp",
+      "sourceSha256": "4264d180dc2ff0ab439170969638b14f4cd7efc0f6c4677b52550e892ab0c3e5",
+      "asset": "assets/covers/petits-poissons-red-tide.webp",
+      "sha256": "b52c1022d9f5a0578d2c387c402dcb8aba2b970db93da95b55186c4394ca6035"
+    },
+    {
+      "id": "resident-evil-bow-protocol",
+      "asset": "assets/covers/resident-evil-bow-protocol.webp",
+      "label": "Commissariat de Raccoon City · décor d’arène",
+      "source": "https://raw.githubusercontent.com/darknigthmare/resident-evil-bow-protocol/main/assets/arenas/rpd.png",
+      "sha256": "d34f2ad8725a34b099164e208623471d3fd1a2edc7f8280afeb94408768ca4fa",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/resident-evil-bow-protocol/main/assets/arenas/rpd.png",
+          "sha256": "4864dca02e42de8bca8b65804c01c06d3d6a85deeb29b9fa9c9f4277604205d2"
+        }
+      ]
+    },
+    {
+      "id": "resonance-boss-battle",
+      "asset": "assets/covers/resonance-boss-battle.webp",
+      "label": "Gordon Freeman et la canonnière à Cité 17 · illustration composée avec les visuels du jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/combine-administrator-simulator/a36a66434a05e46c2ac0d53475e1a167651ca4a8/assets/resonance/candidates/stage_city17_station_master.png",
+      "sha256": "2891daacaec69d669eb7300a5940ca92cd78a7a482c314ac54f698412d0d56d6",
+      "nativeDimensions": [
+        1440,
+        810
+      ],
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/combine-administrator-simulator/a36a66434a05e46c2ac0d53475e1a167651ca4a8/assets/resonance/candidates/stage_city17_station_master.png",
+          "sha256": "cf8098ad5ff20a9fde880a449b1c6d2c16bc930cb95ae7560a95ea24f69ab970"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/combine-administrator-simulator/a36a66434a05e46c2ac0d53475e1a167651ca4a8/assets/resonance/candidates/continuation_20261124_h/heroes/gordon_hl2_idle_h.png",
+          "sha256": "b953888a750fdc654e395b5ee7b3c7fde2b63c5651fb8e8d86cca435dfa961da"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/combine-administrator-simulator/a36a66434a05e46c2ac0d53475e1a167651ca4a8/assets/resonance/candidates/continuation_20261124_f/gunship_hl2_hover_left_f.png",
+          "sha256": "b617c1b1127a7f959e053ad4cc24237cce55e563e8d047b499e55672c8b32573"
+        }
+      ]
+    },
+    {
+      "id": "scp-foundation-site-director",
+      "label": "Site Director · vue de la surface",
+      "source": "https://raw.githubusercontent.com/darknigthmare/scp-foundation-site-director/main/docs/qa/2026-10-29/surface-access-desktop.png",
+      "sourceSha256": "edc6012d83538bbaf6251de7e782857beda2b581e44f0b7b40e32862433ca8d9",
+      "asset": "assets/covers/scp-foundation-site-director.webp",
+      "sha256": "5be0d5a41982419fd87699564fc823eee17dbff33936294a1b9222aeb8e1c559"
+    },
+    {
+      "id": "sg2d-expedition",
+      "asset": "assets/covers/sg2d-expedition.webp",
+      "label": "Porte des étoiles · décor du menu de SG2D: Legacy Command",
+      "source": "https://sg2d.vercel.app/index.pck",
+      "sha256": "3e0cd7845688d5f7f518fcb7bf53603517346ea2ca2e7e7bb49ad63f5a268336",
+      "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "sourceMember": ".godot/imported/menu_legacy_command.png-457681539d30d741c6fce85a71eea73a.ctex",
+      "memberImageSha256": "fdc6e12c9cf2f86478a990d45700f23e9303146841f26c0a48ca85f90dc08900"
+    },
+    {
+      "id": "shadow-codec-ops",
+      "label": "Side Ops — opérations, infiltration et briefings",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/shadow-codec-ops/03.png",
+      "sourceSha256": "c9b42493021b2dac4a80768fa97dae5d197ea825c47496d906d0ca3b7d220c72",
+      "asset": "assets/covers/shadow-codec-ops.webp",
+      "sha256": "46cfd325174b60e75f81a9f78e3261b25f459ee6dd91fdbc2de243ececa7cedd"
+    },
+    {
+      "id": "silent-hill-halo-of-flesh",
+      "asset": "assets/covers/silent-hill-halo-of-flesh.webp",
+      "label": "James Sunderland · illustration d’introduction de sa chronique",
+      "source": "https://raw.githubusercontent.com/darknigthmare/silent-hill-halo-of-flesh/main/assets/chronicles/james_sentence.intro.2475b8ca70a5.webp",
+      "sha256": "0b7e8ffa87844862e9381d0a8ddd332fc6276138e29e771366fc1a942310f027",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/silent-hill-halo-of-flesh/main/assets/chronicles/james_sentence.intro.2475b8ca70a5.webp",
+          "sha256": "2475b8ca70a502edcb289d3039d5f69c6f6e9d3c0091ae82a8528cb9dc169dbb"
+        }
+      ]
+    },
+    {
+      "id": "stargate-chevron",
+      "asset": "assets/covers/stargate-chevron.webp",
+      "label": "Univers Stargate · illustration du menu de SG2D",
+      "source": "https://sg2d.vercel.app/index.pck",
+      "sha256": "04a2389fe45a8c9299075cae88ee524b09e7e2ef05e55489379db814eb936be3",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "sources": [
+        {
+          "source": "https://sg2d.vercel.app/index.pck",
+          "sha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101"
+        }
+      ],
+      "resource": "res://assets/art/menu_legacy_command.png",
+      "resourceSha256": "fdc6e12c9cf2f86478a990d45700f23e9303146841f26c0a48ca85f90dc08900"
+    },
+    {
+      "id": "the-eyes",
+      "label": "Escouade dans l’observatoire · capture Godot",
+      "source": "https://raw.githubusercontent.com/darknigthmare/THE_EYES/main/docs/qa/v0.3/squad.png",
+      "sourceSha256": "ac034d0834a67ab7186aa5938d4b3b2f12398f9f40577a69ecf5293854f38480",
+      "asset": "assets/covers/the-eyes.webp",
+      "sha256": "0df4cf6f2e24ec67d90f0d41ba3cc6b59ff4d89c56023c62edd749111d57b12b"
+    },
+    {
+      "id": "the-house-of-the-dead-25d",
+      "asset": "assets/covers/the-house-of-the-dead-25d.webp",
+      "label": "Dossier Curien · la cour du manoir",
+      "source": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/figures/court_preview.jpg",
+      "sha256": "9a500cf5b361b255dcfeffee36fab5f24f1e54d1bdc1c6c16c5ca606c4242c6c",
+      "nativeDimensions": [
+        1080,
+        608
+      ],
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/figures/court_preview.jpg",
+          "sha256": "25a1932da7ffe752662775818ba2a56bbdbfdda3098c9642118e64f61f481736"
+        }
+      ]
+    },
+    {
+      "id": "the-tower-descent",
+      "label": "Île de Nacre vue du toit · capture Godot",
+      "source": "https://raw.githubusercontent.com/darknigthmare/The-Descents/main/docs/Nacre/06-toit.png",
+      "sourceSha256": "69de5a24b3b564307ce1d0870aa5fcc1075758f09dd571e22ed53899f4ed222e",
+      "asset": "assets/covers/the-tower-descent.webp",
+      "sha256": "69176b7caf12ef2a09850877ef38af78a0a1059776a6dddf1a4e137de807ca93"
+    },
+    {
+      "id": "tiffany-pixelverse-omniverse",
+      "label": "Les Portes du Pixelverse · illustration du jeu",
+      "source": "https://tiffany-pixelverse-omniverse.vercel.app/assets/tiffany-pixelverse-key-art-1600.jpg",
+      "sourceSha256": "c670f7f917d62ae9d0d48eb98fc6e13d1cb9af0c044545c615553c6e0bd1d6c2",
+      "asset": "assets/covers/tiffany-pixelverse-omniverse.webp",
+      "sha256": "7cedeaae42bec2302c38a61dd9a1c535830b1f752df1211b92d4d339483d7863"
+    },
+    {
+      "id": "umbrella-hive-manager",
+      "label": "Le Hive · interface du simulateur",
+      "source": "https://umbrella-hive-manager.vercel.app/hive_map_reference_2d_2x_runtime.webp",
+      "sourceSha256": "f63ffc05542d12ad7c5afc3025c3ecf6b8312171e6d32b4d52e064c621b89599",
+      "asset": "assets/covers/umbrella-hive-manager.webp",
+      "sha256": "1f40dacac05fac8bd8c4b5cd6c0a6e76ce10e2fc552705d8256f1697c023d718"
+    },
+    {
+      "id": "world-hive-wars",
+      "label": "World Hive Wars · carte tactique",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/world-hive-wars/01.png",
+      "sourceSha256": "eecb6f9013260bd8f7ef225c599675296ae7d2933d7c4c54bfb6a6caa46d8fc1",
+      "asset": "assets/covers/world-hive-wars.webp",
+      "sha256": "fe9771a0d48b164706186def0c68ccc20f7cfab85cfe2d81c415ff832c59a430"
+    },
+    {
+      "id": "xeno-trace",
+      "asset": "assets/covers/xeno-trace.webp",
+      "label": "Radar et rencontre · captures du jeu",
+      "source": "https://xeno-trace.vercel.app/previews/radar.png",
+      "sha256": "08b14308e40bbcc40b3fb2dce063e0f7b2aa3f2cf7cf4070b9b9d73394fdd708",
+      "nativeDimensions": [
+        784,
+        570
+      ],
+      "sources": [
+        {
+          "source": "https://xeno-trace.vercel.app/previews/radar.png",
+          "sha256": "61d3debf43adc40c0338292470647dea417dd3dab3c9d05a9709ae180f52973d"
+        },
+        {
+          "source": "https://xeno-trace.vercel.app/previews/encounter.png",
+          "sha256": "453d5228b4f37eca4bb29cef9b9de811ab76b4e2f4611f1f95b88d3de411eb29"
+        }
+      ]
+    },
+    {
+      "id": "xenomorph-tamagotchi",
+      "label": "L’œuf · visuel du simulateur MU/TH/UR",
+      "source": "https://xenomorph-tamagotchi.vercel.app/assets/containment/egg-ovomorph-alpha.png",
+      "sourceSha256": "cd7788b5ca242a3b54d56a9ec0b740698cb0c59939a194ce7e13f9f6c19e2f29",
+      "asset": "assets/covers/xenomorph-tamagotchi.webp",
+      "sha256": "fd38574ca19a67e12298a9f8c7dad8df4f123c9595870505bfec46ae1049600d"
+    },
+    {
+      "id": "yautja-apex-hunt",
+      "label": "Console — contrats de chasse",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/yautja-apex-hunt/02.png",
+      "sourceSha256": "183a414e5e007dd5a15542bc4bf031664747ad716f4e179c50df51c3f840b172",
+      "asset": "assets/covers/yautja-apex-hunt.webp",
+      "sha256": "2d0f586d1bba8d0c018851cadf9b5c265ee0b0d93fc8f52727983a3b0baecb88"
+    },
+    {
+      "id": "yautja-hive-warriors",
+      "asset": "assets/covers/yautja-hive-warriors.webp",
+      "label": "Hadley · confrontation dans Predator: Hive Warriors",
+      "source": "https://raw.githubusercontent.com/darknigthmare/Yautja-hive-warriors/62539e9f62bd6203dd133d8afcee7a9159875c21/docs/meshy/bosses-20261123/ingame-hadley.jpg",
+      "sha256": "e9c58837c04d67a9ab6137e3ad3b59558f53c552c7182cd55bbcace1d20d2462",
+      "sourceSha256": "6e72f0edd21ac307cdd3e7e240b435e89d5c582de251b3f2243a70e691eeef38",
+      "nativeDimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "id": "yautja-la-longue-chasse",
+      "asset": "assets/covers/yautja-la-longue-chasse.webp",
+      "label": "The PIT · Jungle Hunter",
+      "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/main/public/game/assets/v23/pit/fighters/jungle-hunter-key-art.webp",
+      "sha256": "412bb04a748efccea8e06f95f19b305b8bef3c45eda0ea07ae514994b05c9f92",
+      "nativeDimensions": [
+        2731,
+        1536
+      ],
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/main/public/game/assets/v23/pit/fighters/jungle-hunter-key-art.webp",
+          "sha256": "b16541a2244902606b690b71faad0dc2f992f645345e5cea69376804a011d200"
+        }
+      ]
+    },
+    {
+      "id": "yugioh-25d-holograms",
+      "label": "Atlas des Terrains — illustrations, règles et décors 3D",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/yugioh-25d-holograms/03.png",
+      "sourceSha256": "d6005af9bb098dc98f76a8898201390891154f4811167dcc281e9fd689f2752f",
+      "asset": "assets/covers/yugioh-25d-holograms.webp",
+      "sha256": "f1e03146bcb582e864c8372ca83a0a6b451a5cb49e719ef0e3ee9d9b54ebb3de"
+    }
+  ]
+}

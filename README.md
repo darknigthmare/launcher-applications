@@ -1,6 +1,21 @@
 # Mon Launcher
 
-Version du dépôt **1.18.0** · **160 fiches, dont 147 jeux** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
+Version du dépôt **1.19.0** · **172 fiches, dont 159 jeux** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
+
+## Version 1.19 — Catalogue par genre et par univers (1er décembre 2026)
+
+Les 182 dépôts et 172 projets Vercel recensés ont été comparés au catalogue. Douze fiches rejoignent le launcher.
+
+| Accès | Titres |
+| --- | --- |
+| Jouer dans le navigateur | Infernal Versus, CQC Versus Legacy, Matrix — Protocole de combat, Arènes immunitaires, Half-Life Resonance — Boss Battle |
+| Télécharger le prototype navigateur | Gears of War Combats, Halo Combats, Aliens: Survivor, Death Stranding 2D |
+| Télécharger pour Windows | THE EYES, The Tower Descent |
+| En préparation | Stargate Chevron |
+
+L’accueil permet de combiner collection, genre, univers, disponibilité et recherche. Le rayon **Combat & versus** regroupe les jeux de duel. La grille affiche 24 fiches par page, et son adresse conserve la sélection. The PIT, Xeno Trials et Armax Relay Clash se retrouvent également par leur nom dans la recherche.
+
+Les **51 couvertures** utilisent des images des projets, des captures ou des compositions de leurs propres sprites et décors. Le [manifeste de provenance](assets/native-covers.json) associe chaque fichier à sa source et à son empreinte. Le visuel de Stargate Chevron porte le nom de SG2D, le jeu dont provient l’illustration. Les fonds, personnages et captures des fan-games conservent la direction artistique de leurs auteurs. La fidélité exacte à chaque œuvre de licence reste une appréciation distincte.
 
 ## Version 1.18 — Jeux Vercel reliés (16 novembre 2026)
 

@@ -1,24 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16",
-  "catalogueVersion": "1.18.0",
+  "generatedAt": "2026-12-01",
+  "catalogueVersion": "1.19.0",
   "purpose": "Matrice exhaustive des médias du launcher. Non-revu ne signifie pas non fidèle. Ne pas publier de captures reconstituées comme de vrais screenshots.",
   "summary": {
-    "entries": 160,
+    "entries": 172,
     "screenshots": 700,
     "historicalVisuals": 112,
-    "p0": 33,
+    "p0": 45,
     "recapturedScreenshotCount": 135,
     "awaitingRecaptureCount": 655,
     "archivedScreenshotCount": 45,
     "archivedPreviewCount": 9,
     "sourceVerifiedGalleries": 27,
-    "mediaPendingGames": 2,
-    "expectedScreenshotSlots": 800,
-    "missingNewGameScreenshots": 10,
+    "mediaPendingGames": 14,
+    "expectedScreenshotSlots": 860,
+    "missingNewGameScreenshots": 70,
     "illustrationCount": 27,
     "acceptedIllustrationCount": 27,
-    "illustrationAwaitingReviewCount": 0
+    "illustrationAwaitingReviewCount": 0,
+    "nativeCoverCount": 51
   },
   "statuses": {
     "artFidelity": [
@@ -97,7 +98,8 @@
       "screenshotCaptureProof": "docs/media-proof/cainos-encore-070-2026-11-01.json",
       "illustration": "assets/illustrations/cainos.png",
       "illustrationReview": "docs/illustration-reviews/cainos.json",
-      "illustrationStatus": "accepted"
+      "illustrationStatus": "accepted",
+      "nativeCover": "assets/covers/cainos.webp"
     },
     {
       "id": "la-petite-fiole",
@@ -205,7 +207,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/xenomorph-tamagotchi.webp"
     },
     {
       "id": "shadow-codec-ops",
@@ -227,7 +230,8 @@
       "screenshotCaptureProof": "docs/media-proof/shadow-codec-3100-modules-2026-11-01.json",
       "illustration": "assets/illustrations/shadow-codec-ops.png",
       "illustrationReview": "docs/illustration-reviews/shadow-codec-ops.json",
-      "illustrationStatus": "accepted"
+      "illustrationStatus": "accepted",
+      "nativeCover": "assets/covers/shadow-codec-ops.webp"
     },
     {
       "id": "jigsaw-mastermind",
@@ -245,7 +249,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/jigsaw-mastermind.webp"
     },
     {
       "id": "apertire-enrichment-os",
@@ -263,7 +268,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/apertire-enrichment-os.webp"
     },
     {
       "id": "umbrella-hive-manager",
@@ -281,7 +287,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/umbrella-hive-manager.webp"
     },
     {
       "id": "hellbound-hotel-manager",
@@ -299,7 +306,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/hellbound-hotel-manager.webp"
     },
     {
       "id": "combine-administrator-simulator",
@@ -335,7 +343,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/sg2d-expedition.webp"
     },
     {
       "id": "spinframe",
@@ -506,7 +515,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/hive-ascension.webp"
     },
     {
       "id": "snail-dette-immortelle",
@@ -560,7 +570,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/yautja-la-longue-chasse.webp"
     },
     {
       "id": "yomi-no-kage",
@@ -650,7 +661,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/hive-ascension-cycle.webp"
     },
     {
       "id": "miyabi-rhythm",
@@ -686,7 +698,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/kc-holographics.webp"
     },
     {
       "id": "catrpg-neuf-royaumes",
@@ -722,7 +735,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/cells-at-work-immune-alert.webp"
     },
     {
       "id": "port-de-pluie-baie-vivante",
@@ -830,7 +844,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "URL publique retenue après vérification HTTP 200 et titre du jeu ; l'alias d'équipe Vercel redirigeait vers une authentification SSO. La version la plus récente du code n'est pas certifiée par le titre HTML."
+      "notes": "URL publique retenue après vérification HTTP 200 et titre du jeu ; l'alias d'équipe Vercel redirigeait vers une authentification SSO. La version la plus récente du code n'est pas certifiée par le titre HTML.",
+      "nativeCover": "assets/covers/yautja-hive-warriors.webp"
     },
     {
       "id": "yautja-apex-hunt",
@@ -852,7 +867,8 @@
       "screenshotCaptureProof": "docs/media-proof/yautja-apex-gameplay-2026-11-01.json",
       "illustration": "assets/illustrations/yautja-apex-hunt.png",
       "illustrationReview": "docs/illustration-reviews/yautja-apex-hunt.json",
-      "illustrationStatus": "accepted"
+      "illustrationStatus": "accepted",
+      "nativeCover": "assets/covers/yautja-apex-hunt.webp"
     },
     {
       "id": "valkyrie-sweeper-dark-siege",
@@ -924,7 +940,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/scp-foundation-site-director.webp"
     },
     {
       "id": "soma-massilia",
@@ -964,7 +981,8 @@
       "screenshotCaptureProof": "docs/media-proof/avp-tcg-gameplay-2026-11-01.json",
       "illustration": "assets/illustrations/avp-hunt-hive-tcg.png",
       "illustrationReview": "docs/illustration-reviews/avp-hunt-hive-tcg.json",
-      "illustrationStatus": "accepted"
+      "illustrationStatus": "accepted",
+      "nativeCover": "assets/covers/avp-hunt-hive-tcg.webp"
     },
     {
       "id": "echobound",
@@ -1621,7 +1639,8 @@
       "screenshotCaptureProof": "docs/media-proof/world-hive-045-campaign-2026-11-01.json",
       "illustration": "assets/illustrations/world-hive-wars.png",
       "illustrationReview": "docs/illustration-reviews/world-hive-wars.json",
-      "illustrationStatus": "accepted"
+      "illustrationStatus": "accepted",
+      "nativeCover": "assets/covers/world-hive-wars.webp"
     },
     {
       "id": "tiffany-pixelverse-omniverse",
@@ -1639,7 +1658,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/tiffany-pixelverse-omniverse.webp"
     },
     {
       "id": "dead-feed",
@@ -1675,7 +1695,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/xeno-trace.webp"
     },
     {
       "id": "digirift-go",
@@ -1693,7 +1714,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/digirift-go.webp"
     },
     {
       "id": "duel-spirits-worldbound",
@@ -1711,7 +1733,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/duel-spirits-worldbound.webp"
     },
     {
       "id": "le-vide-doit-manger",
@@ -2017,7 +2040,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/mr-bean-total-chaos-collection.webp"
     },
     {
       "id": "moustique-the-video-game",
@@ -2075,7 +2099,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/meme-battle-internet-legends.webp"
     },
     {
       "id": "manga-break-le-dernier-brouillon",
@@ -2183,7 +2208,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/bounce-arena-prototype-fan-jouable.webp"
     },
     {
       "id": "black-signal-bastion-zero",
@@ -2273,7 +2299,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/petits-poissons-red-tide.webp"
     },
     {
       "id": "brigade-premier-degre",
@@ -2417,7 +2444,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/jawa-the-duskmen.webp"
     },
     {
       "id": "mecha-overdrive",
@@ -2489,7 +2517,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/backrooms-liminal-escape.webp"
     },
     {
       "id": "malaise-party",
@@ -2562,7 +2591,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/the-house-of-the-dead-25d.webp"
     },
     {
       "id": "gearstorm-boss-circuit",
@@ -2598,7 +2628,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/aliens-tantalus-frontier.webp"
     },
     {
       "id": "mass-effect-relay-chronicles",
@@ -2623,7 +2654,8 @@
       "screenshotCaptureProof": "docs/media-proof/mass-effect-relay-native-2026-11-01.json",
       "illustration": "assets/illustrations/mass-effect-relay-chronicles.png",
       "illustrationReview": "docs/illustration-reviews/mass-effect-relay-chronicles.json",
-      "illustrationStatus": "accepted"
+      "illustrationStatus": "accepted",
+      "nativeCover": "assets/covers/mass-effect-relay-chronicles.webp"
     },
     {
       "id": "resident-evil-bow-protocol",
@@ -2648,7 +2680,8 @@
       "screenshotCaptureProof": "docs/media-proof/resident-evil-bow-r20-2026-11-01.json",
       "illustration": "assets/illustrations/resident-evil-bow-protocol.png",
       "illustrationReview": "docs/illustration-reviews/resident-evil-bow-protocol.json",
-      "illustrationStatus": "accepted"
+      "illustrationStatus": "accepted",
+      "nativeCover": "assets/covers/resident-evil-bow-protocol.webp"
     },
     {
       "id": "digital-circus-encore",
@@ -2673,7 +2706,8 @@
       "screenshotCaptureProof": "docs/media-proof/digital-circus-local-070-2026-11-09.json",
       "illustration": "assets/illustrations/digital-circus-encore.png",
       "illustrationReview": "docs/illustration-reviews/digital-circus-encore.json",
-      "illustrationStatus": "accepted"
+      "illustrationStatus": "accepted",
+      "nativeCover": "assets/covers/digital-circus-encore.webp"
     },
     {
       "id": "yugioh-25d-holograms",
@@ -2698,7 +2732,8 @@
       "screenshotCaptureProof": "docs/media-proof/yugioh-hologram-native-2026-11-01.json",
       "illustration": "assets/illustrations/yugioh-25d-holograms.png",
       "illustrationReview": "docs/illustration-reviews/yugioh-25d-holograms.json",
-      "illustrationStatus": "accepted"
+      "illustrationStatus": "accepted",
+      "nativeCover": "assets/covers/yugioh-25d-holograms.webp"
     },
     {
       "id": "riftcasters-3d",
@@ -2848,7 +2883,8 @@
       "screenshotCaptureProof": "docs/media-proof/silent-hill-local-070-2026-11-09.json",
       "illustration": "assets/illustrations/silent-hill-halo-of-flesh.png",
       "illustrationReview": "docs/illustration-reviews/silent-hill-halo-of-flesh.json",
-      "illustrationStatus": "accepted"
+      "illustrationStatus": "accepted",
+      "nativeCover": "assets/covers/silent-hill-halo-of-flesh.webp"
     },
     {
       "id": "diva-pulse",
@@ -2923,7 +2959,8 @@
       "illustration": "assets/illustrations/fallout-marseille-mistral.png",
       "illustrationReview": "docs/illustration-reviews/fallout-marseille-mistral.json",
       "illustrationStatus": "accepted",
-      "webLaunchProof": "docs/link-proof/vercel-catalogue-2026-11-16.json"
+      "webLaunchProof": "docs/link-proof/vercel-catalogue-2026-11-16.json",
+      "nativeCover": "assets/covers/fallout-marseille-mistral.webp"
     },
     {
       "id": "parallaxe-protocole-9",
@@ -3051,7 +3088,8 @@
       "productionIdentityProof": "docs/link-proof/avp-blood-arena-public-2026-11-09.json",
       "illustration": "assets/illustrations/avp-blood-arena.png",
       "illustrationReview": "docs/illustration-reviews/avp-blood-arena.json",
-      "illustrationStatus": "accepted"
+      "illustrationStatus": "accepted",
+      "nativeCover": "assets/covers/avp-blood-arena.webp"
     },
     {
       "id": "imperium-march",
@@ -3071,7 +3109,8 @@
       "mediaPendingReview": true,
       "discoveredAt": "2026-11-16",
       "webLaunchProof": "docs/link-proof/vercel-catalogue-2026-11-16.json",
-      "notes": "Dépôt, alias de production READY et identité HTTP vérifiés. Aucune capture de jeu ni illustration ajoutée à cette fiche."
+      "notes": "Dépôt, alias de production READY et identité HTTP vérifiés. Aucune capture de jeu ni illustration ajoutée à cette fiche.",
+      "nativeCover": "assets/covers/imperium-march.webp"
     },
     {
       "id": "angel-of-the-dead",
@@ -3091,7 +3130,176 @@
       "mediaPendingReview": true,
       "discoveredAt": "2026-11-16",
       "webLaunchProof": "docs/link-proof/vercel-catalogue-2026-11-16.json",
-      "notes": "Dépôt, alias de production READY et identité HTTP vérifiés. Aucune capture de jeu ni illustration ajoutée à cette fiche."
+      "notes": "Dépôt, alias de production READY et identité HTTP vérifiés. Aucune capture de jeu ni illustration ajoutée à cette fiche.",
+      "nativeCover": "assets/covers/angel-of-the-dead.webp"
+    },
+    {
+      "id": "gear-of-wars-combats",
+      "name": "Gears of War Combats",
+      "productionLink": "https://github.com/darknigthmare/gear-of-wars-combats/archive/refs/heads/main.zip",
+      "screenshotCount": 0,
+      "historicalIllustrationStored": false,
+      "priority": "P0",
+      "artFidelity": "not-reviewed",
+      "previewFidelity": "not-reviewed",
+      "screenshotFreshness": "awaiting-first-capture",
+      "mediaPendingReview": true,
+      "discoveredAt": "2026-12-01",
+      "nativeCover": "assets/covers/gear-of-wars-combats.webp"
+    },
+    {
+      "id": "halo-combats",
+      "name": "Halo Combats",
+      "productionLink": "https://github.com/darknigthmare/halo-combats-/archive/refs/heads/main.zip",
+      "screenshotCount": 0,
+      "historicalIllustrationStored": false,
+      "priority": "P0",
+      "artFidelity": "not-reviewed",
+      "previewFidelity": "not-reviewed",
+      "screenshotFreshness": "awaiting-first-capture",
+      "mediaPendingReview": true,
+      "discoveredAt": "2026-12-01",
+      "nativeCover": "assets/covers/halo-combats.webp"
+    },
+    {
+      "id": "the-tower-descent",
+      "name": "The Tower Descent",
+      "productionLink": "https://github.com/darknigthmare/The-Descents/raw/refs/heads/main/releases/The-Tower-Descent-v0.12-Windows-x64.zip",
+      "screenshotCount": 0,
+      "historicalIllustrationStored": false,
+      "priority": "P0",
+      "artFidelity": "not-reviewed",
+      "previewFidelity": "not-reviewed",
+      "screenshotFreshness": "awaiting-first-capture",
+      "mediaPendingReview": true,
+      "discoveredAt": "2026-12-01",
+      "nativeCover": "assets/covers/the-tower-descent.webp"
+    },
+    {
+      "id": "the-eyes",
+      "name": "THE EYES",
+      "productionLink": "https://github.com/darknigthmare/THE_EYES/releases/download/v0.5.0/THE_EYES_v0.5.0_Windows_x64.zip",
+      "screenshotCount": 0,
+      "historicalIllustrationStored": false,
+      "priority": "P0",
+      "artFidelity": "not-reviewed",
+      "previewFidelity": "not-reviewed",
+      "screenshotFreshness": "awaiting-first-capture",
+      "mediaPendingReview": true,
+      "discoveredAt": "2026-12-01",
+      "nativeCover": "assets/covers/the-eyes.webp"
+    },
+    {
+      "id": "aliens-survivor",
+      "name": "Aliens: Survivor",
+      "productionLink": "https://github.com/darknigthmare/Aliens-Survivor/archive/refs/heads/main.zip",
+      "screenshotCount": 0,
+      "historicalIllustrationStored": false,
+      "priority": "P0",
+      "artFidelity": "not-reviewed",
+      "previewFidelity": "not-reviewed",
+      "screenshotFreshness": "awaiting-first-capture",
+      "mediaPendingReview": true,
+      "discoveredAt": "2026-12-01",
+      "nativeCover": "assets/covers/aliens-survivor.webp"
+    },
+    {
+      "id": "death-stranding-2d",
+      "name": "Death Stranding 2D",
+      "productionLink": "https://github.com/darknigthmare/Death-Stranding-2D/archive/refs/heads/main.zip",
+      "screenshotCount": 0,
+      "historicalIllustrationStored": false,
+      "priority": "P0",
+      "artFidelity": "not-reviewed",
+      "previewFidelity": "not-reviewed",
+      "screenshotFreshness": "awaiting-first-capture",
+      "mediaPendingReview": true,
+      "discoveredAt": "2026-12-01",
+      "nativeCover": "assets/covers/death-stranding-2d.webp"
+    },
+    {
+      "id": "infernal-versus",
+      "name": "Hellbound — Infernal Versus",
+      "productionLink": "https://hellbound-hotel-manager.vercel.app/combat.html",
+      "screenshotCount": 0,
+      "historicalIllustrationStored": false,
+      "priority": "P0",
+      "artFidelity": "not-reviewed",
+      "previewFidelity": "not-reviewed",
+      "screenshotFreshness": "awaiting-first-capture",
+      "mediaPendingReview": true,
+      "discoveredAt": "2026-12-01",
+      "nativeCover": "assets/covers/infernal-versus.webp"
+    },
+    {
+      "id": "cqc-versus-legacy",
+      "name": "CQC Versus Legacy",
+      "productionLink": "https://shadow-codec-ops.vercel.app/cqc/index.html",
+      "screenshotCount": 0,
+      "historicalIllustrationStored": false,
+      "priority": "P0",
+      "artFidelity": "not-reviewed",
+      "previewFidelity": "not-reviewed",
+      "screenshotFreshness": "awaiting-first-capture",
+      "mediaPendingReview": true,
+      "discoveredAt": "2026-12-01",
+      "nativeCover": "assets/covers/cqc-versus-legacy.webp"
+    },
+    {
+      "id": "matrix-protocole-de-combat",
+      "name": "Matrix — Protocole de combat",
+      "productionLink": "https://xion-operator-node.vercel.app/matrix-combat",
+      "screenshotCount": 0,
+      "historicalIllustrationStored": false,
+      "priority": "P0",
+      "artFidelity": "not-reviewed",
+      "previewFidelity": "not-reviewed",
+      "screenshotFreshness": "awaiting-first-capture",
+      "mediaPendingReview": true,
+      "discoveredAt": "2026-12-01",
+      "nativeCover": "assets/covers/matrix-protocole-de-combat.webp"
+    },
+    {
+      "id": "arenes-immunitaires",
+      "name": "Cells at Work! — Arènes immunitaires",
+      "productionLink": "https://cells-at-work-immune-alert.vercel.app/fight",
+      "screenshotCount": 0,
+      "historicalIllustrationStored": false,
+      "priority": "P0",
+      "artFidelity": "not-reviewed",
+      "previewFidelity": "not-reviewed",
+      "screenshotFreshness": "awaiting-first-capture",
+      "mediaPendingReview": true,
+      "discoveredAt": "2026-12-01",
+      "nativeCover": "assets/covers/arenes-immunitaires.webp"
+    },
+    {
+      "id": "resonance-boss-battle",
+      "name": "Half-Life Resonance — Boss Battle",
+      "productionLink": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+      "screenshotCount": 0,
+      "historicalIllustrationStored": false,
+      "priority": "P0",
+      "artFidelity": "not-reviewed",
+      "previewFidelity": "not-reviewed",
+      "screenshotFreshness": "awaiting-first-capture",
+      "mediaPendingReview": true,
+      "discoveredAt": "2026-12-01",
+      "nativeCover": "assets/covers/resonance-boss-battle.webp"
+    },
+    {
+      "id": "stargate-chevron",
+      "name": "Stargate Chevron",
+      "productionLink": null,
+      "screenshotCount": 0,
+      "historicalIllustrationStored": false,
+      "priority": "P0",
+      "artFidelity": "not-reviewed",
+      "previewFidelity": "not-reviewed",
+      "screenshotFreshness": "awaiting-first-capture",
+      "mediaPendingReview": true,
+      "discoveredAt": "2026-12-01",
+      "nativeCover": "assets/covers/stargate-chevron.webp"
     }
   ]
 }

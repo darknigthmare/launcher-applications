@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "launcher-";
-const CACHE_NAME = "launcher-shell-v35";
+const CACHE_NAME = "launcher-shell-v36";
 const RUNTIME_CACHE = "launcher-media-runtime-v4";
 const MAX_RUNTIME_ENTRIES = 120;
 const APP_SHELL = [
@@ -12,6 +12,7 @@ const APP_SHELL = [
   "/assets/app-icons.svg",
   "/assets/app-gallery.json",
   "/assets/illustration-manifest.json",
+  "/assets/native-covers.json",
   "/assets/openai-art-manifest.json",
   "/assets/recent-games.js",
   "/assets/catalogue-updates.js",
@@ -82,7 +83,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (/^\/assets\/(?:previews|presentations|screenshots|illustrations)\//.test(url.pathname)) {
+  if (/^\/assets\/(?:previews|presentations|screenshots|illustrations|covers)\//.test(url.pathname)) {
     // Galleries reuse stable filenames: revalidate refreshed native captures.
     const networkResponse = fetch(request, { cache: "no-cache" });
     const updatePromise = networkResponse
