@@ -47,7 +47,14 @@ try {
   await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
   await verify(`(()=>{const a=apps.find(a=>a.id===${JSON.stringify(id)});const cover=nativeCovers.get(a.id);return cover && mediaTargets(a)[0].url===cover.url && document.querySelector('.detail-media-label').textContent===cover.label;})()`,'Reviewed source cover appears on a game with a pending gallery: '+id);
  }
- for (const id of ['the-eyes','gear-of-wars-combats','aliens-survivor']) {
+ for (const [id, web, archive] of [
+  ['aliens-survivor','https://aliens-survivor-nine.vercel.app/','https://github.com/darknigthmare/Aliens-Survivor/archive/refs/heads/main.zip'],
+  ['the-tower-descent','https://darknigthmare.github.io/The-Descents/','https://github.com/darknigthmare/The-Descents/releases/download/nacre-6/The-Tower-Descent-Nacre-6-Windows-x64.zip']
+ ]) {
+  await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
+  await verify(`document.querySelector('#details a.primary-button')?.href === ${JSON.stringify(web)} && Array.from(document.querySelectorAll('#details .details-actions a')).some(a=>a.href === ${JSON.stringify(archive)})`, 'Playable web edition with its download alternative: '+id);
+ }
+ for (const id of ['the-eyes','gear-of-wars-combats','halo-combats']) {
   await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
   await verify(`(()=>{const a=apps.find(app=>app.id===${JSON.stringify(id)});const link=document.querySelector('#details a.primary-button');return link?.href===a.link && link.textContent.startsWith('Télécharger') && document.querySelector('#details').textContent.includes(a.launchInstructions)})()`, 'Confirmed local archive with instructions: '+id);
  }
@@ -106,9 +113,30 @@ try {
  await browser.waitFor("apps.find(a=>a.id==='deadline-outbreak')?.captureType==='real-gameplay' && illustrationsLoaded");
  await browser.evaluate("selectApp('deadline-outbreak')");
  await mkdir(resolve(root,'.reports'),{recursive:true});
+ await browser.waitFor("Array.from(document.querySelectorAll('.app-image img')).slice(0,3).every(img=>img.complete && img.naturalWidth>0)");
  await writeFile(resolve(root,'.reports/launcher-desktop.png'),await browser.capture());
  await browser.call('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
  await verify("document.documentElement.scrollWidth<=390",'Mobile viewport has no page overflow');
+ await browser.waitFor("nativeCoversLoaded");
+ await browser.evaluate("selectApp('yautja-la-longue-chasse'); details.querySelector('[data-enlarge-media]').click()");
+ await browser.waitFor("mediaViewer.open && viewerImage.naturalWidth > 0");
+ await verify("document.activeElement.id === 'closeViewer' && getComputedStyle(viewerImage).objectFit === 'contain' && mediaViewer.scrollWidth <= mediaViewer.clientWidth && !viewerSource.hidden && viewerSource.href === nativeCovers.get(selectedId).source", 'Mobile image viewer shows the selected native cover at its own ratio with its credited source');
+ await browser.call('Input.dispatchKeyEvent', {type:'keyDown',key:'ArrowRight',windowsVirtualKeyCode:39});
+ await browser.call('Input.dispatchKeyEvent', {type:'keyUp',key:'ArrowRight',windowsVirtualKeyCode:39});
+ await verify("viewer.index === 1 && viewerImage.alt.includes(viewer.items[1].label) && viewerSource.hidden && !viewerSource.hasAttribute('href')", 'Arrow key changes the image, caption and source together');
+ await browser.call('Input.dispatchKeyEvent', {type:'keyDown',key:'Escape',windowsVirtualKeyCode:27});
+ await browser.call('Input.dispatchKeyEvent', {type:'keyUp',key:'Escape',windowsVirtualKeyCode:27});
+ await browser.waitFor("!mediaViewer.open && document.activeElement.matches('[data-enlarge-media]')");
+ await verify("mediaViewById.get(selectedId) === 1", 'Escape returns focus to the detail and keeps the viewed image selected');
+ await browser.evaluate("selectApp('deadline-outbreak')");
+ await browser.call('Page.navigate',{url:await browser.evaluate("ficheUrl('the-tower-descent')")});
+ await browser.waitFor("nativeCoversLoaded && selectedId === 'the-tower-descent' && details.querySelector('h2')?.textContent === 'The Tower Descent'");
+ await verify("mediaTargets(apps.find(a=>a.id===selectedId)).filter(t=>t.source).length >= 4", 'Permalink on mobile opens the correct game and its three sourced scenes');
+ await verify("new URL(details.querySelector('.fiche-link').href).searchParams.get('fiche') === selectedId", 'The detail provides a reusable link');
+ await browser.evaluate("searchInput.value='metroidvania'; searchInput.dispatchEvent(new Event('input'))");
+ await verify("filteredApps().some(a=>a.id === 'aliens-tantalus-frontier') && grid.textContent.toLowerCase().includes('metroidvania')", 'The precise genre is searchable and visible on game cards');
+ await browser.evaluate("selectApp('the-tower-descent')");
+ await browser.waitFor("details.querySelector('h2').textContent === 'The Tower Descent'");
  const mobile=await browser.call('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});
  await writeFile(resolve(root,'.reports/launcher-mobile.png'),Buffer.from(mobile.data,'base64'));
  const report={testedAt:new Date().toISOString(),target:process.env.LAUNCHER_TEST_URL||'local static source',expectedShellCache,passed:results.length,results};

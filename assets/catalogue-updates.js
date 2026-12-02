@@ -1,5 +1,16 @@
 window.LAUNCHER_RELEASES = [
   {
+    "version": "1.20.0",
+    "date": "2026-12-02",
+    "title": "Les jeux en images et par façon de jouer",
+    "highlights": [
+      "Les 159 jeux indiquent leur genre précis. La recherche retrouve aussi bien un metroidvania qu’un jeu de sauvetage.",
+      "Agrandis une illustration pour la voir dans ses proportions d’origine, puis parcours la galerie avec les flèches.",
+      "Aliens: Survivor et The Tower Descent s’ouvrent dans le navigateur et proposent aussi une version à télécharger."
+    ],
+    "appIds": ["aliens-survivor", "the-tower-descent", "multiverse-breach", "iron-tempest", "yomi-no-kage"]
+  },
+  {
     "version": "1.19.0",
     "date": "2026-12-01",
     "title": "Les jeux et leurs univers dès l’accueil",

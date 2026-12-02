@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01",
-  "catalogueVersion": "1.19.0",
+  "generatedAt": "2026-12-02",
+  "catalogueVersion": "1.20.0",
   "purpose": "Matrice exhaustive des médias du launcher. Non-revu ne signifie pas non fidèle. Ne pas publier de captures reconstituées comme de vrais screenshots.",
   "summary": {
     "entries": 172,
@@ -19,7 +19,9 @@
     "illustrationCount": 27,
     "acceptedIllustrationCount": 27,
     "illustrationAwaitingReviewCount": 0,
-    "nativeCoverCount": 51
+    "nativeCoverCount": 102,
+    "conceptCoverCount": 1,
+    "supplementalSceneCount": 9
   },
   "statuses": {
     "artFidelity": [
@@ -76,7 +78,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "URL publique retenue après vérification HTTP 200 et titre du jeu ; l'alias d'équipe Vercel redirigeait vers une authentification SSO. La version la plus récente du code n'est pas certifiée par le titre HTML."
+      "notes": "URL publique retenue après vérification HTTP 200 et titre du jeu ; l'alias d'équipe Vercel redirigeait vers une authentification SSO. La version la plus récente du code n'est pas certifiée par le titre HTML.",
+      "nativeCover": "assets/covers/multiverse-breach.webp"
     },
     {
       "id": "cainos",
@@ -117,7 +120,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/la-petite-fiole.webp"
     },
     {
       "id": "manga-finder",
@@ -589,7 +593,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/yomi-no-kage.webp"
     },
     {
       "id": "iron-tempest",
@@ -607,7 +612,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/iron-tempest.webp"
     },
     {
       "id": "xion-operator-node",
@@ -717,7 +723,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/catrpg-neuf-royaumes.webp"
     },
     {
       "id": "cells-at-work-immune-alert",
@@ -886,7 +893,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/valkyrie-sweeper-dark-siege.webp"
     },
     {
       "id": "dead-ground",
@@ -904,7 +912,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/dead-ground.webp"
     },
     {
       "id": "aziz-la-lumiere-dort",
@@ -922,7 +931,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/aziz-la-lumiere-dort.webp"
     },
     {
       "id": "scp-foundation-site-director",
@@ -959,7 +969,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/soma-massilia.webp"
     },
     {
       "id": "avp-hunt-hive-tcg",
@@ -1022,7 +1033,8 @@
       "screenshotCaptureProof": "docs/media-proof/deadwall-gameplay-2026-11-01.json",
       "illustration": "assets/illustrations/deadwall-last-enclosure.png",
       "illustrationReview": "docs/illustration-reviews/deadwall-last-enclosure.json",
-      "illustrationStatus": "accepted"
+      "illustrationStatus": "accepted",
+      "nativeCover": "assets/covers/deadwall-last-enclosure.webp"
     },
     {
       "id": "echo-rift",
@@ -1040,7 +1052,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/echo-rift.webp"
     },
     {
       "id": "ombre-geek",
@@ -1076,7 +1089,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/son-of-a-legacy-forge.webp"
     },
     {
       "id": "veilbound-les-visages-du-monde-brise",
@@ -1130,7 +1144,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/black-case-inventory-protocol.webp"
     },
     {
       "id": "vitrineverse",
@@ -1148,7 +1163,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/vitrineverse.webp"
     },
     {
       "id": "pip-le-tresor-des-huit-pattes",
@@ -1166,7 +1182,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/pip-le-tresor-des-huit-pattes.webp"
     },
     {
       "id": "elyra-grand-pas",
@@ -1184,7 +1201,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/elyra-grand-pas.webp"
     },
     {
       "id": "le-seuil-noir-protocole-orphee",
@@ -1238,7 +1256,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/echo-drive.webp"
     },
     {
       "id": "derriere-le-tain",
@@ -1274,7 +1293,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/dustline-last-convoy.webp"
     },
     {
       "id": "fractal-chaos-recursive-rift",
@@ -1346,7 +1366,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/echo-forest.webp"
     },
     {
       "id": "l-envers-service-de-nuit",
@@ -1382,7 +1403,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/carrion-walk-la-faim-des-rues.webp"
     },
     {
       "id": "feather-beat-parade-nuptiale",
@@ -1400,7 +1422,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/feather-beat-parade-nuptiale.webp"
     },
     {
       "id": "l-envers-du-salut",
@@ -1437,7 +1460,8 @@
       "captureVerifiedAt": null,
       "reviewer": null,
       "notes": "La fiche décrit désormais campagne et Chrono-épreuves de la version 1.6.0 déclarée par le manifeste public. Cette identité ne recertifie pas la fraîcheur des cinq captures historiques ni un parcours complet de campagne.",
-      "productionIdentityProof": "docs/link-proof/chrono-recoil-release-2026-11-09.json"
+      "productionIdentityProof": "docs/link-proof/chrono-recoil-release-2026-11-09.json",
+      "nativeCover": "assets/covers/chrono-recoil.webp"
     },
     {
       "id": "dicebound-rpg",
@@ -1455,7 +1479,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/dicebound-rpg.webp"
     },
     {
       "id": "fractal-chaos-studio",
@@ -1473,7 +1498,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/fractal-chaos-studio.webp"
     },
     {
       "id": "echo-weave",
@@ -1509,7 +1535,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/eclipse-frontline-afterfall.webp"
     },
     {
       "id": "le-rocher-qui-te-connait",
@@ -1527,7 +1554,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/le-rocher-qui-te-connait.webp"
     },
     {
       "id": "lazarus-assembly",
@@ -1545,7 +1573,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/lazarus-assembly.webp"
     },
     {
       "id": "encrevivante-le-livre-qui-vous-regarde",
@@ -1599,7 +1628,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/steel-stride-walker-front.webp"
     },
     {
       "id": "hearts-and-horns-maid-bar",
@@ -1617,7 +1647,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/hearts-and-horns-maid-bar.webp"
     },
     {
       "id": "world-hive-wars",
@@ -1752,7 +1783,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/le-vide-doit-manger.webp"
     },
     {
       "id": "la-riviere-des-absents",
@@ -1770,7 +1802,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/la-riviere-des-absents.webp"
     },
     {
       "id": "voie-13-peage-de-nuit",
@@ -1806,7 +1839,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/vesper-rite-les-dettes-de-la-maison-creuse.webp"
     },
     {
       "id": "tetracrypt-the-well",
@@ -1824,7 +1858,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/tetracrypt-the-well.webp"
     },
     {
       "id": "suture-noire-les-heritiers-du-gouffre",
@@ -1842,7 +1877,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/suture-noire-les-heritiers-du-gouffre.webp"
     },
     {
       "id": "spiralis-prototype",
@@ -1914,7 +1950,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/snake-no-signal.webp"
     },
     {
       "id": "rift-titan-protocol",
@@ -1932,7 +1969,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/rift-titan-protocol.webp"
     },
     {
       "id": "retro-room-prototype",
@@ -1950,7 +1988,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/retro-room-prototype.webp"
     },
     {
       "id": "pulse-rail",
@@ -1968,7 +2007,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/pulse-rail.webp"
     },
     {
       "id": "nocturne-dead-frequency",
@@ -2022,7 +2062,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/neon-descent.webp"
     },
     {
       "id": "mr-bean-total-chaos-collection",
@@ -2118,7 +2159,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/manga-break-le-dernier-brouillon.webp"
     },
     {
       "id": "kidz-tv-after-hours",
@@ -2190,7 +2232,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/black-gospel-the-ninth-cadaver.webp"
     },
     {
       "id": "bounce-arena-prototype-fan-jouable",
@@ -2227,7 +2270,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/black-signal-bastion-zero.webp"
     },
     {
       "id": "astral-dominion",
@@ -2245,7 +2289,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/astral-dominion.webp"
     },
     {
       "id": "arcade-null-high-score-protocol",
@@ -2318,7 +2363,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/brigade-premier-degre.webp"
     },
     {
       "id": "umbra-les-heures-noires",
@@ -2336,7 +2382,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/umbra-les-heures-noires.webp"
     },
     {
       "id": "nocturne-signal",
@@ -2354,7 +2401,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/nocturne-signal.webp"
     },
     {
       "id": "terra-testudo-les-mondes-dos",
@@ -2372,7 +2420,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/terra-testudo-les-mondes-dos.webp"
     },
     {
       "id": "strike-command-desert-thunder",
@@ -2390,7 +2439,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/strike-command-desert-thunder.webp"
     },
     {
       "id": "intravore",
@@ -2408,7 +2458,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/intravore.webp"
     },
     {
       "id": "nexus-of-torment",
@@ -2426,7 +2477,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/nexus-of-torment.webp"
     },
     {
       "id": "jawa-the-duskmen",
@@ -2463,7 +2515,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/mecha-overdrive.webp"
     },
     {
       "id": "spermatozoid-kart-omega",
@@ -2610,7 +2663,8 @@
       "screenshotFreshness": "requires-build-comparison",
       "captureVerifiedAt": null,
       "reviewer": null,
-      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1."
+      "notes": "À contrôler sur les références et le build du jeu avant toute mention de fidélité 1:1.",
+      "nativeCover": "assets/covers/gearstorm-boss-circuit.webp"
     },
     {
       "id": "aliens-tantalus-frontier",
@@ -3164,7 +3218,7 @@
     {
       "id": "the-tower-descent",
       "name": "The Tower Descent",
-      "productionLink": "https://github.com/darknigthmare/The-Descents/raw/refs/heads/main/releases/The-Tower-Descent-v0.12-Windows-x64.zip",
+      "productionLink": "https://darknigthmare.github.io/The-Descents/",
       "screenshotCount": 0,
       "historicalIllustrationStored": false,
       "priority": "P0",
@@ -3173,7 +3227,8 @@
       "screenshotFreshness": "awaiting-first-capture",
       "mediaPendingReview": true,
       "discoveredAt": "2026-12-01",
-      "nativeCover": "assets/covers/the-tower-descent.webp"
+      "nativeCover": "assets/covers/the-tower-descent.webp",
+      "supplementalSceneCount": 3
     },
     {
       "id": "the-eyes",
@@ -3187,12 +3242,13 @@
       "screenshotFreshness": "awaiting-first-capture",
       "mediaPendingReview": true,
       "discoveredAt": "2026-12-01",
-      "nativeCover": "assets/covers/the-eyes.webp"
+      "nativeCover": "assets/covers/the-eyes.webp",
+      "supplementalSceneCount": 3
     },
     {
       "id": "aliens-survivor",
       "name": "Aliens: Survivor",
-      "productionLink": "https://github.com/darknigthmare/Aliens-Survivor/archive/refs/heads/main.zip",
+      "productionLink": "https://aliens-survivor-nine.vercel.app/",
       "screenshotCount": 0,
       "historicalIllustrationStored": false,
       "priority": "P0",
@@ -3201,7 +3257,8 @@
       "screenshotFreshness": "awaiting-first-capture",
       "mediaPendingReview": true,
       "discoveredAt": "2026-12-01",
-      "nativeCover": "assets/covers/aliens-survivor.webp"
+      "nativeCover": "assets/covers/aliens-survivor.webp",
+      "supplementalSceneCount": 3
     },
     {
       "id": "death-stranding-2d",
@@ -3299,7 +3356,7 @@
       "screenshotFreshness": "awaiting-first-capture",
       "mediaPendingReview": true,
       "discoveredAt": "2026-12-01",
-      "nativeCover": "assets/covers/stargate-chevron.webp"
+      "conceptCover": "assets/covers/stargate-chevron.webp"
     }
   ]
 }

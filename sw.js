@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "launcher-";
-const CACHE_NAME = "launcher-shell-v36";
-const RUNTIME_CACHE = "launcher-media-runtime-v4";
+const CACHE_NAME = "launcher-shell-v37";
+const RUNTIME_CACHE = "launcher-media-runtime-v5";
 const MAX_RUNTIME_ENTRIES = 120;
 const APP_SHELL = [
   "/index.html",

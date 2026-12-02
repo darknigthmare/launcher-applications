@@ -1,6 +1,16 @@
 # Mon Launcher
 
-Version du dépôt **1.19.0** · **172 fiches, dont 159 jeux** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
+Version du dépôt **1.20.0** · **172 fiches, dont 159 jeux** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
+
+## Version 1.20 — Illustrations et genres de jeu (2 décembre 2026)
+
+Les 159 jeux indiquent leur genre précis dès la grille. La recherche reconnaît les sous-genres et les modes, et chaque fiche possède un lien direct. L’audit éditorial documente les 22 descriptions et accroches révisées. [Sources des fiches](docs/CATALOGUE_EDITORIAL_2026-12-02.json)
+
+Cinquante-cinq fiches reçoivent une nouvelle couverture. La version du launcher compte 103 couvertures avec provenance. Stargate Chevron présente une illustration de concept de l’arène d’Abydos. La visionneuse conserve le cadrage des images, leurs légendes et leurs sources. [Manifeste des images](assets/native-covers.json)
+
+Neuf vues documentées complètent les fiches d’Aliens: Survivor, de THE EYES et de The Tower Descent. Chaque scène porte sa légende et sa source.
+
+Aliens: Survivor et The Tower Descent proposent le jeu dans le navigateur et un téléchargement secondaire. [Aliens: Survivor](https://launcher-applications.vercel.app/?fiche=aliens-survivor) · [The Tower Descent](https://launcher-applications.vercel.app/?fiche=the-tower-descent)
 
 ## Version 1.19 — Catalogue par genre et par univers (1er décembre 2026)
 

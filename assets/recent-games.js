@@ -23,7 +23,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e0a84e",
     "presentation": "assets/presentations/aziz-la-lumiere-dort.png",
-    "image": "assets/previews/aziz-la-lumiere-dort.png"
+    "image": "assets/previews/aziz-la-lumiere-dort.png",
+    "playStyle": "Survival horror archéologique en 2,5D"
   },
   {
     "id": "scp-foundation-site-director",
@@ -50,7 +51,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#d3b35b",
     "presentation": "assets/presentations/scp-foundation-site-director.png",
-    "image": "assets/previews/scp-foundation-site-director.png"
+    "image": "assets/previews/scp-foundation-site-director.png",
+    "playStyle": "Construction et gestion de site"
   },
   {
     "id": "soma-massilia",
@@ -78,7 +80,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#21d8d1",
     "presentation": "assets/presentations/soma-massilia.png",
-    "image": "assets/previews/soma-massilia.png"
+    "image": "assets/previews/soma-massilia.png",
+    "playStyle": "Action-RPG d’infiltration cyberpunk"
   },
   {
     "id": "avp-hunt-hive-tcg",
@@ -105,7 +108,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#8bd64f",
     "presentation": "assets/presentations/avp-hunt-hive-tcg.png",
-    "image": "assets/previews/avp-hunt-hive-tcg.png"
+    "image": "assets/previews/avp-hunt-hive-tcg.png",
+    "playStyle": "Jeu de cartes tactique à trois voies"
   },
   {
     "id": "echobound",
@@ -131,7 +135,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#7a6cff",
     "presentation": "assets/presentations/echobound.png",
-    "image": "assets/previews/echobound.png"
+    "image": "assets/previews/echobound.png",
+    "playStyle": "Action-RPG d’exploration avec compagnon"
   },
   {
     "id": "deadwall-last-enclosure",
@@ -158,7 +163,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#d76a3c",
     "presentation": "assets/presentations/deadwall-last-enclosure.png",
-    "image": "assets/previews/deadwall-last-enclosure.png"
+    "image": "assets/previews/deadwall-last-enclosure.png",
+    "playStyle": "Survie, construction et défense de colonie"
   },
   {
     "id": "echo-rift",
@@ -185,7 +191,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#9b5cff",
     "presentation": "assets/presentations/echo-rift.png",
-    "image": "assets/previews/echo-rift.png"
+    "image": "assets/previews/echo-rift.png",
+    "playStyle": "Blind test musical"
   },
   {
     "id": "ombre-geek",
@@ -212,7 +219,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#ff4fa3",
     "presentation": "assets/presentations/ombre-geek.png",
-    "image": "assets/previews/ombre-geek.png"
+    "image": "assets/previews/ombre-geek.png",
+    "playStyle": "Quiz de silhouettes"
   },
   {
     "id": "son-of-a-legacy-forge",
@@ -238,7 +246,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#f07a3f",
     "presentation": "assets/presentations/son-of-a-legacy-forge.png",
-    "image": "assets/previews/son-of-a-legacy-forge.png"
+    "image": "assets/previews/son-of-a-legacy-forge.png",
+    "playStyle": "Action-RPG roguelite à héritiers"
   },
   {
     "id": "veilbound-les-visages-du-monde-brise",
@@ -265,7 +274,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#55c7bd",
     "presentation": "assets/presentations/veilbound-les-visages-du-monde-brise.png",
-    "image": "assets/previews/veilbound-les-visages-du-monde-brise.png"
+    "image": "assets/previews/veilbound-les-visages-du-monde-brise.png",
+    "playStyle": "Action-aventure à transformations"
   },
   {
     "id": "jingle-duel",
@@ -291,7 +301,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#ff4fa3",
     "presentation": "assets/presentations/jingle-duel.webp",
-    "image": "assets/previews/jingle-duel.webp"
+    "image": "assets/previews/jingle-duel.webp",
+    "playStyle": "Jeu musical d’imitation au micro"
   },
   {
     "id": "black-case-inventory-protocol",
@@ -318,7 +329,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#d6a64f",
     "presentation": "assets/presentations/black-case-inventory-protocol.webp",
-    "image": "assets/previews/black-case-inventory-protocol.webp"
+    "image": "assets/previews/black-case-inventory-protocol.webp",
+    "playStyle": "Puzzle de rangement sur grille"
   },
   {
     "id": "vitrineverse",
@@ -344,7 +356,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#ba7af5",
     "presentation": "assets/presentations/vitrineverse.webp",
-    "image": "assets/previews/vitrineverse.webp"
+    "image": "assets/previews/vitrineverse.webp",
+    "playStyle": "Collection et décoration en 2D"
   },
   {
     "id": "pip-le-tresor-des-huit-pattes",
@@ -370,7 +383,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#ef8f4f",
     "presentation": "assets/presentations/pip-le-tresor-des-huit-pattes.webp",
-    "image": "assets/previews/pip-le-tresor-des-huit-pattes.webp"
+    "image": "assets/previews/pip-le-tresor-des-huit-pattes.webp",
+    "playStyle": "Action-aventure en 3D"
   },
   {
     "id": "elyra-grand-pas",
@@ -397,7 +411,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#d96f50",
     "presentation": "assets/presentations/elyra-grand-pas.webp",
-    "image": "assets/previews/elyra-grand-pas.webp"
+    "image": "assets/previews/elyra-grand-pas.webp",
+    "playStyle": "Aventure mobile au podomètre"
   },
   {
     "id": "le-seuil-noir-protocole-orphee",
@@ -421,7 +436,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e949c1",
     "presentation": "assets/presentations/le-seuil-noir-protocole-orphee.webp",
-    "image": "assets/previews/le-seuil-noir-protocole-orphee.webp"
+    "image": "assets/previews/le-seuil-noir-protocole-orphee.webp",
+    "playStyle": "Survival horror d’exploration et d’extraction"
   },
   {
     "id": "le-registre-creux-les-epreuves-du-solde",
@@ -445,7 +461,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e98449",
     "presentation": "assets/presentations/le-registre-creux-les-epreuves-du-solde.webp",
-    "image": "assets/previews/le-registre-creux-les-epreuves-du-solde.webp"
+    "image": "assets/previews/le-registre-creux-les-epreuves-du-solde.webp",
+    "playStyle": "Épreuves de survie horrifique en 3D"
   },
   {
     "id": "echo-drive",
@@ -469,7 +486,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e9e349",
     "presentation": "assets/presentations/echo-drive.webp",
-    "image": "assets/previews/echo-drive.webp"
+    "image": "assets/previews/echo-drive.webp",
+    "playStyle": "Arcade rythmique à partir de ta musique"
   },
   {
     "id": "derriere-le-tain",
@@ -493,31 +511,33 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e949db",
     "presentation": "assets/presentations/derriere-le-tain.webp",
-    "image": "assets/previews/derriere-le-tain.webp"
+    "image": "assets/previews/derriere-le-tain.webp",
+    "playStyle": "Horreur à la première personne"
   },
   {
     "id": "dustline-last-convoy",
     "name": "DUSTLINE: LAST CONVOY",
     "category": "Jeux",
     "gameKind": "Jeux originaux",
-    "genre": "Stratégie & tactique",
+    "genre": "Action & tir",
     "baseGame": "",
-    "description": "Pilote le Vesper, dernier véhicule capable d’escorter un cœur de purification de Cinder jusqu’à Haven. Tiens le convoi en mouvement et ouvre sa route dans un monde post-apocalyptique.",
-    "pitch": "Le cœur de purification doit atteindre Haven. Prends le volant du dernier convoi.",
+    "description": "Le dernier cœur de purification doit rejoindre Haven depuis Cinder. Choisis ton véhicule Orison, maintiens le convoi en mouvement et repousse les assaillants qui tentent de monter à bord pendant la traversée du désert.",
+    "pitch": "Prends le volant d’un véhicule Orison et garde le cœur de purification à bord jusqu’à Haven.",
     "tags": [
       "Jeu original",
-      "Stratégie & tactique",
-      "Stratégie",
-      "Survie",
-      "Rythme",
-      "Action"
+      "Action & tir",
+      "Conduite",
+      "Escorte",
+      "Convoi",
+      "Abordage"
     ],
     "icon": "DL",
     "link": "https://dustline-last-convoy.vercel.app",
     "status": "Vercel",
     "accent": "#d949e9",
     "presentation": "assets/presentations/dustline-last-convoy.webp",
-    "image": "assets/previews/dustline-last-convoy.webp"
+    "image": "assets/previews/dustline-last-convoy.webp",
+    "playStyle": "Action et conduite de convoi"
   },
   {
     "id": "fractal-chaos-recursive-rift",
@@ -541,7 +561,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#9ce949",
     "presentation": "assets/presentations/fractal-chaos-recursive-rift.webp",
-    "image": "assets/previews/fractal-chaos-recursive-rift.webp"
+    "image": "assets/previews/fractal-chaos-recursive-rift.webp",
+    "playStyle": "Roguelite d’action à armes fractales"
   },
   {
     "id": "chord-of-dread",
@@ -565,7 +586,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49a6e9",
     "presentation": "assets/presentations/chord-of-dread.webp",
-    "image": "assets/previews/chord-of-dread.webp"
+    "image": "assets/previews/chord-of-dread.webp",
+    "playStyle": "Jeu de rythme horrifique à cinq pistes"
   },
   {
     "id": "croq-collect-le-tresor-au-fond-du-paquet",
@@ -589,7 +611,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49c3e9",
     "presentation": "assets/presentations/croq-collect-le-tresor-au-fond-du-paquet.webp",
-    "image": "assets/previews/croq-collect-le-tresor-au-fond-du-paquet.webp"
+    "image": "assets/previews/croq-collect-le-tresor-au-fond-du-paquet.webp",
+    "playStyle": "Simulation de collection en 3D"
   },
   {
     "id": "echo-forest",
@@ -613,7 +636,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#d1e949",
     "presentation": "assets/presentations/echo-forest.webp",
-    "image": "assets/previews/echo-forest.webp"
+    "image": "assets/previews/echo-forest.webp",
+    "playStyle": "Exploration horrifique et collecte"
   },
   {
     "id": "l-envers-service-de-nuit",
@@ -637,7 +661,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#7c49e9",
     "presentation": "assets/presentations/l-envers-service-de-nuit.webp",
-    "image": "assets/previews/l-envers-service-de-nuit.webp"
+    "image": "assets/previews/l-envers-service-de-nuit.webp",
+    "playStyle": "Enquête paranormale en vue subjective"
   },
   {
     "id": "carrion-walk-la-faim-des-rues",
@@ -661,7 +686,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e949ac",
     "presentation": "assets/presentations/carrion-walk-la-faim-des-rues.webp",
-    "image": "assets/previews/carrion-walk-la-faim-des-rues.webp"
+    "image": "assets/previews/carrion-walk-la-faim-des-rues.webp",
+    "playStyle": "Survie dans la peau d’un zombie"
   },
   {
     "id": "feather-beat-parade-nuptiale",
@@ -685,31 +711,32 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49e991",
     "presentation": "assets/presentations/feather-beat-parade-nuptiale.webp",
-    "image": "assets/previews/feather-beat-parade-nuptiale.webp"
+    "image": "assets/previews/feather-beat-parade-nuptiale.webp",
+    "playStyle": "Jeu de danse rythmique"
   },
   {
     "id": "l-envers-du-salut",
     "name": "L’Envers du Salut",
     "category": "Jeux",
     "gameKind": "Jeux originaux",
-    "genre": "Survie & horreur",
+    "genre": "RPG & progression",
     "baseGame": "",
-    "description": "Le Paradis promet la paix, mais efface les souvenirs et l'identité des âmes qu'il juge impures. L'Enfer est devenu le refuge de celles qui refusent de disparaître. Découvre ce qui se cache derrière le salut et ce qu'il reste à préserver de soi.",
-    "pitch": "Les portes du Paradis sont ouvertes. Tes souvenirs y survivront-ils ?",
+    "description": "Le Paradis efface les souvenirs des âmes qu’il juge impures. L’Enfer recueille celles qui refusent de disparaître. Armé de la Lame du Verdict, parle aux habitants et décide qui combattre ou épargner. Le sort des deux mondes dépend de ces choix.",
+    "pitch": "La Lame du Verdict est entre tes mains. À toi de décider quelles âmes elle épargnera.",
     "tags": [
       "Jeu original",
-      "Survie & horreur",
-      "Survie",
-      "Rythme",
-      "Stratégie",
-      "RPG"
+      "RPG & progression",
+      "Action-RPG",
+      "2D",
+      "Choix narratifs"
     ],
     "icon": "LE",
     "link": "https://l-envers-du-salut.vercel.app",
     "status": "Vercel",
     "accent": "#49d3e9",
     "presentation": "assets/presentations/l-envers-du-salut.webp",
-    "image": "assets/previews/l-envers-du-salut.webp"
+    "image": "assets/previews/l-envers-du-salut.webp",
+    "playStyle": "Action-RPG narratif en 2D"
   },
   {
     "id": "chrono-recoil",
@@ -735,7 +762,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "presentation": "assets/presentations/chrono-recoil.webp",
     "image": "assets/previews/chrono-recoil.webp",
     "sourceRepository": "https://github.com/darknigthmare/chrono-recoil",
-    "sourceVersion": "1.6.0"
+    "sourceVersion": "1.6.0",
+    "playStyle": "Tir rythmique à rebours"
   },
   {
     "id": "dicebound-rpg",
@@ -759,7 +787,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49e991",
     "presentation": "assets/presentations/dicebound-rpg.webp",
-    "image": "assets/previews/dicebound-rpg.webp"
+    "image": "assets/previews/dicebound-rpg.webp",
+    "playStyle": "RPG tactique aux dés"
   },
   {
     "id": "fractal-chaos-studio",
@@ -782,7 +811,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#b149e9",
     "presentation": "assets/presentations/fractal-chaos-studio.webp",
-    "image": "assets/previews/fractal-chaos-studio.webp"
+    "image": "assets/previews/fractal-chaos-studio.webp",
+    "playStyle": "Puzzle d’observation de fractales"
   },
   {
     "id": "echo-weave",
@@ -806,30 +836,33 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49e98e",
     "presentation": "assets/presentations/echo-weave.webp",
-    "image": "assets/previews/echo-weave.webp"
+    "image": "assets/previews/echo-weave.webp",
+    "playStyle": "Puzzle musical gestuel"
   },
   {
     "id": "eclipse-frontline-afterfall",
     "name": "Eclipse Frontline: Afterfall",
     "category": "Jeux",
     "gameKind": "Jeux originaux",
-    "genre": "Stratégie & tactique",
+    "genre": "Action & tir",
     "baseGame": "",
-    "description": "Tiens face aux ennemis et fais pleuvoir tes tirs autour de toi. Dans cette survie vue du dessus, chaque instant gagné prolonge le combat.",
-    "pitch": "Garde les ennemis à distance et tiens une seconde de plus.",
+    "description": "Choisis ton héroïne et déplace-toi entre les hordes qui convergent sur elle. Tes armes tirent sur les ennemis les plus proches. À toi de trouver une trajectoire, de déclencher ta compétence au bon moment et de préparer la prochaine incursion.",
+    "pitch": "Faufile-toi entre les hordes pendant que ton arsenal couvre ta retraite.",
     "tags": [
       "Jeu original",
-      "Stratégie & tactique",
-      "Rythme",
-      "Stratégie",
-      "Action"
+      "Action & tir",
+      "Survivor-like",
+      "Roguelite",
+      "Tir automatique",
+      "Vue du dessus"
     ],
     "icon": "EF",
     "link": "https://eclipse-frontline-afterfall.vercel.app",
     "status": "Vercel",
     "accent": "#e9b649",
     "presentation": "assets/presentations/eclipse-frontline-afterfall.webp",
-    "image": "assets/previews/eclipse-frontline-afterfall.webp"
+    "image": "assets/previews/eclipse-frontline-afterfall.webp",
+    "playStyle": "Survivor-like en vue du dessus"
   },
   {
     "id": "le-rocher-qui-te-connait",
@@ -853,7 +886,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e949e3",
     "presentation": "assets/presentations/le-rocher-qui-te-connait.webp",
-    "image": "assets/previews/le-rocher-qui-te-connait.webp"
+    "image": "assets/previews/le-rocher-qui-te-connait.webp",
+    "playStyle": "Enquête horrifique en pseudo-3D"
   },
   {
     "id": "lazarus-assembly",
@@ -877,7 +911,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49b6e9",
     "presentation": "assets/presentations/lazarus-assembly.webp",
-    "image": "assets/previews/lazarus-assembly.webp"
+    "image": "assets/previews/lazarus-assembly.webp",
+    "playStyle": "Simulation de création et de soin d’un revenant"
   },
   {
     "id": "encrevivante-le-livre-qui-vous-regarde",
@@ -901,7 +936,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#94e949",
     "presentation": "assets/presentations/encrevivante-le-livre-qui-vous-regarde.webp",
-    "image": "assets/previews/encrevivante-le-livre-qui-vous-regarde.webp"
+    "image": "assets/previews/encrevivante-le-livre-qui-vous-regarde.webp",
+    "playStyle": "Livre-jeu à choix multiples"
   },
   {
     "id": "emu-simulator-la-longue-marche",
@@ -925,7 +961,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49e9e9",
     "presentation": "assets/presentations/emu-simulator-la-longue-marche.webp",
-    "image": "assets/previews/emu-simulator-la-longue-marche.webp"
+    "image": "assets/previews/emu-simulator-la-longue-marche.webp",
+    "playStyle": "Survie animalière en vue du dessus"
   },
   {
     "id": "steel-stride-walker-front",
@@ -934,8 +971,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Action & tir",
     "baseGame": "",
-    "description": "Pilote un marcheur de combat et dirige tes tirs dans les affrontements vus du dessus. Déplacement et visée se répondent : choisis tes positions pour tenir le front.",
-    "pitch": "Mets le marcheur en mouvement, garde tes cibles en joue et tiens le front.",
+    "description": "Au garage de Cinderhold, équipe les points d’emport de ton marcheur. Sur le terrain, pilote et vise indépendamment. Ouvre une route au convoi, défends un relais ou attaque le pont de Hollow Gap avant de revenir adapter ton châssis.",
+    "pitch": "Prépare ton marcheur à Cinderhold, puis pilote et vise dans deux directions différentes.",
     "tags": [
       "Jeu original",
       "Action & tir",
@@ -948,7 +985,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e94954",
     "presentation": "assets/presentations/steel-stride-walker-front.webp",
-    "image": "assets/previews/steel-stride-walker-front.webp"
+    "image": "assets/previews/steel-stride-walker-front.webp",
+    "playStyle": "Tir tactique à deux sticks"
   },
   {
     "id": "hearts-and-horns-maid-bar",
@@ -972,7 +1010,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e94989",
     "presentation": "assets/presentations/hearts-and-horns-maid-bar.webp",
-    "image": "assets/previews/hearts-and-horns-maid-bar.webp"
+    "image": "assets/previews/hearts-and-horns-maid-bar.webp",
+    "playStyle": "Gestion de bar et visual novel romantique"
   },
   {
     "id": "world-hive-wars",
@@ -995,7 +1034,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e94991",
     "presentation": "assets/presentations/world-hive-wars.webp",
-    "image": "assets/previews/world-hive-wars.jpg"
+    "image": "assets/previews/world-hive-wars.jpg",
+    "playStyle": "Stratégie de campagne et tactique d’escouade"
   },
   {
     "id": "tiffany-pixelverse-omniverse",
@@ -1018,7 +1058,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e9a949",
     "presentation": "assets/presentations/tiffany-pixelverse-omniverse.webp",
-    "image": "assets/previews/tiffany-pixelverse-omniverse.webp"
+    "image": "assets/previews/tiffany-pixelverse-omniverse.webp",
+    "playStyle": "Plateforme et action en 2D"
   },
   {
     "id": "dead-feed",
@@ -1041,7 +1082,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#c649e9",
     "presentation": "assets/presentations/dead-feed.webp",
-    "image": "assets/previews/dead-feed.webp"
+    "image": "assets/previews/dead-feed.webp",
+    "playStyle": "Horreur et surveillance de directs"
   },
   {
     "id": "xeno-trace",
@@ -1064,7 +1106,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#5949e9",
     "presentation": "assets/presentations/xeno-trace.webp",
-    "image": "assets/previews/xeno-trace.webp"
+    "image": "assets/previews/xeno-trace.webp",
+    "playStyle": "Chasse et collection géolocalisées"
   },
   {
     "id": "digirift-go",
@@ -1087,7 +1130,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49e9b6",
     "presentation": "assets/presentations/digirift-go.webp",
-    "image": "assets/previews/digirift-go.webp"
+    "image": "assets/previews/digirift-go.webp",
+    "playStyle": "Chasse aux créatures géolocalisée"
   },
   {
     "id": "duel-spirits-worldbound",
@@ -1110,7 +1154,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e949d3",
     "presentation": "assets/presentations/duel-spirits-worldbound.webp",
-    "image": "assets/previews/duel-spirits-worldbound.webp"
+    "image": "assets/previews/duel-spirits-worldbound.webp",
+    "playStyle": "Chasse géolocalisée et duels de monstres"
   },
   {
     "id": "le-vide-doit-manger",
@@ -1133,7 +1178,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#a9e949",
     "presentation": "assets/presentations/le-vide-doit-manger.webp",
-    "image": "assets/previews/le-vide-doit-manger.webp"
+    "image": "assets/previews/le-vide-doit-manger.webp",
+    "playStyle": "Jeu incrémental de collection"
   },
   {
     "id": "la-riviere-des-absents",
@@ -1157,7 +1203,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49e9c9",
     "presentation": "assets/presentations/la-riviere-des-absents.webp",
-    "image": "assets/previews/la-riviere-des-absents.webp"
+    "image": "assets/previews/la-riviere-des-absents.webp",
+    "playStyle": "Jeu de plateau coopératif"
   },
   {
     "id": "voie-13-peage-de-nuit",
@@ -1181,7 +1228,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#7449e9",
     "presentation": "assets/presentations/voie-13-peage-de-nuit.webp",
-    "image": "assets/previews/voie-13-peage-de-nuit.webp"
+    "image": "assets/previews/voie-13-peage-de-nuit.webp",
+    "playStyle": "Simulation d’inspection horrifique"
   },
   {
     "id": "vesper-rite-les-dettes-de-la-maison-creuse",
@@ -1202,7 +1250,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#496ce9",
     "presentation": "assets/presentations/vesper-rite-les-dettes-de-la-maison-creuse.webp",
-    "image": "assets/previews/vesper-rite-les-dettes-de-la-maison-creuse.webp"
+    "image": "assets/previews/vesper-rite-les-dettes-de-la-maison-creuse.webp",
+    "playStyle": "RPG d’exploration et de rituels"
   },
   {
     "id": "tetracrypt-the-well",
@@ -1226,7 +1275,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#81e949",
     "presentation": "assets/presentations/tetracrypt-the-well.webp",
-    "image": "assets/previews/tetracrypt-the-well.webp"
+    "image": "assets/previews/tetracrypt-the-well.webp",
+    "playStyle": "Puzzle de blocs horrifique"
   },
   {
     "id": "suture-noire-les-heritiers-du-gouffre",
@@ -1250,7 +1300,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e95f49",
     "presentation": "assets/presentations/suture-noire-les-heritiers-du-gouffre.webp",
-    "image": "assets/previews/suture-noire-les-heritiers-du-gouffre.webp"
+    "image": "assets/previews/suture-noire-les-heritiers-du-gouffre.webp",
+    "playStyle": "RPG tactique de capture et de fusion"
   },
   {
     "id": "spiralis-prototype",
@@ -1274,7 +1325,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#499ee9",
     "presentation": "assets/presentations/spiralis-prototype.webp",
-    "image": "assets/previews/spiralis-prototype.webp"
+    "image": "assets/previews/spiralis-prototype.webp",
+    "playStyle": "Exploration et enquête horrifiques"
   },
   {
     "id": "souvenirs-retrouves",
@@ -1297,7 +1349,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e949e9",
     "presentation": "assets/presentations/souvenirs-retrouves.webp",
-    "image": "assets/previews/souvenirs-retrouves.webp"
+    "image": "assets/previews/souvenirs-retrouves.webp",
+    "playStyle": "Exploration d’un musée interactif"
   },
   {
     "id": "soleil-mort",
@@ -1320,7 +1373,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e98c49",
     "presentation": "assets/presentations/soleil-mort.webp",
-    "image": "assets/previews/soleil-mort.webp"
+    "image": "assets/previews/soleil-mort.webp",
+    "playStyle": "Survival horror en 3D"
   },
   {
     "id": "snake-no-signal",
@@ -1344,7 +1398,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49e971",
     "presentation": "assets/presentations/snake-no-signal.webp",
-    "image": "assets/previews/snake-no-signal.webp"
+    "image": "assets/previews/snake-no-signal.webp",
+    "playStyle": "Snake horrifique en 3D"
   },
   {
     "id": "rift-titan-protocol",
@@ -1367,7 +1422,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#cb49e9",
     "presentation": "assets/presentations/rift-titan-protocol.webp",
-    "image": "assets/previews/rift-titan-protocol.webp"
+    "image": "assets/previews/rift-titan-protocol.webp",
+    "playStyle": "Rail shooter en 3D"
   },
   {
     "id": "retro-room-prototype",
@@ -1391,7 +1447,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e9c649",
     "presentation": "assets/presentations/retro-room-prototype.webp",
-    "image": "assets/previews/retro-room-prototype.webp"
+    "image": "assets/previews/retro-room-prototype.webp",
+    "playStyle": "Exploration d’une collection rétro en 3D"
   },
   {
     "id": "pulse-rail",
@@ -1414,7 +1471,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#c349e9",
     "presentation": "assets/presentations/pulse-rail.webp",
-    "image": "assets/previews/pulse-rail.webp"
+    "image": "assets/previews/pulse-rail.webp",
+    "playStyle": "Jeu de rythme sur rail"
   },
   {
     "id": "nocturne-dead-frequency",
@@ -1438,7 +1496,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49aee9",
     "presentation": "assets/presentations/nocturne-dead-frequency.webp",
-    "image": "assets/previews/nocturne-dead-frequency.webp"
+    "image": "assets/previews/nocturne-dead-frequency.webp",
+    "playStyle": "Jeu de rythme horrifique à quatre pistes"
   },
   {
     "id": "neon-rift-racers",
@@ -1460,7 +1519,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e949ac",
     "presentation": "assets/presentations/neon-rift-racers.webp",
-    "image": "assets/previews/neon-rift-racers.webp"
+    "image": "assets/previews/neon-rift-racers.webp",
+    "playStyle": "Course antigravité"
   },
   {
     "id": "neon-descent",
@@ -1484,7 +1544,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e649e9",
     "presentation": "assets/presentations/neon-descent.webp",
-    "image": "assets/previews/neon-descent.webp"
+    "image": "assets/previews/neon-descent.webp",
+    "playStyle": "FPS de survie en arène"
   },
   {
     "id": "mr-bean-total-chaos-collection",
@@ -1507,7 +1568,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49e94c",
     "presentation": "assets/presentations/mr-bean-total-chaos-collection.webp",
-    "image": "assets/previews/mr-bean-total-chaos-collection.webp"
+    "image": "assets/previews/mr-bean-total-chaos-collection.webp",
+    "playStyle": "Compilation de mini-jeux comiques"
   },
   {
     "id": "moustique-the-video-game",
@@ -1530,7 +1592,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#a149e9",
     "presentation": "assets/presentations/moustique-the-video-game.webp",
-    "image": "assets/previews/moustique-the-video-game.jpg"
+    "image": "assets/previews/moustique-the-video-game.jpg",
+    "playStyle": "Vol et infiltration en 3D"
   },
   {
     "id": "moonlit-maid-cafe-simulator",
@@ -1552,7 +1615,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e9496c",
     "presentation": "assets/presentations/moonlit-maid-cafe-simulator.webp",
-    "image": "assets/previews/moonlit-maid-cafe-simulator.webp"
+    "image": "assets/previews/moonlit-maid-cafe-simulator.webp",
+    "playStyle": "Gestion et service de café"
   },
   {
     "id": "meme-battle-internet-legends",
@@ -1574,7 +1638,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#c3e949",
     "presentation": "assets/presentations/meme-battle-internet-legends.webp",
-    "image": "assets/previews/meme-battle-internet-legends.webp"
+    "image": "assets/previews/meme-battle-internet-legends.webp",
+    "playStyle": "Combat arcade en 2D"
   },
   {
     "id": "manga-break-le-dernier-brouillon",
@@ -1597,7 +1662,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#b1e949",
     "presentation": "assets/presentations/manga-break-le-dernier-brouillon.webp",
-    "image": "assets/previews/manga-break-le-dernier-brouillon.webp"
+    "image": "assets/previews/manga-break-le-dernier-brouillon.webp",
+    "playStyle": "Action en 2D dans les cases d’un manga"
   },
   {
     "id": "kidz-tv-after-hours",
@@ -1621,7 +1687,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49e97e",
     "presentation": "assets/presentations/kidz-tv-after-hours.webp",
-    "image": "assets/previews/kidz-tv-after-hours.webp"
+    "image": "assets/previews/kidz-tv-after-hours.webp",
+    "playStyle": "Survival horror en vue subjective"
   },
   {
     "id": "harmonic-terraform",
@@ -1645,7 +1712,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49bee9",
     "presentation": "assets/presentations/harmonic-terraform.webp",
-    "image": "assets/previews/harmonic-terraform.webp"
+    "image": "assets/previews/harmonic-terraform.webp",
+    "playStyle": "Plateforme musicale"
   },
   {
     "id": "gamevault-room-3d",
@@ -1669,7 +1737,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e949b9",
     "presentation": "assets/presentations/gamevault-room-3d.webp",
-    "image": "assets/previews/gamevault-room-3d.webp"
+    "image": "assets/previews/gamevault-room-3d.webp",
+    "playStyle": "Simulation de salle de collection"
   },
   {
     "id": "black-gospel-the-ninth-cadaver",
@@ -1693,7 +1762,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e649e9",
     "presentation": "assets/presentations/black-gospel-the-ninth-cadaver.webp",
-    "image": "assets/previews/black-gospel-the-ninth-cadaver.webp"
+    "image": "assets/previews/black-gospel-the-ninth-cadaver.webp",
+    "playStyle": "Rail shooter horrifique"
   },
   {
     "id": "bounce-arena-prototype-fan-jouable",
@@ -1716,7 +1786,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49e98e",
     "presentation": "assets/presentations/bounce-arena-prototype-fan-jouable.webp",
-    "image": "assets/previews/bounce-arena-prototype-fan-jouable.webp"
+    "image": "assets/previews/bounce-arena-prototype-fan-jouable.webp",
+    "playStyle": "Jeu d’adresse et de ricochets"
   },
   {
     "id": "black-signal-bastion-zero",
@@ -1740,7 +1811,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e949e9",
     "presentation": "assets/presentations/black-signal-bastion-zero.webp",
-    "image": "assets/previews/black-signal-bastion-zero.webp"
+    "image": "assets/previews/black-signal-bastion-zero.webp",
+    "playStyle": "FPS roguelite de survie en arène"
   },
   {
     "id": "astral-dominion",
@@ -1764,7 +1836,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49c1e9",
     "presentation": "assets/presentations/astral-dominion.webp",
-    "image": "assets/previews/astral-dominion.webp"
+    "image": "assets/previews/astral-dominion.webp",
+    "playStyle": "Stratégie spatiale et conquête planétaire"
   },
   {
     "id": "arcade-null-high-score-protocol",
@@ -1788,7 +1861,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#7ce949",
     "presentation": "assets/presentations/arcade-null-high-score-protocol.webp",
-    "image": "assets/previews/arcade-null-high-score-protocol.webp"
+    "image": "assets/previews/arcade-null-high-score-protocol.webp",
+    "playStyle": "Observation d’anomalies et mini-jeux d’arcade"
   },
   {
     "id": "good-morning-hollowbrook",
@@ -1812,7 +1886,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e97c49",
     "presentation": "assets/presentations/good-morning-hollowbrook.webp",
-    "image": "assets/previews/good-morning-hollowbrook.webp"
+    "image": "assets/previews/good-morning-hollowbrook.webp",
+    "playStyle": "Horreur psychologique en vue subjective"
   },
   {
     "id": "petits-poissons-red-tide",
@@ -1835,7 +1910,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#c6e949",
     "presentation": "assets/presentations/petits-poissons-red-tide.webp",
-    "image": "assets/previews/petits-poissons-red-tide.webp"
+    "image": "assets/previews/petits-poissons-red-tide.webp",
+    "playStyle": "Jeu de plateau de poursuite"
   },
   {
     "id": "brigade-premier-degre",
@@ -1856,7 +1932,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e95c49",
     "presentation": "assets/presentations/brigade-premier-degre.webp",
-    "image": "assets/previews/brigade-premier-degre.webp"
+    "image": "assets/previews/brigade-premier-degre.webp",
+    "playStyle": "Enquête policière humoristique"
   },
   {
     "id": "umbra-les-heures-noires",
@@ -1880,7 +1957,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#8ee949",
     "presentation": "assets/presentations/umbra-les-heures-noires.webp",
-    "image": "assets/previews/umbra-les-heures-noires.webp"
+    "image": "assets/previews/umbra-les-heures-noires.webp",
+    "playStyle": "Exploration horrifique et extraction"
   },
   {
     "id": "nocturne-signal",
@@ -1904,7 +1982,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#49e9b1",
     "presentation": "assets/presentations/nocturne-signal.webp",
-    "image": "assets/previews/nocturne-signal.webp"
+    "image": "assets/previews/nocturne-signal.webp",
+    "playStyle": "Jeu de rythme horrifique à cinq voies"
   },
   {
     "id": "terra-testudo-les-mondes-dos",
@@ -1928,7 +2007,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e98949",
     "presentation": "assets/presentations/terra-testudo-les-mondes-dos.webp",
-    "image": "assets/previews/terra-testudo-les-mondes-dos.webp"
+    "image": "assets/previews/terra-testudo-les-mondes-dos.webp",
+    "playStyle": "Construction et défense de ville mobile"
   },
   {
     "id": "strike-command-desert-thunder",
@@ -1951,7 +2031,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#495ce9",
     "presentation": "assets/presentations/strike-command-desert-thunder.webp",
-    "image": "assets/previews/strike-command-desert-thunder.webp"
+    "image": "assets/previews/strike-command-desert-thunder.webp",
+    "playStyle": "Action tactique en hélicoptère"
   },
   {
     "id": "intravore",
@@ -1977,7 +2058,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#31d8c7",
     "presentation": "assets/presentations/intravore.webp",
-    "image": "assets/previews/intravore.webp"
+    "image": "assets/previews/intravore.webp",
+    "playStyle": "Action-RPG de chasse aux titans"
   },
   {
     "id": "nexus-of-torment",
@@ -2003,7 +2085,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#c43cff",
     "presentation": "assets/presentations/nexus-of-torment.webp",
-    "image": "assets/previews/nexus-of-torment.webp"
+    "image": "assets/previews/nexus-of-torment.webp",
+    "playStyle": "FPS de survie contre des hordes"
   },
   {
     "id": "jawa-the-duskmen",
@@ -2029,7 +2112,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e4a84f",
     "presentation": "assets/presentations/jawa-the-duskmen.webp",
-    "image": "assets/previews/jawa-the-duskmen.webp"
+    "image": "assets/previews/jawa-the-duskmen.webp",
+    "playStyle": "Gestion de clan et commerce de récupération"
   },
   {
     "id": "mecha-overdrive",
@@ -2055,7 +2139,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#51b6ff",
     "presentation": "assets/presentations/mecha-overdrive.webp",
-    "image": "assets/previews/mecha-overdrive.webp"
+    "image": "assets/previews/mecha-overdrive.webp",
+    "playStyle": "Course arcade de méchas"
   },
   {
     "id": "spermatozoid-kart-omega",
@@ -2081,7 +2166,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#68f0dc",
     "presentation": "assets/presentations/spermatozoid-kart-omega.webp",
-    "image": "assets/previews/spermatozoid-kart-omega.webp"
+    "image": "assets/previews/spermatozoid-kart-omega.webp",
+    "playStyle": "Course de karts arcade"
   },
   {
     "id": "riff-rush",
@@ -2107,7 +2193,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#c347ff",
     "presentation": "assets/presentations/riff-rush.webp",
-    "image": "assets/previews/riff-rush.webp"
+    "image": "assets/previews/riff-rush.webp",
+    "playStyle": "Course musicale rythmique"
   },
   {
     "id": "backrooms-liminal-escape",
@@ -2133,7 +2220,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#e2cf73",
     "presentation": "assets/presentations/backrooms-liminal-escape.webp",
-    "image": "assets/previews/backrooms-liminal-escape.webp"
+    "image": "assets/previews/backrooms-liminal-escape.webp",
+    "playStyle": "Exploration et survie horrifiques"
   },
   {
     "id": "malaise-party",
@@ -2159,7 +2247,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "accent": "#db496f",
     "presentation": "assets/presentations/malaise-party.webp",
     "image": "assets/previews/malaise-party.webp",
-    "accessPolicy": "vercel-sso"
+    "accessPolicy": "vercel-sso",
+    "playStyle": "Party game horrifique en multijoueur local"
   },
   {
     "id": "neon-clash-arena-protocol",
@@ -2184,7 +2273,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#ff3ed1",
     "presentation": "assets/presentations/neon-clash-arena-protocol.webp",
-    "image": "assets/previews/neon-clash-arena-protocol.webp"
+    "image": "assets/previews/neon-clash-arena-protocol.webp",
+    "playStyle": "Combat d’arcade en arène"
   },
   {
     "id": "planck-antimatter-dominion",
@@ -2210,7 +2300,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#8a6cff",
     "presentation": "assets/presentations/planck-antimatter-dominion.webp",
-    "image": "assets/previews/planck-antimatter-dominion.webp"
+    "image": "assets/previews/planck-antimatter-dominion.webp",
+    "playStyle": "Stratégie de conquête spatiale"
   },
   {
     "id": "the-house-of-the-dead-25d",
@@ -2238,7 +2329,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "image": "assets/previews/the-house-of-the-dead-25d.webp",
     "includedModes": [
       "Dossier Curien (sources du projet)"
-    ]
+    ],
+    "playStyle": "Rail shooter horrifique en 2,5D"
   },
   {
     "id": "gearstorm-boss-circuit",
@@ -2263,7 +2355,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Vercel",
     "accent": "#36c8f4",
     "presentation": "assets/presentations/gearstorm-boss-circuit.webp",
-    "image": "assets/previews/gearstorm-boss-circuit.webp"
+    "image": "assets/previews/gearstorm-boss-circuit.webp",
+    "playStyle": "Boss rush de méchas en 2D"
   },
   {
     "id": "aliens-tantalus-frontier",
@@ -2292,7 +2385,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "image": "assets/previews/aliens-tantalus-frontier.webp",
     "includedModes": [
       "Xeno Trials"
-    ]
+    ],
+    "playStyle": "Metroidvania tactique en 2D"
   },
   {
     "category": "Jeux",
@@ -2324,7 +2418,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "recoveredGame": true,
     "includedModes": [
       "Armax Relay Clash — Les Dettes de Nacre"
-    ]
+    ],
+    "playStyle": "RPG d’escouade à jauges d’action"
   },
   {
     "category": "Jeux",
@@ -2352,7 +2447,8 @@ window.LAUNCHER_RECENT_GAMES = [
       "Fan game"
     ],
     "accent": "#b64a48",
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "Combat en duel de créatures B.O.W."
   },
   {
     "category": "Jeux",
@@ -2381,7 +2477,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "accent": "#c95bc5",
     "recoveredGame": true,
     "sourceRepository": "https://github.com/darknigthmare/CainOS",
-    "sourceVersion": "0.7.0"
+    "sourceVersion": "0.7.0",
+    "playStyle": "Combat en duel en 2D"
   },
   {
     "category": "Jeux",
@@ -2409,7 +2506,8 @@ window.LAUNCHER_RECENT_GAMES = [
       "Fan game"
     ],
     "accent": "#986cd9",
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "Duel de cartes et construction de decks"
   },
   {
     "category": "Jeux",
@@ -2438,7 +2536,8 @@ window.LAUNCHER_RECENT_GAMES = [
       "Roguelite"
     ],
     "accent": "#835ef0",
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "Roguelite de combat magique en arène 3D"
   },
   {
     "category": "Jeux",
@@ -2469,7 +2568,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "accent": "#418eaa",
     "recoveredGame": true,
     "sourceVersion": "8.6.0",
-    "sourceRepository": "https://github.com/darknigthmare/riftcasters-chaos-anglers"
+    "sourceRepository": "https://github.com/darknigthmare/riftcasters-chaos-anglers",
+    "playStyle": "FPS d’exploration"
   },
   {
     "category": "Jeux",
@@ -2497,7 +2597,8 @@ window.LAUNCHER_RECENT_GAMES = [
       "Campagne"
     ],
     "accent": "#4db49d",
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "Survival horror d’extraction"
   },
   {
     "category": "Jeux",
@@ -2525,7 +2626,8 @@ window.LAUNCHER_RECENT_GAMES = [
       "Hordes"
     ],
     "accent": "#c76a3e",
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "Tir de survie à trois voies"
   },
   {
     "category": "Jeux",
@@ -2553,7 +2655,8 @@ window.LAUNCHER_RECENT_GAMES = [
       "Complete Tour"
     ],
     "accent": "#d79c4d",
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "Boss rush rythmique en solo ou en duo"
   },
   {
     "category": "Jeux",
@@ -2583,7 +2686,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "accent": "#768f87",
     "recoveredGame": true,
     "sourceRepository": "https://github.com/darknigthmare/silent-hill-halo-of-flesh",
-    "sourceVersion": "0.7.0"
+    "sourceVersion": "0.7.0",
+    "playStyle": "Combat horrifique en 2D"
   },
   {
     "category": "Jeux",
@@ -2614,7 +2718,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "accessPolicy": "",
     "sourceRepository": "https://github.com/darknigthmare/Diva-Pulse",
     "sourceVersion": "37.0.0",
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "Jeu de rythme et éditeur de partitions"
   },
   {
     "category": "Jeux",
@@ -2646,7 +2751,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "accessPolicy": "",
     "sourceRepository": "https://github.com/darknigthmare/The-Horde-The-Last-Stand",
     "sourceVersion": "0.44.2",
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "Tir de défense et gestion du ravitaillement"
   },
   {
     "category": "Jeux",
@@ -2678,7 +2784,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "accessPolicy": "",
     "sourceRepository": "https://github.com/darknigthmare/fallout-Marseille",
     "sourceVersion": "0.50.0",
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "RPG d’exploration en vue subjective"
   },
   {
     "category": "Jeux",
@@ -2710,7 +2817,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "accessPolicy": "",
     "sourceRepository": "https://github.com/darknigthmare/Parallaxe_Protocole9",
     "sourceVersion": "0.4.1",
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "Enquête horrifique coopérative"
   },
   {
     "category": "Jeux",
@@ -2742,7 +2850,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "accessPolicy": "",
     "sourceRepository": "https://github.com/darknigthmare/massilia-cyberpunk",
     "sourceVersion": "0.76.0",
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "Exploration urbaine et piratage en 3D"
   },
   {
     "id": "dont-look-when-they-say-soleil",
@@ -2773,7 +2882,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "presentation": "assets/presentations/dont-look-when-they-say-soleil.png",
     "image": "assets/previews/dont-look-when-they-say-soleil.jpg",
     "recoveredGame": true,
-    "accent": "#d06a6c"
+    "accent": "#d06a6c",
+    "playStyle": "Mini-jeu de réflexes horrifique"
   },
   {
     "id": "maid-cafe-simulator-deluxe",
@@ -2804,7 +2914,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "presentation": "assets/presentations/maid-cafe-simulator-deluxe.png",
     "image": "assets/previews/maid-cafe-simulator-deluxe.jpg",
     "recoveredGame": true,
-    "accent": "#d5ae81"
+    "accent": "#d5ae81",
+    "playStyle": "Mini-jeu de service contre la montre"
   },
   {
     "id": "avp-blood-arena",
@@ -2834,7 +2945,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "presentation": "assets/presentations/avp-blood-arena.png",
     "image": "assets/previews/avp-blood-arena.jpg",
     "recoveredGame": true,
-    "accent": "#b2da56"
+    "accent": "#b2da56",
+    "playStyle": "Sport tactique au tour par tour"
   },
   {
     "id": "imperium-march",
@@ -2863,7 +2975,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "accessPolicy": "",
     "sourceRepository": "https://github.com/darknigthmare/ImperiumMarch",
     "mediaPendingReview": true,
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "Action tactique aux commandes d’un marcheur"
   },
   {
     "id": "angel-of-the-dead",
@@ -2892,7 +3005,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "accessPolicy": "",
     "sourceRepository": "https://github.com/darknigthmare/AngelOfTheDead",
     "mediaPendingReview": true,
-    "recoveredGame": true
+    "recoveredGame": true,
+    "playStyle": "Enquête et infiltration en vue subjective"
   },
   {
     "id": "gear-of-wars-combats",
@@ -2919,7 +3033,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "published",
-    "status": "Prototype HTML · ZIP"
+    "status": "Prototype HTML · ZIP",
+    "playStyle": "Combat en 2D et affrontements de boss"
   },
   {
     "id": "halo-combats",
@@ -2946,7 +3061,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "published",
-    "status": "Prototype HTML · ZIP"
+    "status": "Prototype HTML · ZIP",
+    "playStyle": "Combat en 2D et assaut de boss"
   },
   {
     "id": "the-tower-descent",
@@ -2955,8 +3071,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Aventure & exploration",
     "baseGame": "",
-    "description": "Un séisme a frappé les tours de l’île de Nacre. Dans la tour Aube, cherche les personnes isolées, dégage un passage entre les étages et escorte les rescapés jusqu’au refuge.",
-    "pitch": "La voie de secours traverse les étages. À toi de la rouvrir pour les survivants.",
+    "description": "Un tsunami frappe l’île de Nacre. Après la dépose de l’équipe de secours sur le toit de la tour Aube, descends dans les étages. Repère les personnes isolées, dégage les accès de service et escorte les rescapés jusqu’au refuge.",
+    "pitch": "Rejoins le toit de la tour Aube en hélicoptère et rouvre une voie pour les rescapés.",
     "tags": [
       "Secours",
       "Exploration 3D",
@@ -2966,14 +3082,16 @@ window.LAUNCHER_RECENT_GAMES = [
     "icon": "TD",
     "accent": "#e1a06a",
     "sourceRepository": "https://github.com/darknigthmare/The-Descents",
-    "link": "https://github.com/darknigthmare/The-Descents/raw/refs/heads/main/releases/The-Tower-Descent-v0.12-Windows-x64.zip",
-    "distributionLabel": "Télécharger pour Windows",
-    "launchInstructions": "Extrais le ZIP sur Windows puis lance JOUER_CINEMATIQUE.cmd ou JOUER_COMPATIBILITE.cmd.",
+    "link": "https://darknigthmare.github.io/The-Descents/",
+    "launchInstructions": "L’édition Nacre 6 se joue dans le navigateur ou sous Windows après extraction de l’archive.",
     "addedAt": "2026-12-01",
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "published",
-    "status": "Windows x64 · 0.12"
+    "status": "Navigateur · Windows x64",
+    "downloadLabel": "Télécharger pour Windows",
+    "downloadUrl": "https://github.com/darknigthmare/The-Descents/releases/download/nacre-6/The-Tower-Descent-Nacre-6-Windows-x64.zip",
+    "playStyle": "Exploration et sauvetage en 3D"
   },
   {
     "id": "the-eyes",
@@ -2982,8 +3100,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Survie & horreur",
     "baseGame": "",
-    "description": "L’Œil reste immobile au centre de l’observatoire. Il suffit pourtant que tu traverses son champ de vision pour qu’il commande pièges et ombres. Brise les trois sceaux en solitaire ou guide quatre alliés jusqu’à la sortie.",
-    "pitch": "Échappe au regard de l’Œil et ramène ton escouade hors de l’observatoire.",
+    "description": "Au centre de l’observatoire, l’Œil reste immobile. À découvert, tu lui donnes une ligne de vue pour activer ses pièges et appeler ses ombres. Brise trois sceaux pour sortir, seul ou avec quatre alliés dirigés par l’ordinateur. L’atelier permet de répéter chaque épreuve avant de retourner sous son regard.",
+    "pitch": "Déjoue le regard de l’Œil et guide tes alliés d’un sceau à l’autre.",
     "tags": [
       "Horreur asymétrique",
       "Infiltration",
@@ -3000,7 +3118,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "published",
-    "status": "Windows x64 · 0.5.0"
+    "status": "Windows x64 · 0.5.0",
+    "playStyle": "Horreur asymétrique et infiltration en 3D"
   },
   {
     "id": "aliens-survivor",
@@ -3009,8 +3128,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Fan games",
     "genre": "Survie & horreur",
     "baseGame": "Alien",
-    "description": "Dans le hangar d’un avant-poste, le Guerrier prépare sa griffe et un Chestburster file vers un conduit. Chaque contrat change ta priorité. Esquive, place une sentinelle ou ferme le clapet pour extraire le spécimen vivant.",
-    "pitch": "Garde un œil sur le détecteur et une voie libre vers l’extraction.",
+    "description": "À Hadley’s Hope, quitte la plateforme, traverse les blocs de la colonie et explore les coursives de l’épave. L’APC M577 et le dropship UD-4L relient les secteurs. Dans les contrats du hangar, le détecteur t’aide à repérer les Xénomorphes avant de rejoindre l’extraction.",
+    "pitch": "Explore LV-426 à pied, en APC ou en dropship, puis ramène ton Marine au point d’extraction.",
     "tags": [
       "Survivor-like",
       "Alien",
@@ -3021,14 +3140,16 @@ window.LAUNCHER_RECENT_GAMES = [
     "icon": "AS",
     "accent": "#9fc672",
     "sourceRepository": "https://github.com/darknigthmare/Aliens-Survivor",
-    "link": "https://github.com/darknigthmare/Aliens-Survivor/archive/refs/heads/main.zip",
-    "distributionLabel": "Télécharger le prototype",
-    "launchInstructions": "Extrais le ZIP. Depuis le dossier du projet, lance python3 -m http.server 8000 puis ouvre http://localhost:8000/prototype/.",
+    "link": "https://aliens-survivor-nine.vercel.app/",
+    "launchInstructions": "La partie s’ouvre dans le navigateur. Pour jouer en local, extrais le ZIP et sers le dossier avec python3 -m http.server 8000, puis ouvre /prototype/.",
     "addedAt": "2026-12-01",
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "published",
-    "status": "Prototype local · ZIP"
+    "status": "Navigateur · Archive HTML",
+    "downloadLabel": "Télécharger le prototype",
+    "downloadUrl": "https://github.com/darknigthmare/Aliens-Survivor/archive/refs/heads/main.zip",
+    "playStyle": "Survivor-like d’extraction en vue du dessus"
   },
   {
     "id": "death-stranding-2d",
@@ -3060,7 +3181,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "includedModes": [
       "La Ligne silencieuse",
       "Échos de la Grève"
-    ]
+    ],
+    "playStyle": "Aventure de livraison et combat en 2D"
   },
   {
     "id": "infernal-versus",
@@ -3085,7 +3207,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "published",
-    "status": "Web"
+    "status": "Web",
+    "playStyle": "Combat en duel en 2D"
   },
   {
     "id": "cqc-versus-legacy",
@@ -3113,7 +3236,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "status": "Web",
     "includedModes": [
       "VEILBREAK — La dette des soldats"
-    ]
+    ],
+    "playStyle": "Combat rapproché en duel 2D"
   },
   {
     "id": "matrix-protocole-de-combat",
@@ -3138,7 +3262,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "published",
-    "status": "Web"
+    "status": "Web",
+    "playStyle": "Combat en 2D et duels en relais"
   },
   {
     "id": "arenes-immunitaires",
@@ -3163,7 +3288,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "published",
-    "status": "Web"
+    "status": "Web",
+    "playStyle": "Combat en 2D et tournoi local"
   },
   {
     "id": "resonance-boss-battle",
@@ -3189,7 +3315,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "published",
-    "status": "Web"
+    "status": "Web",
+    "playStyle": "Action en arène et boss rush"
   },
   {
     "id": "stargate-chevron",
@@ -3213,6 +3340,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "upcoming",
-    "status": "En préparation"
+    "status": "En préparation",
+    "playStyle": "Combat en 2D et tournoi"
   }
 ];
