@@ -229,6 +229,7 @@ if (migrationMatch && appLoaderStart > 0 && appLoaderEnd > appLoaderStart) {
       document: { baseURI: "https://launcher-applications.vercel.app/" },
       storeKey: "test-fixture",
       removedStarterIds: new Set(),
+      PREVIOUS_GAME_TAGS: {},
       OFFICIAL_SYNC_FIELDS: ["link", "status", "releaseState", "addedAt", "description", "pitch"],
       safeReadArray: () => saved,
       sanitizeImageUrl: (value) => value ? new URL(value, "https://launcher-applications.vercel.app/").href : "",
@@ -299,6 +300,11 @@ if (await exists("assets/recent-games.js")) {
 }
 assert(recentApps.length >= 80, "le catalogue récent contient au moins les 80 jeux de référence");
 apps = [...apps, ...recentApps];
+for (const app of apps.filter((entry) => entry.category === "Jeux")) {
+  assert(typeof app.playStyle === "string" && app.playStyle.trim().length > 2 && app.playStyle.length <= 100,
+    `genre précis renseigné pour ${app.id}`);
+}
+
 let releases = [];
 if (await exists("assets/catalogue-updates.js")) {
   try {
@@ -779,6 +785,15 @@ const coverFiles = new Set(await readdir(path.join(root, "assets/covers")));
 for (const cover of covers) {
   assert(ids.has(cover.id) && !coverIds.has(cover.id), `couverture attribuée à une fiche unique : ${cover.id}`);
   coverIds.add(cover.id);
+  const sceneAssets = new Set();
+  for (const scene of cover.scenes || []) {
+    assert(scene.asset.startsWith(`assets/screenshots/${cover.id}/`) && !sceneAssets.has(scene.asset), `scène attribuée à ${cover.id}`);
+    sceneAssets.add(scene.asset);
+    assert(scene.label && scene.source.startsWith("https://"), `origine et légende : ${scene.asset}`);
+    await assertRasterFormat(scene.asset);
+    const bytes = await readFile(path.join(root, scene.asset));
+    assert(createHash("sha256").update(bytes).digest("hex") === scene.sha256, `empreinte de scène : ${scene.asset}`);
+  }
   const filename = cover.id + ".webp";
   assert(cover.asset === "assets/covers/" + filename && coverFiles.delete(filename), `fichier de couverture référencé : ${cover.id}`);
   assert(Boolean(cover.label) && cover.source.startsWith("https://"), `origine et légende de la couverture : ${cover.id}`);
@@ -1574,8 +1589,8 @@ for (const asset of appShell) {
 assert(appShell.includes("/assets/openai-art-manifest.json"), "le manifeste OpenAI fait partie du shell hors ligne");
 assert(appShell.includes("/assets/illustration-manifest.json"), "la revue des nouvelles illustrations fait partie du shell hors ligne");
 assert(appShellBytes <= 5 * 1024 * 1024, "le préchargement APP_SHELL reste inférieur à 5 Mo");
-assert(serviceWorker.includes('const CACHE_NAME = "launcher-shell-v36"'), "le cache applicatif v1.19 utilise launcher-shell-v36");
-assert(serviceWorker.includes('const RUNTIME_CACHE = "launcher-media-runtime-v4"'), "le cache média renouvelé utilise launcher-media-runtime-v4");
+assert(serviceWorker.includes('const CACHE_NAME = "launcher-shell-v37"'), "le cache applicatif v1.20 utilise launcher-shell-v37");
+assert(serviceWorker.includes('const RUNTIME_CACHE = "launcher-media-runtime-v5"'), "le cache média renouvelé utilise launcher-media-runtime-v5");
 assert(serviceWorker.includes("const MAX_RUNTIME_ENTRIES = 120"), "le cache média différé est borné");
 const mediaRuleMatch = serviceWorker.match(/if\s*\((\/(?:\\.|[^/\n])+\/[a-z]*)\.test\(url\.pathname\)\)/);
 let mediaRule = null;

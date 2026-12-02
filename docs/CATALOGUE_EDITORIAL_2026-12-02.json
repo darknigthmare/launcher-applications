@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-02",
+  "preciseGenreCount": 159,
+  "descriptionCount": 22,
+  "broadGenreChanges": {
+    "dustline-last-convoy": "Action & tir",
+    "l-envers-du-salut": "RPG & progression",
+    "eclipse-frontline-afterfall": "Action & tir"
+  },
+  "classificationBasis": "Les sous-genres complètent les neuf rayons existants. Ils suivent les mécaniques décrites dans les fiches, les tags du catalogue, la revue éditoriale du 13 novembre et les projets contrôlés pour cette passe.",
+  "entries": {
+    "multiverse-breach": {
+      "finding": "L’écran de mission du Nexus expose la composition d’équipe, les failles, les données de boss et les fragments rapportés.",
+      "source": "https://github.com/darknigthmare/multiverse-breach/blob/HEAD/src/App.jsx"
+    },
+    "la-petite-fiole": {
+      "finding": "Les commandes, le mortier, le séchoir, le chaudron et le cabinet d’essais figurent dans l’atelier public.",
+      "source": "https://la-petite-fiole.vercel.app"
+    },
+    "jigsaw-mastermind": {
+      "finding": "Le projet distingue la station explorée en vue subjective et les enquêtes du Théâtre, dont La Une de minuit.",
+      "source": "https://github.com/darknigthmare/jigsaw-mastermind/blob/HEAD/README.md"
+    },
+    "sg2d-expedition": {
+      "finding": "Les missions combinent portail à chevrons, spécialistes commandables, défense de balise et retour à la base.",
+      "source": "https://github.com/darknigthmare/sg2d/blob/HEAD/README.md",
+      "game": "https://sg2d.vercel.app"
+    },
+    "fossil-frontier": {
+      "finding": "Le financement et les spécialistes précèdent la fouille, la restauration, la publication et l’exposition du fossile.",
+      "source": "https://github.com/darknigthmare/fossil-frontier/blob/HEAD/README.md",
+      "game": "https://fossil-frontier.vercel.app"
+    },
+    "kaiju-rupture": {
+      "finding": "Le projet décrit des villes procédurales découpées en secteurs, une armée et des titans rivaux.",
+      "source": "https://github.com/darknigthmare/kaiju-rupture/blob/HEAD/README.md",
+      "game": "https://kaiju-rupture.vercel.app"
+    },
+    "jurassic-arsenal": {
+      "finding": "Les génomes libres combattent les dinosaures de guerre d’HÉLIX, avec des mutations entre les vagues et un Apex à affronter.",
+      "source": "https://github.com/darknigthmare/jurassic-arsenal/blob/HEAD/README.md",
+      "game": "https://jurassic-arsenal.vercel.app"
+    },
+    "hive-ascension": {
+      "finding": "Le menu public du cycle persistant v0.2.0 énumère les cinq stades et le mode RTS de la Reine.",
+      "source": "https://hive-ascension.vercel.app"
+    },
+    "hive-ascension-cycle": {
+      "finding": "La campagne distincte Les Archives de MNEMOSYNE met en scène ORPHEUS et la conquête de la station.",
+      "source": "https://github.com/darknigthmare/eager-curie/blob/HEAD/README.md",
+      "game": "https://eager-curie.vercel.app"
+    },
+    "yomi-no-kage": {
+      "finding": "La campagne alterne combat latéral et exploration FPS, dans trois époques liées par la faille du Yomi.",
+      "source": "https://github.com/darknigthmare/yomi-no-kage/blob/HEAD/README.md"
+    },
+    "iron-tempest": {
+      "finding": "La chasse sur Nacre-7 distingue les équipiers IA, la chaleur des armes, les plaques de protection et la phase d’extraction.",
+      "source": "https://github.com/darknigthmare/iron-tempest/blob/HEAD/README.md",
+      "game": "https://iron-tempest.vercel.app"
+    },
+    "another-day-z": {
+      "finding": "Le convoi persistant comprend wagons, attelages à entretenir, équipage affectable et expéditions aux escales.",
+      "source": "https://github.com/darknigthmare/another-day-z/blob/HEAD/README.md",
+      "game": "https://another-day-z.vercel.app"
+    },
+    "catrpg-neuf-royaumes": {
+      "finding": "Création depuis une photo, exploration en 2,5D, combats ATB, Refuge et Salon du Lien sont décrits par le projet.",
+      "source": "https://github.com/darknigthmare/catrpg-neuf-royaumes/blob/HEAD/README.md",
+      "game": "https://catrpg-neuf-royaumes.vercel.app"
+    },
+    "port-de-pluie-baie-vivante": {
+      "finding": "Le port jouable présente la capitainerie, le phare, l’anse, le quai et les réglages de météo, de marée et d’heure. La fiche existante documente la photographie.",
+      "source": "https://port-de-pluie-baie-vivante.vercel.app"
+    },
+    "yautja-hive-warriors": {
+      "finding": "Le projet décrit chasse libre, forge, territoires reliés, cinq chapitres et coopération locale à deux.",
+      "source": "https://github.com/darknigthmare/yautja-hive-warriors/blob/HEAD/README.md"
+    },
+    "dustline-last-convoy": {
+      "finding": "La fiche réduisait les véhicules au Vesper. Le projet décrit les véhicules Orison, le cœur de purification et les abordages humains.",
+      "source": "https://github.com/darknigthmare/dustline-last-convoy/blob/HEAD/README.md",
+      "game": "https://dustline-last-convoy.vercel.app"
+    },
+    "l-envers-du-salut": {
+      "finding": "La page publique et le projet désignent un Action-RPG. La Lame du Verdict, les ennemis épargnés et le calcul des fins sont documentés.",
+      "source": "https://github.com/darknigthmare/l-envers-du-salut/blob/HEAD/README.md",
+      "game": "https://l-envers-du-salut.vercel.app"
+    },
+    "eclipse-frontline-afterfall": {
+      "finding": "Le projet désigne un bullet heaven en vue du dessus. Les armes tirent automatiquement et la compétence active se déclenche à la demande.",
+      "source": "https://github.com/darknigthmare/eclipse-frontline-afterfall/blob/HEAD/README.md",
+      "game": "https://eclipse-frontline-afterfall.vercel.app"
+    },
+    "steel-stride-walker-front": {
+      "finding": "Le garage modulaire précède les opérations de Cinderhold, dont l’escorte et la démolition du pont de Hollow Gap. Le déplacement et la visée sont indépendants.",
+      "source": "https://github.com/darknigthmare/steel-stride-walker-front/blob/HEAD/README.md",
+      "game": "https://steel-stride-walker-front.vercel.app"
+    },
+    "the-tower-descent": {
+      "finding": "L’édition Nacre 6 distingue le tsunami initial, la dépose sur Aube et la réplique. Les missions des étages documentent le dégagement des accès et les escortes.",
+      "source": "https://github.com/darknigthmare/The-Descents/blob/HEAD/README.md"
+    },
+    "the-eyes": {
+      "finding": "Le prototype Godot documente l’Œil immobile, ses lignes de vue, trois sceaux, la coopération avec quatre alliés IA et l’atelier sans surveillance.",
+      "source": "https://github.com/darknigthmare/THE_EYES/blob/HEAD/README.md"
+    },
+    "aliens-survivor": {
+      "finding": "La version 1.14 distingue les contrats du hangar et les expéditions, dont Hadley’s Hope, avec déplacements à pied, en APC et en dropship.",
+      "source": "https://github.com/darknigthmare/Aliens-Survivor/blob/HEAD/README.md"
+    }
+  }
+}

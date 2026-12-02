@@ -865,6 +865,60 @@
       pointer-events: none;
     }
 
+    .detail-expand {
+      position: absolute;
+      right: 8px;
+      top: 8px;
+      z-index: 3;
+      width: 44px;
+      height: 44px;
+      color: white;
+      background: #171b20e8;
+    }
+
+    .hero-preview:has(.detail-expand) .detail-media-label {
+      max-width: calc(100% - 72px);
+    }
+
+    dialog.media-viewer {
+      width: min(1120px, calc(100vw - 16px));
+      max-height: calc(100dvh - 16px);
+      margin: auto;
+    }
+
+    .media-viewer[open] {
+      display: grid;
+      grid-template-rows: auto minmax(3rem, 1fr) auto;
+      height: min(850px, calc(100dvh - 16px));
+      overflow: auto;
+    }
+
+    .media-viewer h2 { font-size: 1.1rem; }
+
+    .viewer-stage {
+      min-height: 0;
+      display: grid;
+      place-items: center;
+      background: #090b0e;
+    }
+
+    .viewer-stage img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+
+    .viewer-caption {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 16px;
+      padding: 12px 16px;
+    }
+
+    .viewer-caption p { flex: 1 1 12rem; }
+    .viewer-caption a { color: var(--accent); }
+    .viewer-nav { display: flex; gap: 6px; }
+    .viewer-nav[hidden], .viewer-stage [hidden] { display: none; }
+    .media-viewer button { min-width: 44px; min-height: 44px; }
+
     .detail-media-controls {
       position: absolute;
       inset: 0;
@@ -943,6 +997,10 @@
       grid-template-columns: 1fr 44px;
       gap: 8px;
     }
+
+    .details-actions .download-alternative { grid-column: 1 / -1; grid-row: 2; }
+    .fiche-link { color: var(--muted); text-underline-offset: 3px; }
+    .fiche-link:hover { color: var(--text); }
 
     body.admin-mode .details-actions {
       grid-template-columns: 1fr 44px 44px 44px;
@@ -1359,7 +1417,7 @@
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
           </svg>
-          <input id="searchInput" type="search" aria-label="Rechercher dans le catalogue" placeholder="Rechercher un titre, un univers…" maxlength="180">
+          <input id="searchInput" type="search" aria-label="Rechercher dans le catalogue" placeholder="Titre, genre, univers ou mode…" maxlength="180">
         </div>
         <div class="catalogue-selects">
           <label>Collection<select id="collectionSelect"></select></label>
@@ -1458,6 +1516,26 @@
     </form>
   </dialog>
 
+  <dialog class="media-viewer" id="mediaViewer" aria-labelledby="viewerTitle">
+    <div class="modal-head">
+      <h2 id="viewerTitle"></h2>
+      <button class="ghost-button" type="button" id="closeViewer" autofocus>Fermer</button>
+    </div>
+    <div class="viewer-stage">
+      <img id="viewerImage" alt="">
+      <p id="viewerError" role="status" hidden>Ce visuel n’a pas pu être chargé.</p>
+    </div>
+    <div class="viewer-caption">
+      <p id="viewerCaption" aria-live="polite" aria-atomic="true"></p>
+      <div id="viewerCredit" hidden></div>
+      <a id="viewerSource" target="_blank" rel="noopener noreferrer" hidden>Voir la source</a>
+      <div class="viewer-nav" id="viewerNavigation" role="group" aria-label="Parcourir les visuels">
+        <button class="ghost-button" id="viewerPrev" type="button" aria-label="Image précédente">←</button>
+        <button class="ghost-button" id="viewerNext" type="button" aria-label="Image suivante">→</button>
+      </div>
+    </div>
+  </dialog>
+
   <dialog class="showcase" id="showcaseDialog" aria-labelledby="showcaseTitle">
     <div class="modal-head">
       <h2 id="showcaseTitle">Mode vitrine</h2>
@@ -1523,8 +1601,9 @@
         id: "multiverse-breach",
         name: "Brèche Multiverselle",
         category: "Jeux",
-        description: "Une experience de faille dimensionnelle qui installe vite une tension de science-fiction.",
-        pitch: "Un portail, une anomalie, et l'envie de comprendre ce qui traverse.",
+        playStyle: "Aventure multiverselle en escouade",
+        description: "Depuis le Nexus, forme ton escouade et choisis la faille à explorer. Les mondes s’y contaminent entre eux. Ramène à A.R.C.A. les données sur le boss et les fragments de stabilisation, puis prépare ton équipe pour la prochaine mission.",
+        pitch: "Forme ton escouade au Nexus et stabilise les mondes qui se mêlent dans la Brèche.",
         tags: ["Jeu", "Sci-fi", "Multivers", "Narratif"],
         icon: "BM",
         link: "https://multiverse-breach.vercel.app",
@@ -1551,8 +1630,9 @@
         id: "la-petite-fiole",
         name: "La Petite Fiole",
         category: "Jeux",
-        description: "Les commandes s'accumulent dans ton atelier d'apothicaire. Rassemble les ingrédients, prépare tes potions et accomplis les missions qui feront grandir ta réputation de sorcier.",
-        pitch: "Ouvre le registre, fais chauffer le chaudron et honore la prochaine commande.",
+        playStyle: "Gestion d’un atelier d’apothicaire",
+        description: "Ouvre le registre de ton atelier et choisis une commande. Broie les ingrédients au mortier, fais mûrir les plantes au séchoir et brasse ta potion au chaudron. Le cabinet d’essais te permet de la tester avant de la livrer.",
+        pitch: "Du mortier au chaudron, prépare la potion que ton client est venu chercher.",
         tags: ["Gestion", "Magie", "Atelier", "Narratif"],
         icon: "PF",
         link: "https://la-petite-fiole.vercel.app",
@@ -1635,6 +1715,7 @@
         id: "shadow-codec-ops",
         name: "Shadow Codec Ops",
         category: "Jeux",
+        playStyle: "Infiltration tactique en 2D",
         description: "Les fréquences Codec relient des opérations furtives et des archives tactiques à travers plusieurs époques. Observe les patrouilles, exploite leurs angles morts et accomplis les missions de MG1, MGS1 et Ground Zeroes en t'appuyant sur tes contacts radio.",
         pitch: "La fréquence est ouverte. Infiltre le secteur, récupère le renseignement et évacue.",
         tags: ["Tactique", "Codec", "Infiltration", "Retro"],
@@ -1649,8 +1730,9 @@
         id: "jigsaw-mastermind",
         name: "Jigsaw Mastermind",
         category: "Jeux",
-        description: "Les pièges posent leurs conditions et chaque décision engage ta survie. Examine les indices, confronte les choix et cherche l'issue de cette épreuve mentale.",
-        pitch: "Résous l'épreuve : chaque choix peut devenir ton prochain piège.",
+        playStyle: "Enquête et énigmes en vue subjective",
+        description: "Dans la Station de contrôle, retrouve le badge du sas, remets le relais en service et consulte les archives pour ouvrir le poste d’évacuation. Le Théâtre propose d’autres enquêtes. Dans les salles de l’imprimerie des Passages, les cassettes et les indices changent le sens de tes décisions.",
+        pitch: "Rétablis la station en vue subjective ou entre dans les salles d’enquête du Théâtre.",
         tags: ["Puzzle", "Strategie", "Sombre", "Jeu"],
         icon: "JM",
         link: "https://jigsaw-mastermind.vercel.app",
@@ -1691,6 +1773,7 @@
         id: "hellbound-hotel-manager",
         name: "Hellbound Hotel Manager",
         category: "Jeux",
+        playStyle: "Gestion hôtelière",
         description: "Les portes de ton hôtel infernal s'ouvrent sur des clients, des contrats douteux et des chambres impossibles. Organise les séjours et maintiens l'établissement en activité malgré les dangers de chaque nouvel arrivant.",
         pitch: "Accueille les clients, tiens les comptes et survis au prochain séjour.",
         tags: ["Gestion", "Horreur", "Hotel", "Jeu"],
@@ -1719,8 +1802,9 @@
         id: "sg2d-expedition",
         name: "SG2D Expedition",
         category: "Jeux",
-        description: "Depuis ton poste de commandement, prépare une expédition vers d'autres mondes. Dirige ton équipe, explore les territoires inconnus et fais progresser ses membres au fil de la campagne.",
-        pitch: "Prépare ton équipe, lance l'expédition et franchis la prochaine frontière.",
+        playStyle: "Expédition tactique en 2,5D",
+        description: "Au centre de commandement, compose ton équipe et l’adresse de la porte des étoiles. De l’autre côté, donne les ordres aux spécialistes, défends la balise et trouve le pupitre qui rouvrira le chemin du retour. À la base, les blessés et la fatigue pèsent sur le prochain départ.",
+        pitch: "Compose une adresse, traverse la porte et ramène tes spécialistes à la base.",
         tags: ["Sci-fi", "Exploration", "Tactique", "2.5D"],
         icon: "SG",
         link: "https://sg2d.vercel.app",
@@ -1747,6 +1831,7 @@
         id: "vortex-command",
         name: "Vortex Command",
         category: "Jeux",
+        playStyle: "Stratégie en temps réel et défense urbaine",
         description: "Protocole Léviathan : six districts doivent évacuer pendant qu'une créature géante apprend de tes ripostes. Dirige les unités, protège les convois, sécurise les dépôts, choisis une doctrine et finance la recherche. Huit familles de kaijus et un théâtre destructible transforment chaque ordre en conséquence.",
         pitch: "La ville s'effondre. Choisis ta doctrine et garde une route d'évacuation ouverte.",
         tags: ["RTS", "Kaiju", "Stratégie", "Défense"],
@@ -1761,6 +1846,7 @@
         id: "ragtime-rumble",
         name: "Ragtime Rumble — Édition originale",
         category: "Jeux",
+        playStyle: "Run and gun rythmique",
         description: "Le combat se joue autant à la cadence qu’à la visée. Tire sur le battement pour renforcer tes attaques, pare les projectiles roses et remplis la jauge d’Encore. Traverse les trois mouvements du boss dans un univers de cartoon animé.",
         pitch: "Tire sur le battement, pare au bon moment et lance ton Encore pour renverser le combat.",
         tags: ["Rythme", "Boss Rush", "Cartoon", "Run-and-gun"],
@@ -1776,8 +1862,9 @@
         id: "fossil-frontier",
         name: "Fossil Frontier",
         category: "Jeux",
-        description: "Pars en expédition à la recherche de fossiles, mène les fouilles et rapporte tes découvertes au laboratoire. Restaure les squelettes et enrichis les collections de ton musée au fil de la campagne.",
-        pitch: "Déterre le passé, restaure les squelettes et enrichis les collections de ton musée.",
+        playStyle: "Fouilles et gestion de musée",
+        description: "Choisis le site de fouille et finance l’expédition. Avec tes spécialistes, dégage les os du terrain puis rapporte-les au laboratoire. Une fois le squelette restauré, tu peux publier ton analyse et présenter la découverte au musée.",
+        pitch: "Finance les fouilles et suis ton fossile du terrain à la vitrine du musée.",
         tags: ["Paléontologie", "Gestion", "Exploration", "Musée"],
         icon: "FF",
         link: "https://fossil-frontier.vercel.app",
@@ -1790,8 +1877,9 @@
         id: "kaiju-rupture",
         name: "KAIJU // RUPTURE",
         category: "Jeux",
-        description: "Un jeu de destruction urbaine en 3D avec plusieurs villes, mutations, modes d'assaut et chaos procedural.",
-        pitch: "Tu n'es pas le heros de la ville : tu es la catastrophe qui la traverse.",
+        playStyle: "Destruction urbaine en 3D",
+        description: "Prends le contrôle d’un kaiju et traverse la ville quartier par quartier. Les bâtiments cèdent sur ton passage tandis que l’armée et les titans rivaux convergent vers toi. Chaque ville procédurale te donne d’autres secteurs à dévaster.",
+        pitch: "Choisis ton kaiju et fraye-toi un passage entre les immeubles, l’armée et les titans rivaux.",
         tags: ["Kaiju", "Destruction", "3D", "Arcade"],
         icon: "KR",
         link: "https://kaiju-rupture.vercel.app",
@@ -1804,8 +1892,9 @@
         id: "jurassic-arsenal",
         name: "Jurassic Arsenal",
         category: "Jeux",
-        description: "Une arene 3D ou des dinosaures lourdement armes affrontent six vagues avec des styles de combat distincts.",
-        pitch: "Choisis ton predateur, monte ton arsenal et nettoie l'arene.",
+        playStyle: "Roguelite de tir en arène 3D",
+        description: "En 2089, les dinosaures de guerre d’HÉLIX ont pris le contrôle de ses complexes. Choisis un prédateur parmi les génomes libres. Entre les vagues, adapte ses mutations et son arsenal pour reprendre le secteur à l’Apex qui le garde.",
+        pitch: "Entre deux vagues, fais évoluer ton dinosaure de guerre pour affronter l’Apex du secteur.",
         tags: ["Dinosaures", "Arène", "3D", "Action"],
         icon: "JA",
         link: "https://jurassic-arsenal.vercel.app",
@@ -1818,6 +1907,7 @@
         id: "genomescan-bioarena",
         name: "GenomeScan: BioArena",
         category: "Jeux",
+        playStyle: "Collection et combat de créatures",
         description: "Chaque code scanné révèle une nouvelle créature. Déchiffre son ADN, affronte-la dans la BioArena, puis capture et fais évoluer les recrues de ton bestiaire.",
         pitch: "Scanne un code, découvre sa créature et agrandis ton bestiaire.",
         tags: ["Scanner", "Créatures", "Combat", "Collection"],
@@ -1832,6 +1922,7 @@
         id: "triarche-ciel-rouge",
         name: "TRIARCHE : Ciel Rouge",
         category: "Jeux",
+        playStyle: "Action et survie asymétriques",
         description: "Sous un ciel rouge, l'invasion divise la ville. Choisis la campagne Ascension et commande l'un des quatre châssis extraterrestres, ou rejoins Dernière fréquence : sept missions pour secourir, fortifier et saboter avec cinq spécialisations humaines. Treize opérations libres prolongent la guerre au milieu des quartiers destructibles.",
         pitch: "Deux fréquences, une ville en feu : mène la Moisson ou sauve le dernier refuge.",
         tags: ["Action", "Survie", "Campagne", "Asymétrique"],
@@ -1846,8 +1937,9 @@
         id: "hive-ascension",
         name: "Hive Ascension",
         category: "Jeux",
-        description: "Un cycle evolutif persistant qui traverse chaque metamorphose, de l'oeuf jusqu'a la reine et au RTS organique.",
-        pitch: "Survis, mute, conserve tes acquis et prends progressivement le controle du Hive.",
+        playStyle: "Survie évolutive et stratégie en temps réel",
+        description: "Le premier cycle commence dans un œuf. Passe du Facehugger au Chestburster, puis au Drone et à la Reine. Les mutations acquises persistent au fil des cycles. Une fois la Reine atteinte, dirige la ruche en temps réel.",
+        pitch: "Survis aux métamorphoses et passe de la fuite d’un Chestburster au commandement de la ruche.",
         tags: ["Évolution", "Survie", "RTS", "Horreur"],
         icon: "HA",
         link: "https://hive-ascension.vercel.app",
@@ -1860,6 +1952,7 @@
         id: "snail-dette-immortelle",
         name: "S.N.A.I.L. - La Dette Immortelle",
         category: "Jeux",
+        playStyle: "Survival horror de poursuite",
         description: "La fortune et l'immortalité ont un prix : un escargot qui te poursuit sans relâche. Traverse les épreuves de la campagne et repousse l'instant où la créature te rejoindra.",
         pitch: "Tu as accepté la fortune et l'immortalité. La créature, elle, n'a jamais oublié ta position.",
         tags: ["Survival Horror", "Campagne", "Coop", "Inévitable"],
@@ -1889,6 +1982,7 @@
         includedModes: ["The PIT"],
         name: "Yautja : La Longue Chasse",
         category: "Jeux",
+        playStyle: "Action et chasse en 2D",
         description: "À bord du vaisseau, équipe ton Yautja avant de partir à la poursuite de ses contrats. Traverse les territoires de chasse, mène les fronts de clans et explore les parcours de Preserve Hunt et Homeworld entre commandement, sabotage et traque.",
         pitch: "Prépare la chasse, traverse le territoire et rapporte un trophée digne de ton clan.",
         tags: ["Action 2D", "Chasse", "Sci-fi", "Trophées"],
@@ -1903,8 +1997,9 @@
         id: "yomi-no-kage",
         name: "Yomi no Kage - L'Ombre du Shogun",
         category: "Jeux",
-        description: "Une chronique pixel-art qui alterne plateforme 2D et FPS retro dans un Japon feodal ravage par les morts.",
-        pitch: "Quand l'armee ne vient pas, l'ombre du shogun tranche l'impur.",
+        playStyle: "Action-horreur en 2D et FPS rétro",
+        description: "Le Kegare a envahi le Japon féodal. Franchis les plateformes et combats au katana en vue latérale, puis passe en vue subjective pour explorer les lieux contaminés. La faille du Yomi relie le château du shogun à deux autres époques.",
+        pitch: "Alterne le katana en vue latérale et l’exploration en FPS à travers la faille du Yomi.",
         tags: ["Pixel Art", "FPS rétro", "Japon", "Horreur"],
         icon: "YK",
         link: "https://fait-un-jeux-pixel-qui-alterne.vercel.app",
@@ -1917,8 +2012,9 @@
         id: "iron-tempest",
         name: "Iron Tempest",
         category: "Jeux",
-        description: "La tempête polaire enferme ton mecha dans une étroite fenêtre d'intervention. Prends connaissance du briefing, prépare l'engagement et mène l'opération malgré les conditions extrêmes.",
-        pitch: "Le relais B-2 s'est tu. Tempest est la seule unité encore dans la fenêtre météo.",
+        playStyle: "Combat de méchas et chasse aux titans",
+        description: "Sur la lune gelée Nacre-7, pilote ton mécha aux côtés de trois équipiers. Ordonne leur déploiement, surveille la chaleur de tes armes et brise les plaques du Titan pour exposer ses points faibles. Il reste ensuite à rejoindre l’extraction.",
+        pitch: "Dirige l’escouade sur Nacre-7 et ouvre une brèche dans la carapace du Titan.",
         tags: ["Mecha", "Combat", "Narratif", "Sci-fi"],
         icon: "IT",
         link: "https://iron-tempest.vercel.app",
@@ -1945,8 +2041,9 @@
         id: "another-day-z",
         name: "AnotherDay'Z",
         category: "Jeux",
-        description: "Un jeu de survie et de gestion d'un convoi ferroviaire mobile, ou carburant, rations, wagons et equipage decident du prochain jour.",
-        pitch: "Maintiens la rame en mouvement, recueille des survivants et traverse les territoires infectes.",
+        playStyle: "Survie et gestion de convoi ferroviaire",
+        description: "Ton refuge roule sur des rails. Affecte les survivants aux postes du train, répare les attelages et aménage les wagons récupérés. À chaque escale, choisis qui part chercher les provisions nécessaires au prochain trajet.",
+        pitch: "Entre deux escales, remets la rame en état et confie ses postes aux membres de l’équipage.",
         tags: ["Survie", "Convoi", "Gestion", "Zombies"],
         icon: "AZ",
         link: "https://another-day-z.vercel.app",
@@ -1959,8 +2056,9 @@
         id: "hive-ascension-cycle",
         name: "HIVE ASCENSION : Cycle Évolutif",
         category: "Jeux",
-        description: "Éclos sous la forme d'un Ovomorphe et traverse les métamorphoses qui conduisent jusqu'à la Reine. Change de vision, infiltre la station et étends une ruche dont les ordres circulent par phéromones.",
-        pitch: "Change de vision, infiltre la station et commande l'expansion de ta ruche.",
+        playStyle: "Infiltration et stratégie de ruche",
+        description: "Le confinement ORPHEUS ne répond plus sur la station MNEMOSYNE. Change de vision pour t’y infiltrer, grandis de l’Ovomorphe à la Reine, puis étends la ruche grâce aux ordres de phéromones. La campagne suit la conquête de la station en cinq actes.",
+        pitch: "Infiltre MNEMOSYNE, puis prends le contrôle de la station à la tête de la ruche.",
         tags: ["Évolution", "RTS organique", "Trois visions", "Science-fiction"],
         icon: "HC",
         link: "https://eager-curie.vercel.app",
@@ -1973,6 +2071,7 @@
         id: "miyabi-rhythm",
         name: "Miyabi Rhythm",
         category: "Jeux",
+        playStyle: "Jeu de rythme instrumental",
         description: "Un jeu de rythme japonais jouable au koto, taiko, shamisen, biwa ou kokyu, avec morceaux traditionnels, import de charts et éditeur intégré.",
         pitch: "Choisis ton instrument, suis les pistes musicales et transforme le dojo au rythme de ta performance.",
         tags: ["Rythme", "Japon", "Instruments", "Éditeur"],
@@ -1987,6 +2086,7 @@
         id: "kc-holographics",
         name: "Yu-Gi-Oh! 2.5D Duel Simulator",
         category: "Jeux",
+        playStyle: "Duel de cartes à collectionner",
         description: "Choisis ton deck et engage un duel dans l'arène holographique. Invoque tes monstres, organise tes cartes et adapte ta stratégie aux adversaires et aux règles du duel choisi.",
         pitch: "Prépare ton deck, invoque tes monstres et prends l'avantage dans l'arène holographique.",
         tags: ["Cartes", "Duel", "Hologrammes", "Stratégie"],
@@ -2001,8 +2101,9 @@
         id: "catrpg-neuf-royaumes",
         name: "CatRPG — Les Neuf Royaumes",
         category: "Jeux",
-        description: "Un RPG tactique et émotionnel où chaque chat devient un héros appelé à restaurer les Neuf Royaumes.",
-        pitch: "Transforme ton chat en héros, renforce votre Lien et restaure les Neuf Royaumes.",
+        playStyle: "RPG tactique à jauges d’action",
+        description: "Crée ton compagnon à partir d’une photo de ton chat, puis pars avec lui dans les Neuf Royaumes. Explore en 2,5D et donne tes ordres quand les jauges d’action se remplissent. Entre les combats, retrouve-le au Refuge et au Salon du Lien.",
+        pitch: "Fais de ton chat un héros et apprends à combattre avec lui dans les Neuf Royaumes.",
         tags: ["RPG tactique", "Chats", "ATB", "Lien"],
         icon: "C9",
         link: "https://catrpg-neuf-royaumes.vercel.app",
@@ -2015,6 +2116,7 @@
         id: "cells-at-work-immune-alert",
         name: "Cellules au travail — Alerte Immunitaire",
         category: "Jeux",
+        playStyle: "Action coopérative",
         description: "L'organisme appelle ses cellules à défendre chaque territoire menacé. Livre l'oxygène, élimine les agents pathogènes et colmate les blessures en coordonnant tes alliés au fil des campagnes.",
         pitch: "Livre l'oxygène, repousse les infections et coordonne les défenses de l'organisme.",
         tags: ["Action", "Biologie", "Campagne", "Coop"],
@@ -2029,8 +2131,9 @@
         id: "port-de-pluie-baie-vivante",
         name: "Port de Pluie — La Baie vivante",
         category: "Jeux",
-        description: "Une promenade maritime ASMR en 2,5D avec six districts, neuf lieux visitables, météo, heure et marée dynamiques, rituels sensoriels et photographie.",
-        pitch: "Explore une côte vivante sans score, combat ni urgence, au rythme de la pluie, de la mer et des lumières du port.",
+        playStyle: "Exploration contemplative en 2,5D",
+        description: "Quitte la capitainerie, longe le quai sous la pluie et gagne le phare ou l’anse. Choisis l’heure, la météo et la marée pour retrouver le même endroit sous une autre lumière, puis compose ta photo au son du port.",
+        pitch: "Retrouve le même quai à marée haute ou sous la pluie et choisis le moment de ta photo.",
         tags: ["Exploration", "ASMR", "Atmosphère", "Maritime"],
         icon: "PP",
         link: "https://port-de-pluie-baie-vivante.vercel.app",
@@ -2043,6 +2146,7 @@
         id: "octo-arsenal",
         name: "OCTO//ARSENAL",
         category: "Jeux",
+        playStyle: "Roguelite de tir en arène",
         description: "Un poulpe expérimental affronte les vagues qui envahissent les profondeurs. Manie ses huit armes, choisis ses mutations et ouvre-toi un passage jusqu'aux boss abyssaux.",
         pitch: "Huit bras. Huit armes. Aucune discrétion.",
         tags: ["Shooter", "Rogue-lite", "Arène", "Canvas 2D"],
@@ -2057,6 +2161,7 @@
         id: "breach-blitz-spinoff",
         name: "BREACH BLITZ",
         category: "Jeux",
+        playStyle: "Compilation de micro-jeux d’arcade",
         description: "Un spin-off arcade de Brèche Multiverselle qui enchaîne des micro-jeux issus de dix univers, accélère progressivement et échange fragments et records par code de liaison.",
         pitch: "Stabilise l'Ancre, traverse les micro-univers et tiens le rythme avant que la Brèche ne s'effondre.",
         tags: ["Micro-jeux", "Arcade", "Multivers", "Spin-off"],
@@ -2071,6 +2176,7 @@
         id: "echelle-cosmique-evolution-totale",
         name: "Échelle Cosmique — Évolution Totale",
         category: "Jeux",
+        playStyle: "Jeu d’évolution et d’exploration",
         description: "Commence comme une protocellule et grandis au sein d'un écosystème vivant. Acquiers des mutations, surmonte les prédateurs et les boss, puis traverse les échelles du vivant jusqu'aux astres et à l'Univers.",
         pitch: "Pars d'une membrane vivante, traverse les océans et grandis jusqu'aux échelles cosmiques.",
         tags: ["Évolution", "Écosystème", "Boss", "Cosmique"],
@@ -2085,6 +2191,7 @@
         id: "hellsync-choirbreach",
         name: "HELLSYNC: CHOIRBREACH",
         category: "Jeux",
+        playStyle: "FPS rythmique en arène",
         description: "Dans l'arène infernale, ta musique impose la cadence de l'affrontement. Choisis un morceau et affronte les vagues, les mutations du terrain et le boss qu'il fait surgir.",
         pitch: "Choisis ton morceau et traverse l'arène au rythme de ses attaques.",
         tags: ["FPS", "Rythme", "Musique", "Arène"],
@@ -2099,8 +2206,9 @@
         id: "yautja-hive-warriors",
         name: "PREDATOR: HIVE WARRIORS",
         category: "Jeux",
-        description: "Un jeu d'action 3D façon musou où des guerriers Yautja affrontent des hordes xénomorphes, avec campagne, coop locale, éditeur de bataille, forge et salle des trophées.",
-        pitch: "Choisis ton chasseur, prépare son arsenal et taille une route à travers la ruche.",
+        playStyle: "Musou coopératif en 3D",
+        description: "Choisis ton chasseur Yautja et son arsenal à la forge, puis traverse les territoires de la ruche en combattant les hordes xénomorphes. Chasse librement ou suis les cinq chapitres de campagne. Un second joueur peut rejoindre le combat en coopération locale.",
+        pitch: "Prépare deux chasseurs à la forge et affronte la ruche en coopération locale.",
         tags: ["Action 3D", "Hordes", "Yautja", "Coop locale"],
         icon: "HW",
         link: "https://yautja-hive-warriors.vercel.app",
@@ -2113,6 +2221,7 @@
         id: "yautja-apex-hunt",
         name: "Yautja: Apex Hunt",
         category: "Jeux",
+        playStyle: "Chasse et traque en 3D",
         description: "Dans le croiseur, prépare ton chasseur Yautja : forge, trophées et paquetages limités imposent de choisir les bons outils avant la descente. Quinze contrats et neuf biomes opposent proies, rivaux et prédateurs majeurs ; la traque mêle visions, camouflage, armement et retour au vaisseau.",
         pitch: "Au croiseur, arme le chasseur. Sur la planète, mérite le trophée.",
         tags: ["Chasse 3D", "Yautja", "Boss", "Lore"],
@@ -2127,6 +2236,7 @@
         id: "valkyrie-sweeper-dark-siege",
         name: "Valkyrie Sweeper: Dark Siege",
         category: "Jeux",
+        playStyle: "Tower defense et auto-battler roguelite",
         description: "Un roguelite auto-battler de défense de citadelle avec vingt tourelles et pièges, Valkyries, drones compagnons, mercenaires, progression permanente et tour de cent étages.",
         pitch: "Construis ton périmètre, déclenche l'Overdrive et empêche la citadelle de tomber.",
         tags: ["Tower defense", "Rogue-lite", "Auto-battler", "Cyberpunk"],
@@ -2141,6 +2251,7 @@
         id: "dead-ground",
         name: "Dead Ground: Satellite Survival",
         category: "Jeux",
+        playStyle: "Gestion de refuge et survie géolocalisée",
         description: "Un jeu de survie zombie géolocalisé où une position réelle devient une base fortifiée, avec communauté, météo, blessures, recherche, véhicule, avant-postes et campagne d'évacuation.",
         pitch: "Choisis ton refuge, organise les survivants et rétablis le signal avant la prochaine vague.",
         tags: ["Survie", "Zombies", "Géolocalisation", "PWA"],
@@ -2276,8 +2387,13 @@
     const LEGACY_ADDED_AT = "1970-01-01T00:00:00.000Z";
     const MEDIA_HEALTH_WORKER_COUNT = 6;
     const AVAILABILITY_FILTERS = ["Tous", "Disponible", "À confirmer", "En préparation", "Nouveauté"];
-    const OFFICIAL_SYNC_FIELDS = ["link", "distributionLabel", "launchInstructions", "includedModes", "genre", "status", "releaseState", "addedAt", "description", "pitch", "accessPolicy", "mediaPendingReview"];
+    const OFFICIAL_SYNC_FIELDS = ["link", "distributionLabel", "launchInstructions", "includedModes", "genre", "playStyle", "downloadUrl", "downloadLabel", "status", "releaseState", "addedAt", "description", "pitch", "accessPolicy", "mediaPendingReview"];
     // Only replace known obsolete official media paths: preserve intentional local customizations.
+    const PREVIOUS_GAME_TAGS = {
+      "dustline-last-convoy": ["Jeu original", "Stratégie & tactique", "Stratégie", "Survie", "Rythme", "Action"],
+      "eclipse-frontline-afterfall": ["Jeu original", "Stratégie & tactique", "Rythme", "Stratégie", "Action"],
+      "l-envers-du-salut": ["Jeu original", "Survie & horreur", "Survie", "Rythme", "Stratégie", "RPG"]
+    };
     const OFFICIAL_PREVIEW_MIGRATIONS = new Map([
       ["world-hive-wars", "assets/previews/world-hive-wars.webp"],
       ["moustique-the-video-game", "assets/previews/moustique-the-video-game.webp"]
@@ -2340,6 +2456,12 @@
     let illustrationsLoaded = false;
     let nativeCoversLoaded = false;
     const nativeCovers = new Map();
+    const mediaViewer = document.getElementById("mediaViewer");
+    const viewerImage = document.getElementById("viewerImage");
+    const viewerCaption = document.getElementById("viewerCaption");
+    const viewerSource = document.getElementById("viewerSource");
+    const viewerError = document.getElementById("viewerError");
+    let viewer = null;
     let editingId = null;
     let socialPanelController = null;
     const mediaViewById = new Map();
@@ -2426,6 +2548,9 @@
         description: String(source.description || fallback.description || "").trim().slice(0, 600),
         pitch: String(source.pitch || fallback.pitch || source.description || fallback.description || "").trim().slice(0, 280),
         gameKind: String(source.gameKind || fallback.gameKind || "").trim().slice(0, 40),
+        playStyle: String(source.playStyle || fallback.playStyle || "").trim().slice(0, 100),
+        downloadUrl: sanitizeImageUrl(source.downloadUrl || fallback.downloadUrl),
+        downloadLabel: String(source.downloadLabel || fallback.downloadLabel || "").trim().slice(0, 80),
         genre: String(source.genre || fallback.genre || "").trim().slice(0, 60),
         baseGame: String(source.baseGame || fallback.baseGame || "").trim().slice(0, 100),
         includedModes,
@@ -2502,6 +2627,10 @@
           const starter = starterById.get(String(clean.id));
           if (!starter) return normalizeApp(clean);
           const synchronized = { ...clean };
+          if (Object.hasOwn(PREVIOUS_GAME_TAGS, clean.id) &&
+              JSON.stringify(clean.tags) === JSON.stringify(PREVIOUS_GAME_TAGS[clean.id])) {
+            synchronized.tags = starter.tags;
+          }
           OFFICIAL_SYNC_FIELDS.forEach((field) => {
             synchronized[field] = starter[field] ?? "";
           });
@@ -2731,7 +2860,7 @@
           (activeAvailability === "Nouveauté" ? isNewApp(app) : availabilityFor(app) === activeAvailability)
         ))
         .filter((app) => {
-          const haystack = normalizeSearch(`${app.name} ${app.category} ${gameKindLabel(gameKindFor(app))} ${gameGenreFor(app)} ${gameBaseFor(app)} ${app.includedModes.join(" ")} ${app.description} ${app.pitch} ${app.status} ${(app.tags || []).join(" ")}`);
+          const haystack = normalizeSearch(`${app.name} ${app.category} ${gameKindLabel(gameKindFor(app))} ${gameGenreFor(app)} ${app.playStyle} ${gameBaseFor(app)} ${app.includedModes.join(" ")} ${app.description} ${app.pitch} ${app.status} ${(app.tags || []).join(" ")}`);
           return query.every((term) => haystack.includes(term));
         })
         .sort((a, b) => {
@@ -2791,7 +2920,7 @@
       const baseGame = gameBaseFor(app);
       return `
         <span class="tag">${escapeHtml(gameKindLabel(gameKindFor(app)))}</span>
-        <span class="tag">${escapeHtml(gameGenreFor(app))}</span>
+        <span class="tag">${escapeHtml(app.playStyle || gameGenreFor(app))}</span>
         ${baseGame ? `<span class="tag">Base : ${escapeHtml(baseGame)}</span>` : ""}
       `;
     }
@@ -2801,7 +2930,8 @@
       const baseGame = gameBaseFor(app);
       return `
         <div class="meta-item"><span>Type de jeu</span><strong>${escapeHtml(gameKindLabel(gameKindFor(app)))}</strong></div>
-        <div class="meta-item"><span>Genre</span><strong>${escapeHtml(gameGenreFor(app))}</strong></div>
+        <div class="meta-item"><span>Rayon</span><strong>${escapeHtml(gameGenreFor(app))}</strong></div>
+        ${app.playStyle ? `<div class="meta-item"><span>Genre</span><strong>${escapeHtml(app.playStyle)}</strong></div>` : ""}
         ${baseGame ? `<div class="meta-item"><span>Jeu / univers de base</span><strong>${escapeHtml(baseGame)}</strong></div>` : ""}
       `;
     }
@@ -3016,7 +3146,6 @@
         nav.querySelector("[data-page-next]").disabled = cataloguePage === pageCount;
         nav.querySelector("span").textContent = `Page ${cataloguePage} sur ${pageCount}`;
       });
-      updateBrowseAddress();
       const popularityStatus = sortMode === "popularity"
         ? popularityLoadPromise
           ? " · chargement de la popularité"
@@ -3045,11 +3174,13 @@
       document.getElementById("showcaseButton").disabled = !visibleApps.length;
       if (!visibleApps.length) {
         grid.innerHTML = `<div class="empty">${activeCategory === "Favoris" && !favorites.size ? "Ajoute un titre à tes favoris avec l’étoile sur sa fiche." : "Aucun résultat pour cette sélection."}</div>`;
+        updateBrowseAddress(null);
         renderDetails(null);
         return;
       }
 
       if (!pageApps.some((app) => app.id === selectedId)) selectedId = pageApps[0].id;
+      updateBrowseAddress(selectedId);
 
       grid.innerHTML = pageApps.map((app, position) => {
         const media = mediaTargets(app);
@@ -3096,7 +3227,7 @@
             <div class="app-body">
               <h3>${escapeHtml(app.name)}</h3>
               <div class="tag-row">
-                <span class="tag">${escapeHtml(gameGenreFor(app) || app.category)}</span>
+                <span class="tag">${escapeHtml(app.category === "Jeux" ? app.playStyle || gameGenreFor(app) : app.category)}</span>
                 ${gameBaseFor(app) ? `<span class="tag">${escapeHtml(gameBaseFor(app))}</span>` : ""}
                 ${isNewApp(app) ? '<span class="tag new-tag">Nouveau</span>' : ""}
                 ${sortMode === "popularity" && !popularityLoadPromise ? `<span class="tag popularity-tag">${popularityLabel(app.id)}</span>` : ""}
@@ -3120,6 +3251,17 @@
       const url = "https://parallaxe-protocole-9.vercel.app/";
       if (app?.id !== "parallaxe-protocole-9" || app.link !== url || app.accessPolicy) return "";
       return `<a href="${url}" target="_blank" rel="noopener noreferrer" data-launch-app="parallaxe-protocole-9">${url}</a>`;
+    }
+
+    function ficheUrl(id) {
+      const url = new URL(location.pathname, location.href);
+      url.searchParams.set("fiche", id);
+      return url.href;
+    }
+
+    function downloadMarkup(app) {
+      if (!app.downloadUrl || !app.downloadLabel) return "";
+      return `<a class="ghost-button download-alternative" href="${escapeHtml(app.downloadUrl)}" target="_blank" rel="noopener noreferrer" data-launch-app="${escapeHtml(app.id)}">${escapeHtml(app.downloadLabel)}</a>`;
     }
 
     function renderDetails(app) {
@@ -3153,6 +3295,11 @@
         <button type="button" class="back-to-card" data-back-to-card>Retour à la sélection</button>
         <div class="hero-preview" role="group" aria-label="Galerie de ${escapeHtml(app.name)} · ${escapeHtml(mediaLabel(app, activeMediaIndex))}">
           <span class="detail-media-label" aria-hidden="true">${escapeHtml(mediaLabel(app, activeMediaIndex))}</span>
+          ${images.length ? `<button class="icon-button detail-expand" type="button" data-enlarge-media aria-haspopup="dialog" aria-controls="mediaViewer" aria-label="Agrandir le visuel de ${escapeHtml(app.name)}" title="Agrandir le visuel">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>` : ""}
           ${images.length > 1 ? `
             <div class="detail-media-controls">
               <button class="gallery-arrow" type="button" data-detail-media="${previousMediaIndex}" title="Image précédente" aria-label="Voir l'image précédente">
@@ -3203,7 +3350,7 @@
         <h2>${escapeHtml(app.name)}</h2>
         <p class="pitch">${escapeHtml(app.pitch)}</p>
         <p>${escapeHtml(app.description)}</p>
-        ${adminMode && app.mediaPendingReview ? '<p class="access-note" role="note">La galerie de captures de cette fiche reste à compléter.</p>' : ""}
+        ${adminMode && app.mediaPendingReview && !nativeCovers.get(app.id)?.scenes?.length ? '<p class="access-note" role="note">La galerie de captures de cette fiche reste à compléter.</p>' : ""}
         ${app.accessPolicy === "vercel-sso" ? '<p class="access-note" role="note">Accès restreint : ce domaine demande une connexion Vercel. Il ne s’agit pas d’un jeu ouvert au public sans authentification.</p>' : ""}
         ${app.accessPolicy === "local-download" ? '<p class="access-note" role="note">L’adresse du jeu en ligne reste à confirmer.</p>' : ""}
         <div class="meta-list">
@@ -3216,6 +3363,7 @@
         ${app.launchInstructions ? `<p class="access-note">${escapeHtml(app.launchInstructions)}</p>` : ""}
         <div class="details-actions">
           ${openControl}
+          ${downloadMarkup(app)}
           <button class="icon-button" type="button" id="detailFavoriteButton" title="Favori" aria-label="${favorites.has(app.id) ? "Retirer des favoris" : "Ajouter aux favoris"}" aria-pressed="${favorites.has(app.id)}">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="${favorites.has(app.id) ? "currentColor" : "none"}" aria-hidden="true">
               <path d="m12 3 2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.81l-5.8 3.05 1.11-6.46-4.7-4.58 6.49-.94L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
@@ -3232,6 +3380,8 @@
             </svg>
           </button>
         </div>
+        ${appIconIds.has(app.id) && /^https?:$/.test(location.protocol)
+          ? `<p><a class="fiche-link" href="${escapeHtml(ficheUrl(app.id))}">Lien direct vers cette fiche</a></p>` : ""}
         <div class="social-panel-mount" data-social-panel></div>
       `;
 
@@ -3271,6 +3421,7 @@
           ${illustrationCreditMarkup(app)}
           ${app.launchInstructions ? `<p class="access-note">${escapeHtml(app.launchInstructions)}</p>` : ""}
           ${openControl}
+          ${downloadMarkup(app)}
         </div>
       `;
       showcaseDialog.showModal();
@@ -3357,6 +3508,7 @@
             ? "Aperçu de l’interface réelle"
             : app.captureType === "real-module-ui"
               ? app.id === "cainos" ? "Aperçu du bureau CainOS" : "Aperçu de l’interface réelle" : "Aperçu", url: sanitizeImageUrl(app.image) },
+        ...(cover?.scenes || []),
         ...(Array.isArray(app.gallery) ? app.gallery.map((url, index) => ({
           label: app.galleryLabels?.[index] || `Capture ${index + 1}`,
           url: sanitizeImageUrl(url)
@@ -3385,6 +3537,37 @@
         seen.add(target.url);
         return true;
       });
+    }
+
+    function showViewerImage(index) {
+      const count = viewer.items.length;
+      viewer.index = (index + count) % count;
+      const item = viewer.items[viewer.index];
+      viewerImage.hidden = false;
+      viewerError.hidden = true;
+      viewerImage.alt = `${viewer.name} — ${item.label}`;
+      viewerImage.src = item.url;
+      viewerCaption.textContent = `${viewer.index + 1} / ${count} · ${item.label}`;
+      const credit = document.getElementById("viewerCredit");
+      const app = apps.find((entry) => entry.id === viewer.id);
+      credit.hidden = item.url !== app?.illustration || !app?.illustrationAttribution?.text;
+      credit.innerHTML = credit.hidden ? "" : illustrationCreditMarkup(app);
+      viewerSource.hidden = !item.source;
+      if (item.source) {
+        viewerSource.href = item.source;
+        viewerSource.textContent = /\.pck(?:[?#]|$)/i.test(item.source) ? "Archive du jeu (.pck)" : item.sourceLabel || "Voir la source";
+      }
+      else viewerSource.removeAttribute("href");
+    }
+
+    function openMediaViewer(app) {
+      const items = mediaTargets(app);
+      if (!items.length) return;
+      viewer = { id: app.id, name: app.name, items, index: 0 };
+      document.getElementById("viewerTitle").textContent = app.name;
+      document.getElementById("viewerNavigation").hidden = items.length < 2;
+      showViewerImage(currentMediaIndex(app, items.length));
+      mediaViewer.showModal();
     }
 
     function isSameOriginHttp(url) {
@@ -3419,8 +3602,11 @@
       apps.forEach((app) => {
         const targets = mediaTargets(app);
         const missing = [];
-        if (app.mediaPendingReview) missing.push(nativeCovers.has(app.id) ? "Galerie à compléter" : "Visuel à compléter");
-        else {
+        if (app.mediaPendingReview) {
+          const cover = nativeCovers.get(app.id);
+          if (!cover) missing.push("Visuel à compléter");
+          else if (!cover.scenes.length) missing.push("Galerie à compléter");
+        } else {
           if (!sanitizeImageUrl(app.presentation)) missing.push("Illustration absente");
           if (!sanitizeImageUrl(app.image)) missing.push("Capture absente");
         }
@@ -3574,9 +3760,13 @@
       if (Array.from(orderSelect.options).some((option) => option.value === order)) setOrder(order, false);
     }
 
-    function updateBrowseAddress() {
+    function updateBrowseAddress(currentId) {
       if (!/^https?:$/.test(location.protocol)) return;
       const url = new URL(location.href);
+      if (url.searchParams.has("fiche")) {
+        if (currentId && appIconIds.has(currentId)) url.searchParams.set("fiche", currentId);
+        else url.searchParams.delete("fiche");
+      }
       const state = {
         collection: activeCategory, typeJeu: activeGameKind, genre: activeGameGenre, univers: activeUniverse,
         tag: activeTag, disponibilite: activeAvailability, recherche: searchInput.value.trim(),
@@ -3686,7 +3876,17 @@
         const { covers } = await response.json();
         for (const cover of covers) {
           if (!appIconIds.has(cover.id) || cover.asset !== `assets/covers/${cover.id}.webp`) continue;
-          nativeCovers.set(cover.id, { url: sanitizeImageUrl(cover.asset), label: String(cover.label) });
+          const source = sanitizeImageUrl(cover.source);
+          const scenes = (cover.scenes || []).filter((scene) =>
+            scene.asset.startsWith(`assets/screenshots/${cover.id}/`) && scene.label && scene.source.startsWith("https://")
+          ).map((scene) => ({ url: sanitizeImageUrl(scene.asset), label: scene.label, source: scene.source }));
+          nativeCovers.set(cover.id, {
+            scenes,
+            url: sanitizeImageUrl(cover.asset),
+            label: String(cover.label),
+            sourceLabel: cover.type === "original-concept" ? "Fiche à l’origine du concept" : "",
+            source: source.startsWith("https://") ? source : ""
+          });
         }
       } catch (error) {
         console.warn("Couvertures du catalogue indisponibles", error);
@@ -3844,6 +4044,10 @@
         return;
       }
       const selectedApp = apps.find((app) => app.id === selectedId);
+      if (selectedApp && event.target.closest("[data-enlarge-media]")) {
+        openMediaViewer(selectedApp);
+        return;
+      }
       const mediaButton = event.target.closest("[data-detail-media]");
       if (mediaButton && selectedApp) {
         mediaViewById.set(selectedApp.id, Number(mediaButton.dataset.detailMedia) || 0);
@@ -3974,6 +4178,32 @@
     });
 
     document.getElementById("showcaseButton").addEventListener("click", () => renderShowcase());
+    document.getElementById("closeViewer").addEventListener("click", () => mediaViewer.close());
+    document.getElementById("viewerPrev").addEventListener("click", () => showViewerImage(viewer.index - 1));
+    document.getElementById("viewerNext").addEventListener("click", () => showViewerImage(viewer.index + 1));
+    viewerImage.addEventListener("error", () => {
+      if (!viewer || !viewerImage.complete || viewerImage.naturalWidth) return;
+      viewerImage.hidden = true;
+      viewerError.hidden = false;
+    });
+    mediaViewer.addEventListener("keydown", (event) => {
+      if (event.altKey || event.ctrlKey || event.metaKey || !["ArrowLeft", "ArrowRight"].includes(event.key)) return;
+      event.preventDefault();
+      showViewerImage(viewer.index + (event.key === "ArrowLeft" ? -1 : 1));
+    });
+    mediaViewer.addEventListener("close", () => {
+      if (!viewer) return;
+      const app = apps.find((item) => item.id === viewer.id);
+      if (app && app.id === selectedId) {
+        const lastUrl = viewer.items[viewer.index].url;
+        const index = mediaTargets(app).findIndex((item) => item.url === lastUrl);
+        if (index >= 0) mediaViewById.set(app.id, index);
+        renderGrid();
+        details.querySelector("[data-enlarge-media]")?.focus({ preventScroll: true });
+      }
+      viewer = null;
+      viewerImage.removeAttribute("src");
+    });
     document.getElementById("closeShowcaseButton").addEventListener("click", () => showcaseDialog.close());
     document.getElementById("updatesButton").addEventListener("click", () => {
       renderUpdates();
@@ -4107,8 +4337,15 @@
       }
     });
 
+    const requestedFiche = new URLSearchParams(location.search).get("fiche");
     restoreBrowseView();
-    render();
+    if (requestedFiche && apps.some((app) => app.id === requestedFiche)) {
+      selectedId = requestedFiche;
+      render({ revealId: requestedFiche });
+      selectApp(requestedFiche, true);
+    } else {
+      render();
+    }
     renderUpdates();
     renderHealthDashboard();
     loadAppGallery();

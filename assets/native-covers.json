@@ -3,11 +3,83 @@
   "covers": [
     {
       "id": "aliens-survivor",
-      "label": "Guerrier xénomorphe · modèle du prototype",
-      "source": "https://raw.githubusercontent.com/darknigthmare/Aliens-Survivor/main/masters/warrior_claw_ready_southeast.png",
-      "sourceSha256": "4a48e7dfa9ebfc2b03a299b1ff2d49e3f4ca20ceae7658332c6de2090351f81b",
+      "label": "Hadley’s Hope sous la pluie · illustration du prologue de la version 1.16",
+      "source": "https://raw.githubusercontent.com/darknigthmare/Aliens-Survivor/57c1d1690e6fe4d93153d50f835a33a8057a065f/assets/briefing/hadleys-hope-exterior.webp",
+      "sourceSha256": "f686d67087c402334c07bd701cb6ac89f48dbc699b10802d74b17725b35a1922",
       "asset": "assets/covers/aliens-survivor.webp",
-      "sha256": "d333c566347c261442ff25df882215e5038692f1060c7efc3e60b65da63e603a"
+      "sha256": "748019c13c8d32fe18a4c8adec122a2e50e9bc718d7365df1aec848fc383e4aa",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/aliens-survivor/01-patrouille-hangar.webp",
+          "label": "Patrouille du hangar · balise à activer, équipement M41A",
+          "type": "gameplay",
+          "source": "https://aliens-survivor-nine.vercel.app/",
+          "sourceRevision": "5f24ba7316f78869bc8fa2d1b72311b3e06f887e",
+          "sourceGitBlob": "1c0ed8b7591da562676338371b3c3edc74bbbc59",
+          "sourceSha256": "fc0cc664bbf77ff8904bd4fe4d5ee9538a3578fad454c5e78962add7c95ead3b",
+          "captureSha256": "907e63bacf8171c4cadc62190853d8f1b5247bac1627972efca3296019b7a439",
+          "sourceDimensions": [
+            960,
+            540
+          ],
+          "dimensions": [
+            960,
+            540
+          ],
+          "sha256": "5d98f9b0561b6aa4744ee6b6857c6f7dbdebd75d49047f060f407476f5fa26ec",
+          "evidence": "https://github.com/darknigthmare/Aliens-Survivor/blob/5f24ba7316f78869bc8fa2d1b72311b3e06f887e/prototype/view.mjs",
+          "captureMethod": "Surface de jeu complète, extraite du canevas natif après un déplacement vers la droite.",
+          "deployment": "dpl_Dt7R1EkMHGaaCaKFkC4qEqmVQ2Fm"
+        },
+        {
+          "asset": "assets/screenshots/aliens-survivor/02-hadleys-hope.webp",
+          "label": "Hadley’s Hope · arrivée sur LV-426, entre colonie et toundra",
+          "type": "gameplay",
+          "source": "https://aliens-survivor-nine.vercel.app/prototype/expedition.html?monde=hadley",
+          "sourceRevision": "5f24ba7316f78869bc8fa2d1b72311b3e06f887e",
+          "sourceGitBlob": "31b2b2f81eea55fc63191e6408c3bb23695a6c3e",
+          "sourceSha256": "8c88580022c538f155aa42a7212e443825c42620d55873f818f81d446e4804c1",
+          "captureSha256": "f73630aa841ca94d99745e05c1adfe67f291ba1651267805b5e869b5163f69cc",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "f198b3a14ec12ba7388f52954f657d3163a401396bc9fd3c5385c07e42845cd5",
+          "evidence": "https://github.com/darknigthmare/Aliens-Survivor/blob/5f24ba7316f78869bc8fa2d1b72311b3e06f887e/prototype/world-view.mjs",
+          "captureMethod": "Fenêtre du jeu, avec objectifs et plan du secteur.",
+          "deployment": "dpl_Dt7R1EkMHGaaCaKFkC4qEqmVQ2Fm"
+        },
+        {
+          "asset": "assets/screenshots/aliens-survivor/03-fiorina-161.webp",
+          "label": "Fiorina 161 · plage et carrière au début de l’expédition",
+          "type": "gameplay",
+          "source": "https://aliens-survivor-nine.vercel.app/prototype/expedition.html?monde=fury161",
+          "sourceRevision": "5f24ba7316f78869bc8fa2d1b72311b3e06f887e",
+          "sourceGitBlob": "31b2b2f81eea55fc63191e6408c3bb23695a6c3e",
+          "sourceSha256": "8c88580022c538f155aa42a7212e443825c42620d55873f818f81d446e4804c1",
+          "captureSha256": "df1b8914f3959267588dc4db9f017dc062c4867d7fd82dc2d7239ac80f4fb956",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "cc6377fdca7ce569cbe3bbd0ce70b810f2f9150b01d831da7ac345f8361d62d0",
+          "evidence": "https://github.com/darknigthmare/Aliens-Survivor/blob/5f24ba7316f78869bc8fa2d1b72311b3e06f887e/prototype/world-view.mjs",
+          "captureMethod": "Fenêtre du jeu, après sélection de Fiorina 161 dans le sélecteur du théâtre d’opérations.",
+          "deployment": "dpl_Dt7R1EkMHGaaCaKFkC4qEqmVQ2Fm"
+        }
+      ]
     },
     {
       "id": "aliens-tantalus-frontier",
@@ -97,6 +169,18 @@
       ]
     },
     {
+      "id": "astral-dominion",
+      "label": "Le système orbital · illustration du jeu",
+      "source": "https://astral-dominion.vercel.app/assets/command-system.webp",
+      "sourceSha256": "0c296f267bd34e82681ac2a37fcc388e5bc0a85a9169015462c1c617f7e4ee3f",
+      "asset": "assets/covers/astral-dominion.webp",
+      "sha256": "7867a977f7c44389d38a77b70b44c206d023baef9aa7d1820daeefc9857b75c5",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    {
       "id": "avp-blood-arena",
       "label": "Dock 17 — sélection d’un Colonial Marine face à la Ruche",
       "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/avp-blood-arena/02.png",
@@ -122,12 +206,60 @@
       ]
     },
     {
+      "id": "aziz-la-lumiere-dort",
+      "label": "Sous le plateau de Gizeh · illustration du jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/aziz-la-lumiere-dort/278e6dc4f878949904efbe017677580e6d6abb40/assets/aziz-giza-1926-keyart.webp",
+      "sourceSha256": "b04f831d4c7a13ddad2324996cf1c8b8228ade9d47ff452fa38576e897446cfc",
+      "asset": "assets/covers/aziz-la-lumiere-dort.webp",
+      "sha256": "175f8ed7155f84ecdda35257b37eb36868507fc86c4f4a1739097dd746e38638",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    {
       "id": "backrooms-liminal-escape",
       "label": "Backrooms · illustration du jeu",
       "source": "https://backrooms-liminal-escape.vercel.app/assets/liminal-key-art.webp",
       "sourceSha256": "f9e54c026d5790ba390bffbc9af0c7497dea58e9b1457ca3d7435a3c063dd325",
       "asset": "assets/covers/backrooms-liminal-escape.webp",
       "sha256": "6651f92993edd531be01455d2206f9f35b1ef6cb04d042ebb922dcda8da7f327"
+    },
+    {
+      "id": "black-case-inventory-protocol",
+      "label": "La mallette ouverte · interface du jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/black-case-inventory-protocol/0911b9c78749c92485425d1f628154ae04a1d03c/preview-desktop.png",
+      "sourceSha256": "997345a467730d0f05eb3519ded322ca854d0b0a9697b61d24d465a084457c1f",
+      "asset": "assets/covers/black-case-inventory-protocol.webp",
+      "sha256": "a83febd4a6d0f3b88bb7e8b92d1d9827a49277e82c07f2c053adbb4b6ebc1200",
+      "nativeDimensions": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "id": "black-gospel-the-ninth-cadaver",
+      "label": "La basilique · décor du jeu",
+      "source": "https://black-gospel-the-ninth-cadaver.vercel.app/assets/scenes/basilica.webp",
+      "sourceSha256": "06c51d3dfbe2ececfa7485e8426475cf8d165d0276595d51f454a2022125419c",
+      "asset": "assets/covers/black-gospel-the-ninth-cadaver.webp",
+      "sha256": "db5d52764de80005b33db13590c4d3324303835660c3ae2b6da5d9b5d013a905",
+      "nativeDimensions": [
+        1600,
+        900
+      ]
+    },
+    {
+      "id": "black-signal-bastion-zero",
+      "label": "Bastion Zero · écran titre du jeu",
+      "source": "https://black-signal-bastion-zero.vercel.app/docs/screenshots/2.0.0/social-card.png",
+      "sourceSha256": "95a7959c3ce47b7bf7c7caa9f0e0a98da6529057e268ae56e8f309c5cda33a89",
+      "asset": "assets/covers/black-signal-bastion-zero.webp",
+      "sha256": "91d6b9bcc5beba0308029911d4837c97ecb615412c1702a3dabcfc3041f05d3d",
+      "nativeDimensions": [
+        1200,
+        630
+      ]
     },
     {
       "id": "bounce-arena-prototype-fan-jouable",
@@ -138,12 +270,48 @@
       "sha256": "47527fa0ebd44b858d3f238d0e9ba6e7ac978133fd34f46f8b1055e5fbbde014"
     },
     {
+      "id": "brigade-premier-degre",
+      "label": "Brigade Premier Degré · écran d’accueil du jeu",
+      "source": "https://brigade-premier-degre.vercel.app/Brigade_Premier_Degre_PREVIEW.png",
+      "sourceSha256": "3b6ea6c721e509e2a773aeca8f2f4387c3d685334c4bba5653e6b6d0662bf738",
+      "asset": "assets/covers/brigade-premier-degre.webp",
+      "sha256": "b1b9f84290aee1247a54ed3d338f07459e880c1d0e42bd45b2ab4b6a2994e9c0",
+      "nativeDimensions": [
+        1600,
+        1000
+      ]
+    },
+    {
       "id": "cainos",
       "label": "Encore — quatorze combattants et douze arènes",
       "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/cainos/04.png",
       "sourceSha256": "d1d55ef00fb865c8d9d3a77a0b58af7f2812a2e33f5517183485f37f03cb4bd4",
       "asset": "assets/covers/cainos.webp",
       "sha256": "0178efb551d4dfed42da8116fc7420f8150ea35995f299f9410e260453d86517"
+    },
+    {
+      "id": "carrion-walk-la-faim-des-rues",
+      "label": "Dans les rues après la tombée de la nuit · illustration du jeu",
+      "source": "https://carrion-walk-la-faim-des-rues.vercel.app/assets/carrion-walk-hero.jpg",
+      "sourceSha256": "d616840db55f53593bc2f2d78fcfe6e61be68efbd936fa97b9393a3752f8f19d",
+      "asset": "assets/covers/carrion-walk-la-faim-des-rues.webp",
+      "sha256": "6c73b71aebbb06a12393f21769cc7acf841bbf93e0ce473e5208eda6d6eeefec",
+      "nativeDimensions": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "catrpg-neuf-royaumes",
+      "asset": "assets/covers/catrpg-neuf-royaumes.webp",
+      "label": "Les Neuf Royaumes · illustration de l’écran titre",
+      "source": "https://catrpg-neuf-royaumes.vercel.app/game-art/title-keyart.webp",
+      "sourceSha256": "f49c036d941a0512f3a74f0144845790c9776ee4b7a261d8426fe89735afde65",
+      "nativeDimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "fbdc8ccb1dbbcc39216b12d5c7e970f1317052c6e9e4dd1617bb052b9f9b6b20"
     },
     {
       "id": "cells-at-work-immune-alert",
@@ -155,6 +323,18 @@
       "nativeDimensions": [
         1050,
         865
+      ]
+    },
+    {
+      "id": "chrono-recoil",
+      "label": "La faille temporelle · illustration de campagne",
+      "source": "https://chrono-recoil.vercel.app/art/chrono-recoil-campaign-hero.webp",
+      "sourceSha256": "a9d5993c31d33f33aaf7634bd7f0f123eb2a44d60d034d6d8083e6dc4407db88",
+      "asset": "assets/covers/chrono-recoil.webp",
+      "sha256": "be9b7a3d7c281dbf8b7910e53578ff41875515aed08170f550dcec1a25bcf2a1",
+      "nativeDimensions": [
+        1535,
+        864
       ]
     },
     {
@@ -175,12 +355,48 @@
       ]
     },
     {
+      "id": "dead-ground",
+      "asset": "assets/covers/dead-ground.webp",
+      "label": "Le secteur après la chute · décor du menu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/Dead-Ground/f6642bc67a30012df02756ebd92657b22fb74658/src/assets/visuals/menu-sector-fall.webp",
+      "sourceSha256": "f5634c2346245a3da01eb7d32ded6895f5cd4250769f74012b71fb9d0e6b3790",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "d8644b0b78c4779484009e9e204cb5e126622ed86256b77675e6969bab77588a"
+    },
+    {
+      "id": "deadwall-last-enclosure",
+      "label": "L’enceinte fortifiée · illustration du jeu",
+      "source": "https://deadwall-last-enclosure.vercel.app/assets/deadwall-keyart-v2.webp",
+      "sourceSha256": "7b5b8049dd9cdf5dfd52ed1906396447b2f1bafd023ca207a57e6d0af267e608",
+      "asset": "assets/covers/deadwall-last-enclosure.webp",
+      "sha256": "462818ad4dec022760d8789ea4daf9eda3fa6639960e50eece5275c97221b5d3",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    {
       "id": "death-stranding-2d",
       "label": "Échos de la Grève · combat en équipe",
       "source": "https://raw.githubusercontent.com/darknigthmare/Death-Stranding-2D/main/docs/combat/production/20261127-team-gameplay/team-renders/two-teams-ready.webp",
       "sourceSha256": "deac366e159fc848b4ddaccaf702eeca80518e26416411eec5d9b6fc8d3aa5d7",
       "asset": "assets/covers/death-stranding-2d.webp",
       "sha256": "933dbf4ed235f79de847b6c6feb35291220135d5f8bc9a53df9fad762b61dd77"
+    },
+    {
+      "id": "dicebound-rpg",
+      "label": "Les dés et le donjon · illustration du jeu",
+      "source": "https://dicebound-rpg.vercel.app/assets/dicebound-key-art.webp",
+      "sourceSha256": "0e600fc31466cc391b302ad697b249e257fd7d7b55a7c9784d6a4a3e585be37b",
+      "asset": "assets/covers/dicebound-rpg.webp",
+      "sha256": "b30233946e64ce660fbb68688b556b8661ba6b41f556cdfd7b07bd248742717f",
+      "nativeDimensions": [
+        1600,
+        900
+      ]
     },
     {
       "id": "digirift-go",
@@ -215,12 +431,108 @@
       ]
     },
     {
+      "id": "dustline-last-convoy",
+      "label": "Le convoi blindé · illustration du menu",
+      "source": "https://dustline-last-convoy.vercel.app/assets/art/menu/hero.webp",
+      "sourceSha256": "fa56a676bbe1f3f46dfdd5a69411e3d2aa925557e4efb0012c99eea877593abf",
+      "asset": "assets/covers/dustline-last-convoy.webp",
+      "sha256": "8d1e8f556fc4229a9c5185ba6ac2aee265ce374d417ec80682e1d728645340cb",
+      "nativeDimensions": [
+        1600,
+        900
+      ]
+    },
+    {
+      "id": "echo-drive",
+      "label": "La piste de néons · illustration du jeu",
+      "source": "https://echo-drive.vercel.app/assets/marketing/echo-drive-key-art.png",
+      "sourceSha256": "1eb8479da1a698f26ab5dc852d239df5cb6450830a9edd404de35ac42b3c34be",
+      "asset": "assets/covers/echo-drive.webp",
+      "sha256": "c8ae9104e158037d5fff0c0acd8025746adeb730e89b0f32a1f050549d5b81de",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "echo-forest",
+      "label": "La forêt dans la brume · illustration de l’écran titre",
+      "source": "https://echo-forest-three.vercel.app/art/echo-forest-title.jpg",
+      "sourceSha256": "f31fec5ad60e37042521fa5df173b28d2a7d4e1c7ee5244bebed236bb2dfe70a",
+      "asset": "assets/covers/echo-forest.webp",
+      "sha256": "d5a026e4c45618e1b48bc80cbd3a065c4e03a2cd1496f015ce5bc80b459afebb",
+      "nativeDimensions": [
+        1600,
+        900
+      ]
+    },
+    {
+      "id": "echo-rift",
+      "label": "Écoute · interface du jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/echo-rift/0066181aa2afe4912e148d81fe5294dcbd46f4be/tests/home-tested.png",
+      "sourceSha256": "ad7b314b7e42dce7836c19bf87840bde3432ce6d9b1cd69b3a137575d8eb577e",
+      "asset": "assets/covers/echo-rift.webp",
+      "sha256": "db9fba6dac1ef0d3d0e102357e3b5003b1cd30b22c71ef4acf77cd5bff93bcb1",
+      "nativeDimensions": [
+        1440,
+        1115
+      ]
+    },
+    {
+      "id": "eclipse-frontline-afterfall",
+      "label": "L’escouade face à l’éclipse · illustration du menu",
+      "source": "https://eclipse-frontline-afterfall.vercel.app/assets/keyart/title-desktop.webp",
+      "sourceSha256": "5763ad5223816aa840c84aa7b8788a8ea2711781a3dd7929eeb5c95468004350",
+      "asset": "assets/covers/eclipse-frontline-afterfall.webp",
+      "sha256": "8137f12fa83c41f2f1099fca5a6cb8e23ef5bcd18b11223ae84da47dab9044e7",
+      "nativeDimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "elyra-grand-pas",
+      "label": "Élyra sur le sentier · affiche du projet",
+      "source": "https://raw.githubusercontent.com/darknigthmare/elyra-grand-pas/57fe32b8dbd5b4124b9bb528033a8d6b6e04d039/public/og.png",
+      "sourceSha256": "a76d1ba34b94e9cd60463e4868dcaf0bbd7ba88e3bfbf9f199925b50f7fefe4a",
+      "asset": "assets/covers/elyra-grand-pas.webp",
+      "sha256": "ae6da184f130e850d81b2430ac1e6d694a1f177e585edda80a4145b416081ef7",
+      "nativeDimensions": [
+        1729,
+        910
+      ]
+    },
+    {
       "id": "fallout-marseille-mistral",
       "label": "Canebière–Belsunce — arrivée du mode exploration libre",
       "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/fallout-marseille-mistral/01.png",
       "sourceSha256": "9bcbffe634958ecf81ef3995fa926eb9f57bcaf5a9ffc089163f5e6fcb04f9b4",
       "asset": "assets/covers/fallout-marseille-mistral.webp",
       "sha256": "87ea7b824726865852ebdaa114e6967b9e3323512608fc374bbdd6bd98f6e9df"
+    },
+    {
+      "id": "feather-beat-parade-nuptiale",
+      "label": "La parade des oiseaux · illustration du menu",
+      "source": "https://feather-beat-parade-nuptiale.vercel.app/assets/menu-keyart.webp",
+      "sourceSha256": "e3e3a7e6ec6f7a960baff897b115d12e71cd17ce84d8b1a93bc68e9e196c2ab9",
+      "asset": "assets/covers/feather-beat-parade-nuptiale.webp",
+      "sha256": "1948fb3ff5644ba804d001ec93169adf340c5ed7a4fe948bcb44bfc0f69f9805",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "fractal-chaos-studio",
+      "label": "Origines · illustration du chapitre",
+      "source": "https://fractal-chaos-studio.vercel.app/assets/chapters/origines.webp",
+      "sourceSha256": "2fed2c233aef84906c5edfd4c8cb114662e58767326e204e38d9390ce797d275",
+      "asset": "assets/covers/fractal-chaos-studio.webp",
+      "sha256": "c71bab623c3096aa81538c18a0be0574c2e0a9f738c85e3222f429be630e881a",
+      "nativeDimensions": [
+        1280,
+        720
+      ]
     },
     {
       "id": "gear-of-wars-combats",
@@ -231,12 +543,36 @@
       "sha256": "dda9a6cf0cb624a2fc646b6038cf3f9c34cb944130485d5e90bfb97830b1c0b9"
     },
     {
+      "id": "gearstorm-boss-circuit",
+      "label": "Riva Spark devant la machine · illustration du jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/gearstorm-boss-circuit/98cf6e6cd75c17e0cd65caefeb967a3e55ab9add/assets/gearstorm-key-art.png",
+      "sourceSha256": "5a385a0a543171412ff8e229c8640a57c6e527e392a3c2258f3dc029ea6a73ef",
+      "asset": "assets/covers/gearstorm-boss-circuit.webp",
+      "sha256": "6ee3dc75d8e85ea72152a7a3da2b7cf59b94c5ac214cc636df93d697a7e769e6",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    {
       "id": "halo-combats",
       "label": "Le Cartographe silencieux · décor du projet Halo",
       "source": "https://raw.githubusercontent.com/darknigthmare/halo-combats-/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/assets/stages_wave10/silent_cartographer_ce_master_v01.png",
       "sourceSha256": "f2c836dafe6ed83366c1edf1efd33d3ee77696f06be293e77ba79a2c0f45e3ca",
       "asset": "assets/covers/halo-combats.webp",
       "sha256": "c4622f0b8a001d4382993c54234b65c42c2d8588b8b9e9a18a25fb3254524829"
+    },
+    {
+      "id": "hearts-and-horns-maid-bar",
+      "label": "L’établissement et son personnel · tableau de bord du jeu",
+      "source": "https://hearts-and-horns-maid-bar.vercel.app/preview-dashboard.png",
+      "sourceSha256": "b68bbed3932302b7846159436add8e35b8c881198453a9ca1fb91f2734ebf85d",
+      "asset": "assets/covers/hearts-and-horns-maid-bar.webp",
+      "sha256": "83ae86a863eaf81e38dee05a8e05ad63983be7910d962e73d9813536883c25cf",
+      "nativeDimensions": [
+        1440,
+        1763
+      ]
     },
     {
       "id": "hellbound-hotel-manager",
@@ -319,6 +655,30 @@
       ]
     },
     {
+      "id": "intravore",
+      "label": "Dans les entrailles du titan · illustration du jeu",
+      "source": "https://intravore.vercel.app/assets/hero-titan-harvest-v4.webp",
+      "sourceSha256": "9f4c6f9071340f411596d891fb8406baccc853e8907bc89e7b2b04df0f3fe46c",
+      "asset": "assets/covers/intravore.webp",
+      "sha256": "c1135b1e59d393ec700228bd443537c3c39ebb8c3e59452be004e640e8fdbe83",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "iron-tempest",
+      "asset": "assets/covers/iron-tempest.webp",
+      "label": "Chasse aux Titans · illustration du menu des opérations",
+      "source": "https://iron-tempest.vercel.app/assets/menu-operation-keyart-v2.webp",
+      "sourceSha256": "2e623efb3e04d0258f23395ef993114ca742bcb36f8031b176662949005844c3",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "sha256": "be25a8497d93b8542fedce85bccaa9d363a3c7375542698f9a761529f9a411df"
+    },
+    {
       "id": "jawa-the-duskmen",
       "label": "Le char des sables · illustration du jeu",
       "source": "https://jawa-the-duskmen.vercel.app/assets/art/title-dusk7-openai.webp",
@@ -345,6 +705,78 @@
       "sourceSha256": "1c1cb2889871b8781c61f42ee6cf6f0eaaae77c1a48cd905a0188e2726159f82",
       "asset": "assets/covers/kc-holographics.webp",
       "sha256": "1b227c8efa31dc9149b0ec330772e013e2e290f97c5cebed2e9d50dfe34fa669"
+    },
+    {
+      "id": "la-petite-fiole",
+      "asset": "assets/covers/la-petite-fiole.webp",
+      "label": "L’apothicairerie · décor de la boutique",
+      "source": "https://la-petite-fiole.vercel.app/assets/generated/crops/apothecary-v2/background.webp",
+      "sourceSha256": "b46bb1d7524b031edbb58e106812397a43d013beed6828bb82edb39ef4f5dd6b",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "sha256": "13527e4b9555743df28ddc5cdd0efac91732b70837ad0b8e3bae2935843f01c6"
+    },
+    {
+      "id": "la-riviere-des-absents",
+      "label": "La Rivière des absents · écran titre du jeu",
+      "source": "https://la-riviere-des-absents.vercel.app/menu-preview.png",
+      "sourceSha256": "679d905e484cdbf195bdacbdd4169b78d5e0c60d0f85d60099d29c760855eca2",
+      "asset": "assets/covers/la-riviere-des-absents.webp",
+      "sha256": "eaa0bc41d27ae2f4fc8b3690dfa195f29aa8503f14cd34caa6cbcc585df4aa59",
+      "nativeDimensions": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "id": "lazarus-assembly",
+      "label": "Le sujet en cuve · illustration du projet",
+      "source": "https://raw.githubusercontent.com/darknigthmare/lazarus-assembly/b337f11465ed0a7b30d94f0db721558d331f6ab5/assets/art/v1/social/og-cover.jpg",
+      "sourceSha256": "f4bf829ac4346b31fdd45b359d03f6b4697f6064e44af850017899a735ba17d4",
+      "asset": "assets/covers/lazarus-assembly.webp",
+      "sha256": "9f85e32cd8a120ab6557ae2c345b5aa795d3cd56e0e1fa4150cd5d0453bdf6f3",
+      "nativeDimensions": [
+        1200,
+        630
+      ]
+    },
+    {
+      "id": "le-rocher-qui-te-connait",
+      "label": "Devant le monolithe · écran titre du jeu",
+      "source": "https://le-rocher-qui-te-connait.vercel.app/preview/menu.png",
+      "sourceSha256": "28ae35ce7d37ce08f0d8c82240a837ff986ebc9f71b01684870f50b82efdb4ad",
+      "asset": "assets/covers/le-rocher-qui-te-connait.webp",
+      "sha256": "aaf9bfa62c6ac3838152dd48cfd64064e001d17f35a73d11be4c7037de2f44f0",
+      "nativeDimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "le-vide-doit-manger",
+      "label": "Le point noir · interface du jeu",
+      "source": "https://le-vide-doit-manger.vercel.app/tests/gameplay.png",
+      "sourceSha256": "3b3ee359573e918b0c7bbca73b8aaecd6cef552cef736b364c86f7540824e0f6",
+      "asset": "assets/covers/le-vide-doit-manger.webp",
+      "sha256": "c55910db9f6b5719a0005fb7ed0f6d820b6e66496d172383826961e3efbcc0ad",
+      "nativeDimensions": [
+        1440,
+        861
+      ]
+    },
+    {
+      "id": "manga-break-le-dernier-brouillon",
+      "label": "Le Dernier Brouillon · écran titre du jeu",
+      "source": "https://manga-break-le-dernier-brouillon.vercel.app/assets/preview-title.png",
+      "sourceSha256": "b718dd3f938694b2ccc5c10b095e74fc8e0118ef2409bd02fe208c395455879e",
+      "asset": "assets/covers/manga-break-le-dernier-brouillon.webp",
+      "sha256": "bc4d6a02cd7050a35644ffac8c26784cfcfd5bc1f796326faa691974a66feaa4",
+      "nativeDimensions": [
+        1280,
+        720
+      ]
     },
     {
       "id": "mass-effect-relay-chronicles",
@@ -385,6 +817,18 @@
       ]
     },
     {
+      "id": "mecha-overdrive",
+      "label": "Les mechas sur le circuit · illustration du jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/mecha-overdrive/d1f4a99a30dd71005248bfab7f9598786e4eac0c/media/openai/mecha-overdrive-hero.png",
+      "sourceSha256": "00530eb35eabed513ecf435a837c47f9cca434bc7999810047205bcca7e0aeca",
+      "asset": "assets/covers/mecha-overdrive.webp",
+      "sha256": "36d3408b7fe96fcad58bd11509cf7ef3debf83769373a3be8753ebdf370ba19f",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    {
       "id": "meme-battle-internet-legends",
       "asset": "assets/covers/meme-battle-internet-legends.webp",
       "label": "Trollface contre Nyan Cat · capture du jeu",
@@ -414,12 +858,85 @@
       ]
     },
     {
+      "id": "multiverse-breach",
+      "asset": "assets/covers/multiverse-breach.webp",
+      "label": "A.R.C.A. · illustration de l’écran titre",
+      "source": "https://raw.githubusercontent.com/darknigthmare/multiverse-breach/fc15e4a47d537a0e324092771ccf6eb2c89fe8c0/public/backgrounds/multiverse-breach-title-arca-v1.png",
+      "sourceSha256": "0dda74a78ff49b3985d14985340fa6d818ddf6aa11a0f5f90b75d7e0e06ba0d1",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "sha256": "2cb85ada5174b8e4bc998d1171c5aba433ea9956be619668bcf4120a0886433f"
+    },
+    {
+      "id": "neon-descent",
+      "label": "La Direction vous attend · rencontre avec le boss",
+      "source": "https://neon-descent-lake.vercel.app/docs/screenshots/boss.png",
+      "sourceSha256": "6f57ba256e23eb87d641e45264e16decbf642a5da6fe2a6685dc9a3f9059cfc7",
+      "asset": "assets/covers/neon-descent.webp",
+      "sha256": "a55355fa60f40fe9f833c1f77e1f4cb3618bb321904781092a00be7d05643a1a",
+      "nativeDimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "nexus-of-torment",
+      "label": "Le Nexus · illustration du projet",
+      "source": "https://raw.githubusercontent.com/darknigthmare/nexus-of-torment/ddf088f1f0a934805acf7887287ab80c396e60a0/assets/nexus-keyart-v1.png",
+      "sourceSha256": "b775852ff52298b82a0ed68ce7d9f9f1f533b7ab17db4c8bec156d447cf6ade7",
+      "asset": "assets/covers/nexus-of-torment.webp",
+      "sha256": "cf27d0ec34ff5da63a1e41bf2432b1e07a1f6ec0b8e237e4d693c63ac4fc6ddd",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "nocturne-signal",
+      "label": "Le relais et les cinq voies · affiche du projet",
+      "source": "https://raw.githubusercontent.com/darknigthmare/nocturne-signal/f0570e0185d5de682ab738836bd0bc67a375cd86/public/og.png",
+      "sourceSha256": "686d868bb4a696ded0a53c54447265e95ce8ab47c39ad0b3baffb6b17ca97b9e",
+      "asset": "assets/covers/nocturne-signal.webp",
+      "sha256": "4fba7860e3647d7eaebff5927c0b29adcd76e8da3bd2756951f266ba3bee9e40",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    {
       "id": "petits-poissons-red-tide",
       "label": "Petits Poissons · vue du jeu",
       "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/petits-poissons-red-tide/01.webp",
       "sourceSha256": "4264d180dc2ff0ab439170969638b14f4cd7efc0f6c4677b52550e892ab0c3e5",
       "asset": "assets/covers/petits-poissons-red-tide.webp",
       "sha256": "b52c1022d9f5a0578d2c387c402dcb8aba2b970db93da95b55186c4394ca6035"
+    },
+    {
+      "id": "pip-le-tresor-des-huit-pattes",
+      "label": "PIP dans la serre · illustration du jeu",
+      "source": "https://pip-le-tresor-des-huit-pattes.vercel.app/index.pck",
+      "sourceSha256": "ae6270eca8ecabc55d42f0bec85cbce38dd5d60ad097a353fe2189f43a297525",
+      "asset": "assets/covers/pip-le-tresor-des-huit-pattes.webp",
+      "sha256": "1afdf716dfa4d98b1a8f1a846517946e69ea735822a9f745b158deafa5da7f9c",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "resource": "res://assets/art/pip_garden_keyart_v1.png"
+    },
+    {
+      "id": "pulse-rail",
+      "label": "Les notes sur les rails · capture du jeu",
+      "source": "https://pulse-rail-khaki.vercel.app/docs/screenshots/game.png",
+      "sourceSha256": "1b812db412e17677b8f399f0864fa9d80a305d8b7c68350cdb4975010e5fe41c",
+      "asset": "assets/covers/pulse-rail.webp",
+      "sha256": "340422096ca2212e7416185a8fb8755565e298bd45d1358483d8c8dfa919b6e1",
+      "nativeDimensions": [
+        1280,
+        800
+      ]
     },
     {
       "id": "resident-evil-bow-protocol",
@@ -461,6 +978,30 @@
           "source": "https://raw.githubusercontent.com/darknigthmare/combine-administrator-simulator/a36a66434a05e46c2ac0d53475e1a167651ca4a8/assets/resonance/candidates/continuation_20261124_f/gunship_hl2_hover_left_f.png",
           "sha256": "b617c1b1127a7f959e053ad4cc24237cce55e563e8d047b499e55672c8b32573"
         }
+      ]
+    },
+    {
+      "id": "retro-room-prototype",
+      "label": "La salle de jeu · capture du projet",
+      "source": "https://retro-room-prototype.vercel.app/screenshots/room.png",
+      "sourceSha256": "aa516199ef2dd394e173c826ddc7d8a08368ba5c91d4a1e0d1731ee2ad7c876b",
+      "asset": "assets/covers/retro-room-prototype.webp",
+      "sha256": "9227ee91d137673924966996b83eb159746f4d576f935b6ba0f6dcfb410a5736",
+      "nativeDimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "rift-titan-protocol",
+      "label": "Asterion · confrontation dans le prototype",
+      "source": "https://rift-titan-protocol.vercel.app/screenshots/boss-asterion.png",
+      "sourceSha256": "a96b3e3864d5739e49bf310e098f0ff01fa48c4a2739f305dd5eb5f1f4577a0e",
+      "asset": "assets/covers/rift-titan-protocol.webp",
+      "sha256": "eb7521ff64d97d982a468613979f58cc0a37e7bf879ee10192e95ae853229559",
+      "nativeDimensions": [
+        1600,
+        900
       ]
     },
     {
@@ -511,23 +1052,116 @@
       ]
     },
     {
+      "id": "snake-no-signal",
+      "label": "Le serpent dans le terminal · capture du jeu",
+      "source": "https://snake-no-signal.vercel.app/docs/screenshots/gameplay-desktop.png",
+      "sourceSha256": "df804c015fb29a979c7b9ca7f32d313c7f4b49bbb97f2a098bf8b21206dab813",
+      "asset": "assets/covers/snake-no-signal.webp",
+      "sha256": "768f7033775c6b63b764cd49b7f42ebf0aefb9070b8ce68a45c85e7b059ed379",
+      "nativeDimensions": [
+        1439,
+        760
+      ]
+    },
+    {
+      "id": "soma-massilia",
+      "label": "Le port de Néo-Massilia · affiche du projet",
+      "source": "https://raw.githubusercontent.com/darknigthmare/soma-massilia/bf788355feffa3dfcd7018db633e442dc4763a2b/public/og.png",
+      "sourceSha256": "ea92138604d4f4e38592d5348b0b25de6ded8c7b2c4232d72b5f48f9dbf5af1e",
+      "asset": "assets/covers/soma-massilia.webp",
+      "sha256": "b3f5e15c245a139cb0cc7fe0c15fb2df447316c2cef069e66566237d1d90f1d5",
+      "nativeDimensions": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "son-of-a-legacy-forge",
+      "label": "Première vague · interface de combat du jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/son-of-a-legacy-forge/ce4b59bc52f963da0e91095890cc504db8221eed/PREVIEWS/game.png",
+      "sourceSha256": "17b86c11f0aade47a0ba7bfae9f0dd6d9099d59263e3132434dbcac28d07d35b",
+      "asset": "assets/covers/son-of-a-legacy-forge.webp",
+      "sha256": "b8571fa4c4e784c38f0c398d57a6671472996392ee949662317c330e35356bfc",
+      "nativeDimensions": [
+        1440,
+        1000
+      ]
+    },
+    {
       "id": "stargate-chevron",
+      "label": "Arène d’Abydos · illustration de concept pour Stargate Chevron",
+      "type": "original-concept",
+      "generator": "OpenAI ImageGen",
+      "source": "https://github.com/darknigthmare/launcher-applications/blob/8814dcafdcd49eb2cb956cab9bf5bb8af19a2583/assets/recent-games.js#L3195-L3219",
+      "sourceRole": "Fiche de référence du jeu. Illustration originale réalisée pour le launcher.",
+      "artBrief": "Vue latérale d’une arène vide dans la salle de la porte d’Abydos, avec anneau actif, lumière bleue et colonnes de grès.",
       "asset": "assets/covers/stargate-chevron.webp",
-      "label": "Univers Stargate · illustration du menu de SG2D",
-      "source": "https://sg2d.vercel.app/index.pck",
-      "sha256": "04a2389fe45a8c9299075cae88ee524b09e7e2ef05e55489379db814eb936be3",
+      "sha256": "c2811383c469700afb41378fa46712491c5b174892b660d6559479bbd0683d5b",
+      "masterSha256": "c7f1e71124f31ab7c8072c825d0aacc6484547725f425742bd34f05bfcb8af52",
       "nativeDimensions": [
         1672,
         941
-      ],
-      "sources": [
-        {
-          "source": "https://sg2d.vercel.app/index.pck",
-          "sha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101"
-        }
-      ],
-      "resource": "res://assets/art/menu_legacy_command.png",
-      "resourceSha256": "fdc6e12c9cf2f86478a990d45700f23e9303146841f26c0a48ca85f90dc08900"
+      ]
+    },
+    {
+      "id": "steel-stride-walker-front",
+      "label": "Le marcheur sur le terrain · capture du jeu",
+      "source": "https://steel-stride-walker-front.vercel.app/assets/gameplay-preview.png",
+      "sourceSha256": "f2c1c5700d59913a6deda93e783b370c303d866a31070ec96121d5a512f74944",
+      "asset": "assets/covers/steel-stride-walker-front.webp",
+      "sha256": "c70ba093afb25da742e5d3366c79131f180df2e374fb0d951e70cb0b0b3dedac",
+      "nativeDimensions": [
+        1440,
+        900
+      ]
+    },
+    {
+      "id": "strike-command-desert-thunder",
+      "label": "L’Apache dans le désert · illustration du jeu",
+      "source": "https://strike-command-desert-thunder.vercel.app/assets/strike-command-keyart.webp",
+      "sourceSha256": "1282c0934baa6d6b345c955082e061e5af755575b17e7157394cb26ed8a8c182",
+      "asset": "assets/covers/strike-command-desert-thunder.webp",
+      "sha256": "7b35643313ce56ed0d418b665464f1965ce4deac52ffed0ea0d8fb42f7b2e891",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "suture-noire-les-heritiers-du-gouffre",
+      "label": "Le combat des héritiers · interface du jeu",
+      "source": "https://suture-noire-les-heritiers-du-gouff.vercel.app/docs/screenshots/combat.png",
+      "sourceSha256": "d46ece66fc52e02dfc6f3d278efbe70cc951a6058365207bf51776dd92d33666",
+      "asset": "assets/covers/suture-noire-les-heritiers-du-gouffre.webp",
+      "sha256": "adccc3417f70fda39a120c8462f2446f81afc31ad9f4c08fedcdd3483f30e319",
+      "nativeDimensions": [
+        1440,
+        1272
+      ]
+    },
+    {
+      "id": "terra-testudo-les-mondes-dos",
+      "label": "Le monde sur la carapace · illustration du menu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/terra-testudo-les-mondes-dos/ebcf0a2029599114926035770143b70f632f4bc7/assets/terra-testudo-title-art.png",
+      "sourceSha256": "644265f9077f5b9e457dfa8e388e73c9d7c7e1fdb198c7441e39e16fa9388d9f",
+      "asset": "assets/covers/terra-testudo-les-mondes-dos.webp",
+      "sha256": "07a8dea4ee748b986ac8a90877cbc6f3e5d4c34ba622ea45d720108984448709",
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "id": "tetracrypt-the-well",
+      "label": "The Well · écran titre du jeu",
+      "source": "https://tetracrypt-the-well.vercel.app/screenshots/menu.png",
+      "sourceSha256": "9e10e147e75059d19154fc2fca9987582bfde1160396ddf159cfb4f8e1bd5024",
+      "asset": "assets/covers/tetracrypt-the-well.webp",
+      "sha256": "75f4ca0d40b4e02f4f4bd1b3497146a6a13aa1604983618a345f7645b02867bc",
+      "nativeDimensions": [
+        1440,
+        900
+      ]
     },
     {
       "id": "the-eyes",
@@ -535,7 +1169,66 @@
       "source": "https://raw.githubusercontent.com/darknigthmare/THE_EYES/main/docs/qa/v0.3/squad.png",
       "sourceSha256": "ac034d0834a67ab7186aa5938d4b3b2f12398f9f40577a69ecf5293854f38480",
       "asset": "assets/covers/the-eyes.webp",
-      "sha256": "0df4cf6f2e24ec67d90f0d41ba3cc6b59ff4d89c56023c62edd749111d57b12b"
+      "sha256": "0df4cf6f2e24ec67d90f0d41ba3cc6b59ff4d89c56023c62edd749111d57b12b",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/the-eyes/01-escouade.webp",
+          "label": "Escouade devant la salle des Carillons · scène de jeu Godot préparée, v0.4",
+          "type": "gameplay-fixture",
+          "source": "https://raw.githubusercontent.com/darknigthmare/THE_EYES/a74a348d1dd64eb39abfd84657a3951f55ae1081/docs/qa/v0.4/squad.png",
+          "sourceRevision": "a74a348d1dd64eb39abfd84657a3951f55ae1081",
+          "sourceGitBlob": "1b919013a58acffcaeeacd59bbe22bf10621c9ff",
+          "sourceSha256": "a2018722e9b0b973e80358d42c24acbb0f416184fe7a8779c51a7c992ae0356f",
+          "sourceDimensions": [
+            1280,
+            800
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "150b62b41b7e96881733d1a3d41b1228a074da593aafac848b24e659eaea2b4e",
+          "evidence": "https://github.com/darknigthmare/THE_EYES/blob/a74a348d1dd64eb39abfd84657a3951f55ae1081/docs/qa/v0.4/VISUAL_REVIEW.md"
+        },
+        {
+          "asset": "assets/screenshots/the-eyes/02-atelier.webp",
+          "label": "Atelier des épreuves · menu de sélection des neuf exercices, v0.5",
+          "type": "menu",
+          "source": "https://raw.githubusercontent.com/darknigthmare/THE_EYES/a74a348d1dd64eb39abfd84657a3951f55ae1081/docs/qa/v0.5/workshop.png",
+          "sourceRevision": "a74a348d1dd64eb39abfd84657a3951f55ae1081",
+          "sourceGitBlob": "c23baa6edfb2329e7c4f4ddc2fa2880e4b3ed150",
+          "sourceSha256": "5720d4443499628f8cf9ba9a154717a41c45956cfc471aa3d04b89726c1cfc1e",
+          "sourceDimensions": [
+            1280,
+            800
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "138d3d4736d953c91ab98501e826e8415e920cc633cd9be727ef069a2a04b382",
+          "evidence": "https://github.com/darknigthmare/THE_EYES/blob/a74a348d1dd64eb39abfd84657a3951f55ae1081/docs/qa/v0.5/VISUAL_REVIEW.md"
+        },
+        {
+          "asset": "assets/screenshots/the-eyes/03-exercice.webp",
+          "label": "Les Cordes du désespoir · exercice avec le guide ouvert, scène de jeu préparée, v0.5",
+          "type": "gameplay-fixture",
+          "source": "https://raw.githubusercontent.com/darknigthmare/THE_EYES/a74a348d1dd64eb39abfd84657a3951f55ae1081/docs/qa/v0.5/practice.png",
+          "sourceRevision": "a74a348d1dd64eb39abfd84657a3951f55ae1081",
+          "sourceGitBlob": "de4883a69d86bee0c44af86d6f2e4f8dea52a6fa",
+          "sourceSha256": "9c9c9af3377005f62f646a6bc58a2424c2e02bf36c399f49dc06d7f757a64c3c",
+          "sourceDimensions": [
+            1280,
+            800
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "9340932cb652ec949294a153dfac35ca5500e6b7f2d974ecb5105084a728536b",
+          "evidence": "https://github.com/darknigthmare/THE_EYES/blob/a74a348d1dd64eb39abfd84657a3951f55ae1081/docs/qa/v0.5/VISUAL_REVIEW.md"
+        }
+      ]
     },
     {
       "id": "the-house-of-the-dead-25d",
@@ -556,11 +1249,74 @@
     },
     {
       "id": "the-tower-descent",
-      "label": "Île de Nacre vue du toit · capture Godot",
-      "source": "https://raw.githubusercontent.com/darknigthmare/The-Descents/main/docs/Nacre/06-toit.png",
-      "sourceSha256": "69de5a24b3b564307ce1d0870aa5fcc1075758f09dd571e22ed53899f4ed222e",
       "asset": "assets/covers/the-tower-descent.webp",
-      "sha256": "69176b7caf12ef2a09850877ef38af78a0a1059776a6dddf1a4e137de807ca93"
+      "label": "Les tours de Nacre et la vague · édition Nacre 6",
+      "source": "https://raw.githubusercontent.com/darknigthmare/The-Descents/main/docs/Nacre/nacre6-tours-et-vague.webp",
+      "sourceSha256": "904965c3c2b0f2797d339651b7758e04c4396a5729343252ea102ed19a7b7409",
+      "nativeDimensions": [
+        1604,
+        500
+      ],
+      "sha256": "5167903644b14c2da4aa461cd238369adcc96497fa0aa3d39310a060381c5a20",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/the-tower-descent/01-belvedere.webp",
+          "label": "Depuis le toit d’Aube, la gare maritime aux jumelles · vue en jeu",
+          "type": "gameplay",
+          "source": "https://raw.githubusercontent.com/darknigthmare/The-Descents/c41573d628260f60b603a6baa96e58f1d3318035/docs/Nacre/gare-maritime-jumelles.webp",
+          "sourceRevision": "c41573d628260f60b603a6baa96e58f1d3318035",
+          "sourceGitBlob": "bbee9a5420b4ce6e124f6a6ac8d1985160d12abf",
+          "sourceSha256": "1c30cb4b9e602328e933c8dbcd8353f2a0993debad9c55310a2657af450d5b4e",
+          "sourceDimensions": [
+            1152,
+            720
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "729477e6b97942ad34226509937ca8dc0beab426cb31eec2275dfa07e444e1fd",
+          "evidence": "https://github.com/darknigthmare/The-Descents/blob/c41573d628260f60b603a6baa96e58f1d3318035/docs/Nacre/GARE_MARITIME.md"
+        },
+        {
+          "asset": "assets/screenshots/the-tower-descent/02-restaurant.webp",
+          "label": "Le Belvédère, restaurant de l’étage 30 · vue intérieure en jeu, édition A16",
+          "type": "gameplay",
+          "source": "https://raw.githubusercontent.com/darknigthmare/The-Descents/c41573d628260f60b603a6baa96e58f1d3318035/docs/A16/restaurant-A30.png",
+          "sourceRevision": "c41573d628260f60b603a6baa96e58f1d3318035",
+          "sourceGitBlob": "67db531b483b5cf973ed31f664573eea8d59fb48",
+          "sourceSha256": "da68cfca8c01c350265c8bcb869d530897411bb2afe00ea6194c479611f76e80",
+          "sourceDimensions": [
+            1056,
+            660
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "6167558437c305fe5104d0ae22ebbdb443ab65fee5b3028e5a8b848dba107627",
+          "evidence": "https://github.com/darknigthmare/The-Descents/blob/c41573d628260f60b603a6baa96e58f1d3318035/README.md"
+        },
+        {
+          "asset": "assets/screenshots/the-tower-descent/03-secours.webp",
+          "label": "Étage 22, le volet de la réserve est levé et Mina peut sortir · scène de jeu préparée, v0.12",
+          "type": "gameplay-fixture",
+          "source": "https://raw.githubusercontent.com/darknigthmare/The-Descents/c41573d628260f60b603a6baa96e58f1d3318035/docs/captures/v0.12/commerce/compatibility/04_mina_shutter_open.png",
+          "sourceRevision": "c41573d628260f60b603a6baa96e58f1d3318035",
+          "sourceGitBlob": "19cae3e688b10c87da3f04f621f4efe0e5bce8e3",
+          "sourceSha256": "2fcb7fe5feb6cb32111221c075cfa6d0cd2784e383d032abd9341eaacc0d4ebc",
+          "sourceDimensions": [
+            1440,
+            900
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "3c7d7ce3af40a1949c4a93e9e972cd1c3dd89b12648909cb3f943735d301fce1",
+          "evidence": "https://github.com/darknigthmare/The-Descents/blob/c41573d628260f60b603a6baa96e58f1d3318035/docs/CAPTURES_V0.12.md"
+        }
+      ]
     },
     {
       "id": "tiffany-pixelverse-omniverse",
@@ -571,12 +1327,60 @@
       "sha256": "7cedeaae42bec2302c38a61dd9a1c535830b1f752df1211b92d4d339483d7863"
     },
     {
+      "id": "umbra-les-heures-noires",
+      "label": "L’éclipse · illustration du menu",
+      "source": "https://umbra-les-heures-noires.vercel.app/assets/menu-eclipse.webp",
+      "sourceSha256": "c7dcbf0b95ac53afae667639f0343da149a1b5580f9e5bfacda006be2c456300",
+      "asset": "assets/covers/umbra-les-heures-noires.webp",
+      "sha256": "a0f87e6a009d7444323b2c90bfdc76690724ae36e1ff777b15cc3d2c7a7a808f",
+      "nativeDimensions": [
+        1600,
+        900
+      ]
+    },
+    {
       "id": "umbrella-hive-manager",
       "label": "Le Hive · interface du simulateur",
       "source": "https://umbrella-hive-manager.vercel.app/hive_map_reference_2d_2x_runtime.webp",
       "sourceSha256": "f63ffc05542d12ad7c5afc3025c3ecf6b8312171e6d32b4d52e064c621b89599",
       "asset": "assets/covers/umbrella-hive-manager.webp",
       "sha256": "1f40dacac05fac8bd8c4b5cd6c0a6e76ce10e2fc552705d8256f1697c023d718"
+    },
+    {
+      "id": "valkyrie-sweeper-dark-siege",
+      "asset": "assets/covers/valkyrie-sweeper-dark-siege.webp",
+      "label": "Aria de garde · illustration de la citadelle",
+      "source": "https://raw.githubusercontent.com/darknigthmare/Infernal-City/c5da1f36e9de77942d3ff41789817804509d4716/assets/cg_aria_nightwatch.png",
+      "sourceSha256": "7f16087b2079746bf13e13d0923c26ac38956edbf0b1cc2e4f317e8621def1c4",
+      "nativeDimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "9bbc2cf0ce232c2b9162e6b16b25a8e27c6618282054da2b644c652ab8bb0c06"
+    },
+    {
+      "id": "vesper-rite-les-dettes-de-la-maison-creuse",
+      "label": "Les Dettes de la Maison Creuse · écran titre du jeu",
+      "source": "https://vesper-rite-les-dettes-de-la-maison.vercel.app/captures/menu.png",
+      "sourceSha256": "b80fd4a7b08413101cbc02d2a5b5250d6c6fe262e7d51c396bf8afb8a44eea4f",
+      "asset": "assets/covers/vesper-rite-les-dettes-de-la-maison-creuse.webp",
+      "sha256": "2ab011a9274cdb3205f783f3f8d7cdaf196311264b600585dbac77f3b5fa46f6",
+      "nativeDimensions": [
+        1440,
+        761
+      ]
+    },
+    {
+      "id": "vitrineverse",
+      "label": "Le cabinet de collection · interface du jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/vitrineverse/ccc2842ab1d77ebc91c3c17b68ae7abaa655aca7/preview/vitrineverse_final.png",
+      "sourceSha256": "804dfe5badf5c150a5bde7d864f4d09e4111b8a79559cb9d5b3eb83adc570930",
+      "asset": "assets/covers/vitrineverse.webp",
+      "sha256": "0ff81e418bcdebbad4c4603b75f3e5de3306f07f68fdadbdea83d3adb1c86824",
+      "nativeDimensions": [
+        1600,
+        1000
+      ]
     },
     {
       "id": "world-hive-wars",
@@ -651,6 +1455,18 @@
           "sha256": "b16541a2244902606b690b71faad0dc2f992f645345e5cea69376804a011d200"
         }
       ]
+    },
+    {
+      "id": "yomi-no-kage",
+      "asset": "assets/covers/yomi-no-kage.webp",
+      "label": "Kage no Eki · illustration du jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/yomi-no-kage/2ccb2994ab0003161e5d1a29d2d9bfb5bea0d392/assets/kage-no-eki-key-art.png",
+      "sourceSha256": "06da716e93f030b2ac51315e3e16b11f9df9d68813522b27dc36c644961beb9c",
+      "nativeDimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "df11d4fc9c7f98803118c88c439a9cbdc6fec25f9b88d0f89cef911a4491a5e5"
     },
     {
       "id": "yugioh-25d-holograms",
