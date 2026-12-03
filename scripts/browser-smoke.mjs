@@ -22,10 +22,44 @@ if(server)await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 let browser;
 try {browser=await openNativeBrowser(process.env.LAUNCHER_TEST_URL || 'http://127.0.0.1:'+server.address().port+'/',{width:1440,height:900});}
 catch(error){server?.close();throw error;}
+const fightingEntries = [
+  ['xeno-trials', 'aliens-tantalus-frontier'],
+  ['echos-de-la-greve', 'death-stranding-2d'],
+  ['dossier-curien', 'the-house-of-the-dead-25d'],
+  ['the-pit', 'yautja-la-longue-chasse'],
+  ['armax-relay-clash', 'mass-effect-relay-chronicles']
+];
 const illustrationManifest=JSON.parse(await readFile(resolve(root,'assets/illustration-manifest.json'),'utf8'));
 const approvedIllustrations=Object.fromEntries(illustrationManifest.illustrations.filter(x=>x.reviewStatus==='accepted').map(x=>[x.id,x.asset]));
 const results=[];
 async function verify(expression,label){assert.equal(await browser.evaluate(expression),true,label);results.push(label);}
+async function navigateToFiche(id) {
+  const url = new URL(await browser.evaluate('location.href'));
+  url.search = '';
+  url.hash = '';
+  url.searchParams.set('fiche', id);
+  await browser.call('Page.navigate', {url: url.href});
+  await waitForFiche(id);
+}
+
+async function waitForFiche(id) {
+  const expected = JSON.stringify(id);
+  await browser.waitFor(`typeof selectedId !== 'undefined' && selectedId === ${expected}
+    && details.querySelector('h2')?.textContent === apps.find(app => app.id === ${expected})?.name
+    && new URL(location.href).searchParams.get('fiche') === ${expected}`, 20000);
+}
+
+async function followRelatedFiche(id) {
+  const link = `[...details.querySelectorAll('a[href]')].find(anchor => {
+    const url = new URL(anchor.href);
+    return url.origin === location.origin && url.searchParams.get('fiche') === ${JSON.stringify(id)}
+      && anchor.getClientRects().length && anchor.textContent.trim();
+  })`;
+  await verify(`Boolean(${link})`, `Visible related catalogue link to ${id}`);
+  await browser.evaluate(`(${link}).click()`);
+  await waitForFiche(id);
+}
+
 async function selectMedia(id,label){
  return browser.evaluate(`(()=>{selectApp(${JSON.stringify(id)});const a=apps.find(a=>a.id===${JSON.stringify(id)});const index=mediaTargets(a).findIndex(t=>t.label===${JSON.stringify(label)});if(index<0)throw Error('Missing media '+${JSON.stringify(label)});document.querySelector('.media-dot[data-detail-media="'+index+'"]').click();return index;})()`);
 }
@@ -54,7 +88,18 @@ try {
   await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
   await verify(`document.querySelector('#details a.primary-button')?.href === ${JSON.stringify(web)} && Array.from(document.querySelectorAll('#details .details-actions a')).some(a=>a.href === ${JSON.stringify(archive)})`, 'Playable web edition with its download alternative: '+id);
  }
- for (const id of ['the-eyes','gear-of-wars-combats','halo-combats']) {
+ for (const [id, slug] of [['gear-of-wars-combats', 'gears'], ['halo-combats', 'halo']]) {
+  await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
+  await verify(`(() => {
+    const play = details.querySelector('a.primary-button');
+    const backup = details.querySelector('.download-alternative');
+    if (!play || !backup || !play.textContent.includes('Jouer')) return false;
+    const url = new URL(play.href);
+    return url.pathname === '/jouer/combat.html' && url.searchParams.get('jeu') === ${JSON.stringify(slug)}
+      && new URL(backup.href).pathname.endsWith('.zip');
+  })()`, 'The fighting prototype has its own web reader and ZIP download: '+id);
+ }
+ for (const id of ['the-eyes','dossier-curien','echos-de-la-greve','xeno-trials']) {
   await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
   await verify(`(()=>{const a=apps.find(app=>app.id===${JSON.stringify(id)});const link=document.querySelector('#details a.primary-button');return link?.href===a.link && link.textContent.startsWith('Télécharger') && document.querySelector('#details').textContent.includes(a.launchInstructions)})()`, 'Confirmed local archive with instructions: '+id);
  }
@@ -139,6 +184,43 @@ try {
  await browser.waitFor("details.querySelector('h2').textContent === 'The Tower Descent'");
  const mobile=await browser.call('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});
  await writeFile(resolve(root,'.reports/launcher-mobile.png'),Buffer.from(mobile.data,'base64'));
+ for (const [entry, parent] of fightingEntries) {
+  await navigateToFiche(entry);
+  await verify(`grid.querySelector('.app-card.active')?.dataset.id === ${JSON.stringify(entry)}`,
+    `Direct URL selects the fighting entry ${entry} on its catalogue page`);
+  await followRelatedFiche(parent);
+  await followRelatedFiche(entry);
+ }
+
+ for (const [filter, query, entry] of [
+  ['Jouable en ligne', 'Armax', 'armax-relay-clash'],
+  ['À télécharger', 'Dossier Curien', 'dossier-curien']
+ ]) {
+  await navigateToFiche(entry);
+  await browser.evaluate(`searchInput.value = ${JSON.stringify(query)}; searchInput.dispatchEvent(new Event('input'))`);
+  const button = `document.querySelector('[data-availability="${filter}"]')`;
+  await browser.evaluate(`${button}.click()`);
+  const expectedCard = `grid.querySelector('.app-card[data-id="${entry}"]')`;
+  const activeFilter = `${button}?.getAttribute('aria-pressed') === 'true'`;
+  await verify(`Boolean(${expectedCard}) && ${activeFilter}
+    && new URL(location.href).searchParams.get('disponibilite') === ${JSON.stringify(filter)}`,
+    `The ${filter} filter includes its matching fighting entry alongside text search`);
+  await browser.call('Page.reload', {ignoreCache:true});
+  await browser.waitFor(`typeof grid !== 'undefined' && Boolean(${expectedCard}) && ${activeFilter}`);
+  await verify(`searchInput.value === ${JSON.stringify(query)}`, `The shareable ${filter} view restores its query and results`);
+ }
+
+ await browser.evaluate("document.querySelector('[data-availability=\"Jouable en ligne\"]').click()");
+ await verify("!grid.querySelector('.app-card[data-id=\"dossier-curien\"]')",
+   'The web-play filter excludes the download-only Dossier Curien');
+ await browser.call('Page.navigate', {url:await browser.evaluate("new URL('/jouer/combat.html',location.origin).href")});
+ await browser.waitFor("document.querySelector('#choices') && !document.querySelector('#choices').hidden");
+ const documents = await browser.evaluate(`(async () => {
+   const cache = await caches.open(${JSON.stringify(expectedShellCache)});
+   return Promise.all(['/index.html','/jouer/combat.html'].map(async path => (await cache.match(path))?.text()));
+ })()`);
+ assert.ok(documents[0]?.includes('id="appGrid"') && documents[1]?.includes('id="choices"'), 'Le lecteur et le catalogue ont des documents hors ligne distincts');
+ results.push('Le cache conserve séparément le lecteur de combat et l’accueil du launcher');
  const report={testedAt:new Date().toISOString(),target:process.env.LAUNCHER_TEST_URL||'local static source',expectedShellCache,passed:results.length,results};
  await writeFile(resolve(root,'.reports/browser-smoke.json'),JSON.stringify(report,null,2)+'\n');
  console.log(JSON.stringify(report,null,2));

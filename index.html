@@ -999,6 +999,9 @@
     }
 
     .details-actions .download-alternative { grid-column: 1 / -1; grid-row: 2; }
+    .related-games { display: grid; gap: .5rem; margin: 1rem 0; }
+    .related-games span { display: block; color: var(--muted); font-size: .85rem; }
+    .related-games a { color: var(--text); text-underline-offset: 3px; }
     .fiche-link { color: var(--muted); text-underline-offset: 3px; }
     .fiche-link:hover { color: var(--text); }
 
@@ -1404,6 +1407,7 @@
         <details class="catalogue-menu">
           <summary aria-label="Options du catalogue">Options</summary>
           <div class="toolbar-actions">
+            <a class="ghost-button" href="?collection=Jeux&amp;genre=Combat+%26+versus">Tous les jeux de combat</a>
             <button class="ghost-button" id="randomButton" type="button">Au hasard dans la sélection</button>
             <button class="ghost-button" id="showcaseButton" type="button">Mode vitrine</button>
             <button class="ghost-button" id="updatesButton" type="button" aria-haspopup="dialog">Mises à jour</button>
@@ -2386,8 +2390,8 @@
     const NEW_APP_WINDOW_DAYS = 45;
     const LEGACY_ADDED_AT = "1970-01-01T00:00:00.000Z";
     const MEDIA_HEALTH_WORKER_COUNT = 6;
-    const AVAILABILITY_FILTERS = ["Tous", "Disponible", "À confirmer", "En préparation", "Nouveauté"];
-    const OFFICIAL_SYNC_FIELDS = ["link", "distributionLabel", "launchInstructions", "includedModes", "genre", "playStyle", "downloadUrl", "downloadLabel", "status", "releaseState", "addedAt", "description", "pitch", "accessPolicy", "mediaPendingReview"];
+    const AVAILABILITY_FILTERS = ["Tous", "Disponible", "Jouable en ligne", "À télécharger", "À confirmer", "En préparation", "Nouveauté"];
+    const OFFICIAL_SYNC_FIELDS = ["link", "distributionLabel", "launchInstructions", "includedModes", "hostGameId", "parentGameId", "genre", "playStyle", "downloadUrl", "downloadLabel", "status", "releaseState", "addedAt", "description", "pitch", "accessPolicy", "mediaPendingReview"];
     // Only replace known obsolete official media paths: preserve intentional local customizations.
     const PREVIOUS_GAME_TAGS = {
       "dustline-last-convoy": ["Jeu original", "Stratégie & tactique", "Stratégie", "Survie", "Rythme", "Action"],
@@ -2412,6 +2416,7 @@
     const categoryList = document.getElementById("categoryList");
     const tagList = document.getElementById("tagList");
     const availabilityFilter = document.getElementById("availabilityFilter");
+    let availabilityMarkup = "";
     const resultCount = document.getElementById("resultCount");
     const viewTitle = document.getElementById("viewTitle");
     const searchInput = document.getElementById("searchInput");
@@ -2847,7 +2852,19 @@
       return popularityLoadPromise;
     }
 
-    function filteredApps() {
+    function matchesAvailability(app, filter) {
+      if (filter === "Tous") return true;
+      if (filter === "Nouveauté") return isNewApp(app);
+      if (filter === "Jouable en ligne") {
+        return app.category === "Jeux" && !app.accessPolicy && !app.distributionLabel && /^https?:/.test(app.link);
+      }
+      if (filter === "À télécharger") {
+        return Boolean((app.distributionLabel && app.link) || (app.downloadLabel && app.downloadUrl));
+      }
+      return availabilityFor(app) === filter;
+    }
+
+    function catalogueCandidates() {
       const query = normalizeSearch(searchInput.value.trim()).split(/\s+/).filter(Boolean);
       return apps
         .filter((app) => activeCategory === "Tous" || (activeCategory === "Favoris" ? favorites.has(app.id) : app.category === activeCategory))
@@ -2855,14 +2872,14 @@
         .filter((app) => activeGameGenre === "Tous" || gameGenreFor(app) === activeGameGenre)
         .filter((app) => activeUniverse === "Tous" || gameBaseFor(app) === activeUniverse)
         .filter((app) => activeTag === "Tous" || visibleTags(app).includes(activeTag))
-        .filter((app) => (
-          activeAvailability === "Tous" ||
-          (activeAvailability === "Nouveauté" ? isNewApp(app) : availabilityFor(app) === activeAvailability)
-        ))
         .filter((app) => {
           const haystack = normalizeSearch(`${app.name} ${app.category} ${gameKindLabel(gameKindFor(app))} ${gameGenreFor(app)} ${app.playStyle} ${gameBaseFor(app)} ${app.includedModes.join(" ")} ${app.description} ${app.pitch} ${app.status} ${(app.tags || []).join(" ")}`);
           return query.every((term) => haystack.includes(term));
-        })
+        });
+    }
+
+    function filteredApps(candidates = catalogueCandidates()) {
+      return candidates.filter((app) => matchesAvailability(app, activeAvailability))
         .sort((a, b) => {
           if (sortMode === "popularity") {
             const popularityDelta = popularityCount(b.id) - popularityCount(a.id);
@@ -3102,15 +3119,9 @@
       `).join("");
     }
 
-    function renderAvailabilityFilters() {
-      const counts = {
-        Tous: apps.length,
-        Disponible: apps.filter((app) => availabilityFor(app) === "Disponible").length,
-        "À confirmer": apps.filter((app) => availabilityFor(app) === "À confirmer").length,
-        "En préparation": apps.filter((app) => availabilityFor(app) === "En préparation").length,
-        Nouveauté: apps.filter((app) => isNewApp(app)).length
-      };
-      availabilityFilter.innerHTML = AVAILABILITY_FILTERS.map((filter) => {
+    function renderAvailabilityFilters(candidates) {
+      const markup = AVAILABILITY_FILTERS.map((filter) => {
+        const count = candidates.filter((app) => matchesAvailability(app, filter)).length;
         const active = filter === activeAvailability;
         const detail = filter === "Nouveauté" ? ` des ${NEW_APP_WINDOW_DAYS} derniers jours` : "";
         return `
@@ -3119,17 +3130,23 @@
             type="button"
             data-availability="${escapeHtml(filter)}"
             aria-pressed="${active}"
-            aria-label="${escapeHtml(`${filter}${detail}, ${counts[filter]} application${counts[filter] > 1 ? "s" : ""}`)}"
+            aria-label="${escapeHtml(`${filter}${detail}, ${count} application${count > 1 ? "s" : ""}`)}"
           >
             <span>${escapeHtml(filter)}</span>
-            <span class="availability-count" aria-hidden="true">${counts[filter]}</span>
+            <span class="availability-count" aria-hidden="true">${count}</span>
           </button>
         `;
       }).join("");
+      if (availabilityMarkup !== markup) {
+        availabilityFilter.innerHTML = markup;
+        availabilityMarkup = markup;
+      }
     }
 
     function renderGrid({ revealId } = {}) {
-      const visibleApps = filteredApps();
+      const candidates = catalogueCandidates();
+      renderAvailabilityFilters(candidates);
+      const visibleApps = filteredApps(candidates);
       const view = JSON.stringify([activeCategory, activeGameKind, activeGameGenre, activeUniverse, activeTag,
         activeAvailability, searchInput.value.trim(), sortMode]);
       if (previousView !== null && previousView !== view) cataloguePage = 1;
@@ -3259,6 +3276,27 @@
       return url.href;
     }
 
+    function relatedGamesMarkup(app) {
+      const groups = [
+        ["Projet d’origine", apps.filter((item) => item.id === app.parentGameId)],
+        ["Accessible depuis", apps.filter((item) => item.id === app.hostGameId)],
+        ["Jeux autonomes associés", apps.filter((item) => item.parentGameId === app.id)],
+        ["Modes de combat inclus", apps.filter((item) => item.hostGameId === app.id)]
+      ];
+      const rows = groups.filter(([, items]) => items.length).map(([label, items]) =>
+        `<div><span>${escapeHtml(label)}</span> ${items.map((item) =>
+          `<a href="${escapeHtml(ficheUrl(item.id))}">${escapeHtml(item.name)}</a>`).join(" · ")}</div>`);
+      return rows.length ? `<nav class="related-games" aria-label="Fiches associées">${rows.join("")}</nav>` : "";
+    }
+
+    function launchControlMarkup(app) {
+      return app.accessPolicy === "local-download"
+        ? '<button class="primary-button" type="button" disabled>Adresse web à confirmer</button>'
+        : app.link
+          ? `<a class="primary-button" href="${escapeHtml(app.link)}" target="_blank" rel="noopener noreferrer" data-launch-app="${escapeHtml(app.id)}">${escapeHtml(app.distributionLabel || (app.hostGameId ? "Ouvrir le jeu hôte" : app.accessPolicy === "vercel-sso" ? "Connexion Vercel" : app.category === "Jeux" ? "Jouer" : "Ouvrir"))}</a>`
+          : `<button class="primary-button" type="button" disabled>${availabilityFor(app) === "En préparation" ? "En préparation" : "Sans lien"}</button>`;
+    }
+
     function downloadMarkup(app) {
       if (!app.downloadUrl || !app.downloadLabel) return "";
       return `<a class="ghost-button download-alternative" href="${escapeHtml(app.downloadUrl)}" target="_blank" rel="noopener noreferrer" data-launch-app="${escapeHtml(app.id)}">${escapeHtml(app.downloadLabel)}</a>`;
@@ -3285,11 +3323,7 @@
       details.style.setProperty("--detail-image", cssImage(app, activeMediaIndex));
       details.setAttribute("aria-label", `Détails de ${app.name}`);
 
-      const openControl = app.accessPolicy === "local-download"
-        ? '<button class="primary-button" type="button" disabled>Adresse web à confirmer</button>'
-        : app.link
-          ? `<a class="primary-button" href="${escapeHtml(app.link)}" target="_blank" rel="noopener noreferrer" data-launch-app="${escapeHtml(app.id)}">${escapeHtml(app.distributionLabel || (app.accessPolicy === "vercel-sso" ? "Connexion Vercel" : app.category === "Jeux" ? "Jouer" : "Ouvrir"))}</a>`
-          : `<button class="primary-button" type="button" disabled>${availabilityFor(app) === "En préparation" ? "En préparation" : "Sans lien"}</button>`;
+      const openControl = launchControlMarkup(app);
 
       details.innerHTML = `
         <button type="button" class="back-to-card" data-back-to-card>Retour à la sélection</button>
@@ -3360,6 +3394,7 @@
           <div class="meta-item"><span>Plateforme</span><strong>${escapeHtml(app.accessPolicy === "local-download" ? "Accès web à confirmer" : app.status || "Non renseigné")}</strong></div>
           ${app.accessPolicy !== "local-download" || adminMode ? `<div class="meta-item"><span>${app.accessPolicy === "local-download" ? "Source" : parallaxeProductionAddress(app) ? "Adresse Vercel" : "Lien"}</span><strong>${parallaxeProductionAddress(app) || escapeHtml(app.link || "A configurer")}</strong></div>` : ""}
         </div>
+        ${relatedGamesMarkup(app)}
         ${app.launchInstructions ? `<p class="access-note">${escapeHtml(app.launchInstructions)}</p>` : ""}
         <div class="details-actions">
           ${openControl}
@@ -3400,11 +3435,7 @@
       if (!app) return;
       showcaseTitle.textContent = app.name;
       showcaseBody.style.setProperty("--showcase-image", cssImage(app, 0));
-      const openControl = app.accessPolicy === "local-download"
-        ? '<button class="primary-button" type="button" disabled>Adresse web à confirmer</button>'
-        : app.link
-          ? `<a class="primary-button" href="${escapeHtml(app.link)}" target="_blank" rel="noopener noreferrer" data-launch-app="${escapeHtml(app.id)}">${escapeHtml(app.distributionLabel || (app.accessPolicy === "vercel-sso" ? "Connexion Vercel" : app.category === "Jeux" ? "Jouer" : "Ouvrir"))}</a>`
-          : `<button class="primary-button" type="button" disabled>${availabilityFor(app) === "En préparation" ? "En préparation" : "Sans lien"}</button>`;
+      const openControl = launchControlMarkup(app);
       showcaseBody.innerHTML = `
         <div class="showcase-image"></div>
         <div class="showcase-copy">
@@ -3419,6 +3450,7 @@
           <p class="pitch">${escapeHtml(app.pitch)}</p>
           <p>${escapeHtml(app.description)}</p>
           ${illustrationCreditMarkup(app)}
+          ${relatedGamesMarkup(app)}
           ${app.launchInstructions ? `<p class="access-note">${escapeHtml(app.launchInstructions)}</p>` : ""}
           ${openControl}
           ${downloadMarkup(app)}
@@ -3787,7 +3819,6 @@
       renderCategories();
       renderBrowseControls();
       renderTags();
-      renderAvailabilityFilters();
       renderGrid({ revealId });
     }
 

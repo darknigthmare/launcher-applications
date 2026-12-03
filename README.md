@@ -1,6 +1,12 @@
 # Mon Launcher
 
-Version du dépôt **1.20.0** · **172 fiches, dont 159 jeux** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
+Version du dépôt **1.21.0** · **177 fiches, dont 164 dans la collection Jeux** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
+
+## Version 1.21 — Jeux de combat (3 décembre 2026)
+
+Xeno Trials, Échos de la Grève et Dossier Curien ont chacun leur propre fiche, avec l’édition téléchargeable et le chemin de lancement. Le paquet Godot du manoir et l’anthologie Curien Linda / EX sont proposés séparément. Les kits de Xeno Trials, d’Échos et de Death Stranding 2D se lancent avec Python 3.8 ou plus récent. Ils conservent les ressources d’origine à mesure que le joueur découvre les scènes. Leur guide précise comment installer la révision complète hors ligne. Les fiches de The PIT et d’Armax Relay Clash indiquent comment ouvrir le duel dans le jeu hôte. [Rayon Combat & versus](https://launcher-applications.vercel.app/?collection=Jeux&genre=Combat+%26+versus) · [Sources et éditions](docs/link-proof/combat-2026-12-03.json)
+
+Gears of War Combats et Halo Combats peuvent être lancés dans le navigateur et téléchargés pour jouer hors ligne. Les filtres de disponibilité se combinent avec le genre, l’univers et la recherche, et leurs compteurs suivent la sélection. Neuf couvertures et 37 vues légendées présentent les personnages, décors, menus et duels des versions documentées. [Provenance des galeries](docs/media-proof/combat-gallery-2026-12-03.json)
 
 ## Version 1.20 — Illustrations et genres de jeu (2 décembre 2026)
 

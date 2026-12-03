@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Jeux de combat · Launcher</title>
+  <style>
+    * { box-sizing: border-box }
+    [hidden] { display: none !important }
+    :root { color-scheme: dark; background: #0b0e11; color: #edf0ef; font: 15px/1.4 system-ui, sans-serif }
+    body { margin: 0; height: 100vh; height: 100dvh; display: grid; grid-template-rows: auto minmax(0,1fr) }
+    header { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1rem; padding: .4rem clamp(.65rem, 2vw, 2rem); border-bottom: 1px solid #384047; background: #151a1d }
+    h1 { margin: 0; flex: 1 1 auto; font-size: 1rem; font-weight: 650 }
+    nav { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .8rem }
+    a, button { color: #9edbd0; font: inherit; text-underline-offset: .22em }
+    header a { display: inline-flex; align-items: center; min-height: 42px; font-size: .86rem }
+    a:focus-visible, button:focus-visible { outline: 2px solid #fff; outline-offset: 3px }
+    main { min-height: 0; display: grid; place-items: stretch }
+    iframe, .panel { grid-area: 1 / 1 }
+    iframe { width: 100%; height: 100%; border: 0; background: #0b0e11 }
+    .panel { align-self: center; justify-self: center; width: min(34rem,100%); padding: 1.5rem }
+    .panel p { margin: 0 0 1rem }
+    .panel button { cursor: pointer; background: #1b2829; padding: .65rem 1rem; border: 1px solid #598782; border-radius: 5px }
+    .panel nav { gap: 1.2rem }
+    @media (max-width: 620px) { header { column-gap: .75rem } header nav { gap: .75rem } header a { min-height: 38px } }
+  </style>
+</head>
+<body>
+  <header>
+    <a id="catalogue" href="../">← Catalogue</a>
+    <h1 id="title">Jeux de combat</h1>
+    <nav aria-label="Téléchargements du jeu">
+      <a id="archive" hidden>Télécharger le ZIP</a>
+      <a id="save" hidden>Enregistrer le jeu hors ligne</a>
+    </nav>
+  </header>
+  <main>
+    <iframe id="game" title="Jeu de combat" sandbox="allow-scripts" referrerpolicy="no-referrer" hidden></iframe>
+    <section id="panel" class="panel" aria-label="Accès au jeu">
+      <p id="status" role="status">Chargement du lecteur…</p>
+      <noscript>Active JavaScript pour lancer le jeu.</noscript>
+      <button id="retry" type="button" hidden>Réessayer</button>
+      <nav id="choices" aria-label="Choisir un jeu de combat" hidden>
+        <a href="?jeu=gears">Gears of War Combats</a>
+        <a href="?jeu=halo">Halo Combats</a>
+      </nav>
+    </section>
+  </main>
+  <script type="module">
+    const games = new Map([
+      ["gears", {
+        name: "Gears of War Combats", fiche: "gear-of-wars-combats",
+        filename: "Gears_Combats_Prototype.html",
+        repo: "gear-of-wars-combats", revision: "9565a29350d274d0255b5e65638897fbeeb78046",
+        sha256: "9cede9ec180885a8d1420ba7d7cdef32eded03444cb5bee5bdddfd985e978eef",
+        archive: "../assets/downloads/gears-combats-prototype.zip"
+      }],
+      ["halo", {
+        name: "Halo Combats · Prototype mécanique v0.1", fiche: "halo-combats",
+        filename: "halo_combats_prototype.html",
+        repo: "halo-combats-", revision: "1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9",
+        sha256: "4e559a77948819c130160c67bccd8c08bf206adf3acf340a2c6a2a40c7ea96de",
+        archive: "https://github.com/darknigthmare/halo-combats-/raw/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/releases/v1/HALO_COMBATS_V1_COMPLET.zip"
+      }]
+    ]);
+
+    const game = games.get(new URLSearchParams(location.search).get("jeu"));
+    const byId = id => document.getElementById(id);
+    const status = byId("status");
+    const retry = byId("retry");
+    const frame = byId("game");
+    const save = byId("save");
+
+    async function loadGame(cache = "force-cache") {
+      retry.hidden = true;
+      status.textContent = "Chargement de la version originale…";
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 90000);
+      try {
+        const url = `https://raw.githubusercontent.com/darknigthmare/${game.repo}/${game.revision}/prototype/${game.filename}`;
+        const response = await fetch(url, {
+          mode: "cors", credentials: "omit", referrerPolicy: "no-referrer",
+          cache, signal: controller.signal
+        });
+        if (!response.ok) throw new Error("Le fichier de jeu est indisponible.");
+        const bytes = await response.arrayBuffer();
+        const digest = await crypto.subtle.digest("SHA-256", bytes);
+        const hash = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, "0")).join("");
+        if (hash !== game.sha256) {
+          status.textContent = "Le fichier reçu diffère de la version vérifiée. Réessaie ou télécharge le ZIP.";
+          retry.hidden = false;
+          return;
+        }
+        const html = new TextDecoder("utf-8", {fatal: true}).decode(bytes);
+        save.href = URL.createObjectURL(new Blob([bytes], {type: "text/html;charset=utf-8"}));
+        save.download = game.filename;
+        save.hidden = false;
+        frame.srcdoc = html;
+        frame.hidden = false;
+        byId("panel").hidden = true;
+      } catch {
+        status.textContent = navigator.onLine
+          ? "Impossible de charger le jeu. Réessaie ou télécharge le ZIP."
+          : "Connexion indisponible. Reconnecte-toi ou ouvre le fichier HTML déjà enregistré sur ton appareil.";
+        retry.hidden = false;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
+    if (game) {
+      document.title = `${game.name} · Launcher`;
+      byId("title").textContent = game.name;
+      frame.title = game.name;
+      byId("catalogue").href = `../?fiche=${game.fiche}`;
+      byId("archive").href = game.archive;
+      byId("archive").hidden = false;
+      if (globalThis.crypto?.subtle) {
+        retry.addEventListener("click", () => loadGame("reload"));
+        loadGame();
+      } else {
+        status.textContent = "Ouvre le lecteur en HTTPS ou télécharge le ZIP pour jouer sur ton appareil.";
+      }
+    } else {
+      status.textContent = "Choisis le jeu à ouvrir.";
+      byId("choices").hidden = false;
+    }
+  </script>
+</body>
+</html>

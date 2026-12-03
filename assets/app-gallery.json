@@ -1840,5 +1840,25 @@
   "stargate-chevron": {
     "images": [],
     "mediaPendingReview": true
+  },
+  "xeno-trials": {
+    "images": [],
+    "mediaPendingReview": true
+  },
+  "dossier-curien": {
+    "images": [],
+    "mediaPendingReview": true
+  },
+  "echos-de-la-greve": {
+    "images": [],
+    "mediaPendingReview": true
+  },
+  "the-pit": {
+    "images": [],
+    "mediaPendingReview": true
+  },
+  "armax-relay-clash": {
+    "images": [],
+    "mediaPendingReview": true
   }
 }
