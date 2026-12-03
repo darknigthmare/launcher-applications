@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151416">
+  <title>Dossier Curien — Télécharger l’anthologie</title>
+  <style>
+    :root { color-scheme: dark; font: 1rem/1.55 system-ui, sans-serif; color: #f4efed; background: #151416; }
+    body { margin: 0; } main { max-width: 38rem; margin: 0 auto; padding: clamp(1rem,4vw,3rem); }
+    img { display: block; width: 100%; max-height: 18rem; object-fit: cover; margin: 1.4rem 0; border-radius: .6rem; }
+    h1 { margin: 0 0 .6rem; font-size: clamp(1.75rem,5vw,2.6rem); line-height: 1.1; }
+    a { color: #f9b6a3; text-underline-offset: .2em; } code { overflow-wrap: anywhere; }
+    button, #save { display: inline-block; background: #f3b09b; border: none; color: #241710; font: inherit; font-weight: 650; padding: .7rem 1rem; border-radius: .4rem; cursor: pointer; }
+    button:disabled { opacity: .65; } [hidden] { display: none !important; }
+    a:focus-visible, button:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+    progress { width: 100%; accent-color: #f3b09b; } small { color: #d5c6c2; }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="../?fiche=dossier-curien">← Fiche Dossier Curien</a>
+    <img src="../assets/covers/dossier-curien.webp" alt="Rogan face à Chariot au manoir">
+    <h1>Dossier Curien — Anthologie</h1>
+    <p>Cette édition Linda / EX réunit 24 combattants, 26 récits et 18 arènes. Télécharge le paquet de 96 Mo et ouvre-le avec Godot 4.7.1.</p>
+    <button id="prepare" type="button">Préparer le téléchargement · 96 Mo</button>
+    <progress id="progress" aria-label="Téléchargement du paquet" max="27" value="0" hidden></progress>
+    <p id="status" role="status" aria-live="polite"></p>
+    <a id="save" download="HOTD_Anthologie.pck" hidden>Enregistrer HOTD_Anthologie.pck</a>
+    <p>Dans le dossier du fichier, lance <code>godot --main-pack HOTD_Anthologie.pck</code>.</p>
+    <small><a href="https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/JOUER.md">Guide du projet et autres éditions</a></small>
+    <noscript><p>Active JavaScript pour assembler les fragments dans ton navigateur, ou suis le guide du projet.</p></noscript>
+  </main>
+  <script type="module">
+    const root = "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/saga/jeu/";
+    const manifestDigest = "cb0996e8dcacfd68365c9a5f61f66d341fce6dc9397c247780037df5f582ebab";
+    const button = document.getElementById("prepare"), progress = document.getElementById("progress");
+    const status = document.getElementById("status"), save = document.getElementById("save");
+    const parts = new Map();
+
+    async function readVerified(filename, expectedHash) {
+      const response = await fetch(root + filename, {credentials: "omit", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(90000)});
+      if (!response.ok) throw Error("Ressource indisponible");
+      const bytes = await response.arrayBuffer();
+      const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", bytes));
+      const hash = Array.from(digest, n => n.toString(16).padStart(2, "0")).join("");
+      if (hash !== expectedHash) throw Error("Ressource incomplète");
+      return bytes;
+    }
+
+    button.addEventListener("click", async () => {
+      button.disabled = true;
+      progress.hidden = false;
+      status.textContent = "Récupération des fragments du jeu…";
+      try {
+        const bytes = await readVerified("fragments.json", manifestDigest);
+        const manifest = JSON.parse(new TextDecoder().decode(bytes));
+        const fragments = manifest.fragments;
+        progress.max = fragments.length;
+        for (let i = 0; i < fragments.length; i += 4) {
+          const batch = fragments.slice(i, i + 4);
+          const results = await Promise.allSettled(batch.map(async part => {
+            if (parts.has(part.fichier)) return;
+            const data = await readVerified(part.fichier, part.sha256);
+            if (data.byteLength !== part.octets) throw Error("Taille inattendue");
+            parts.set(part.fichier, data);
+            progress.value = parts.size;
+          }));
+          if (results.some(result => result.status === "rejected")) throw Error("Fragment indisponible");
+          status.textContent = `${parts.size} fragments vérifiés sur ${fragments.length}.`;
+        }
+        const pack = new Blob(fragments.map(part => parts.get(part.fichier)), {type: "application/octet-stream"});
+        if (pack.size !== manifest.octets) throw Error("Paquet incomplet");
+        save.href = URL.createObjectURL(pack);
+        parts.clear();
+        save.hidden = false;
+        button.hidden = true;
+        status.textContent = "Le paquet est prêt à enregistrer.";
+        save.focus();
+      } catch {
+        status.textContent = "Le téléchargement a été interrompu. Réessaie pour reprendre avec les fragments déjà vérifiés.";
+        button.textContent = "Reprendre le téléchargement";
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

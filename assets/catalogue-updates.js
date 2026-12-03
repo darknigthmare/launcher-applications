@@ -1,5 +1,16 @@
 window.LAUNCHER_RELEASES = [
   {
+    "version": "1.21.0",
+    "date": "2026-12-03",
+    "title": "Les jeux de combat et leurs accès",
+    "highlights": [
+      "Xeno Trials, Dossier Curien et Échos de la Grève ont chacun leur fiche, leur téléchargement et leurs consignes de lancement.",
+      "The PIT et Armax Relay Clash indiquent comment rejoindre le duel depuis leur jeu hôte. Les liens entre les fiches fonctionnent dans les deux sens.",
+      "Gears of War Combats et Halo Combats se jouent dans le navigateur ou hors ligne. Les filtres « Jouable en ligne » et « À télécharger » permettent de retrouver chaque édition."
+    ],
+    "appIds": ["xeno-trials", "dossier-curien", "echos-de-la-greve", "the-pit", "armax-relay-clash", "gear-of-wars-combats", "halo-combats"]
+  },
+  {
     "version": "1.20.0",
     "date": "2026-12-02",
     "title": "Les jeux en images et par façon de jouer",

@@ -166,6 +166,47 @@
           "source": "https://cells-at-work-immune-alert.vercel.app/public/fight/sprites/erythrocyte/idle.svg",
           "sha256": "e6d05cc7b4e999e9f77beede08321fb76387383e0df9ff046442cfac2703a3c3"
         }
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/arenes-immunitaires/selection.webp",
+          "label": "Les combattants du mode VS CPU · sélection dans le jeu",
+          "source": "https://cells-at-work-immune-alert.vercel.app/fight",
+          "sha256": "248e82ff9470645c5aba33cf12b01cef8ca9c6a42378af4f0b796633e3cc1166",
+          "originalDimensions": [
+            1440,
+            810
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Chromium, site de production, 1440 × 810",
+          "masterSha256": "83a4c8d85d8343ff9f4f75778ef30001c3b3955b3455d8e3df0611378e39c514"
+        },
+        {
+          "asset": "assets/screenshots/arenes-immunitaires/introduction.webp",
+          "label": "Lymphocyte T Killer · introduction du duel",
+          "source": "https://cells-at-work-immune-alert.vercel.app/fight",
+          "sha256": "b9555d4d6b00e98a21163618be43e50afeaf5d180b15529e1fbb916df9ddf754",
+          "originalDimensions": [
+            1440,
+            810
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Chromium, site de production, 1440 × 810",
+          "masterSha256": "95487383f7c5bfd152ece70432913121c442463e7a8c8859c7db517feafabacb"
+        },
+        {
+          "asset": "assets/screenshots/arenes-immunitaires/duel.webp",
+          "label": "Le Gardien face à Lymphocyte T Killer · capture du duel",
+          "source": "https://cells-at-work-immune-alert.vercel.app/fight",
+          "sha256": "1908328babef81d6b4f4a37a5b7124ef4bb6212d4e06e5146b0ba6730ec8c031",
+          "originalDimensions": [
+            1440,
+            810
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Chromium, site de production, 1440 × 810",
+          "masterSha256": "72ad356ed17693b50233633ed1f6399b5f4a995ae25dd211d950e85014f86f66"
+        }
       ]
     },
     {
@@ -352,6 +393,34 @@
           "source": "https://shadow-codec-ops.vercel.app/cqc/assets/menu-art/versus-v1.png",
           "sha256": "48e971ff76ffea287aa37d998d1f03efc7d4d96ffaa16a68b38e648ebf1974c8"
         }
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/cqc-versus-legacy/commandement.webp",
+          "label": "Commandement · accueil de CQC Versus",
+          "source": "https://shadow-codec-ops.vercel.app/cqc/index.html",
+          "sha256": "1f7290c1f93295e604c3986e37d828acbfbca8e5c25c2f6db7d599d962a817d3",
+          "originalDimensions": [
+            1440,
+            810
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Chromium, site de production, 1440 × 810",
+          "masterSha256": "8d2922a9a8d3ebae0c9a557c8f4b2754f50114986e0919d548961180ff1d60ae"
+        },
+        {
+          "asset": "assets/screenshots/cqc-versus-legacy/modes.webp",
+          "label": "Front Versus · choix des formats de combat",
+          "source": "https://shadow-codec-ops.vercel.app/cqc/index.html",
+          "sha256": "d085b107300670430d273f441e5c69b4d3f2276518ed89156d41246e345fdf91",
+          "originalDimensions": [
+            1440,
+            810
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Chromium, site de production, 1440 × 810",
+          "masterSha256": "2ddc1d1631b5152c36fb9f5ff0ab2096d383dd9d1895496ebf930959119501e5"
+        }
       ]
     },
     {
@@ -536,11 +605,75 @@
     },
     {
       "id": "gear-of-wars-combats",
-      "label": "Gridlock · décor du projet Gears",
+      "label": "Marcus et le général RAAM à Gridlock · composition avec les visuels de Gears of War Combats",
       "source": "https://raw.githubusercontent.com/darknigthmare/gear-of-wars-combats/9565a29350d274d0255b5e65638897fbeeb78046/assets/stages_v6/gridlock_gow4_master.png",
-      "sourceSha256": "6fbba543e665f1ffd101cfe4aabafc8fef17e558863bb93008bef64d3f4a48d6",
       "asset": "assets/covers/gear-of-wars-combats.webp",
-      "sha256": "dda9a6cf0cb624a2fc646b6038cf3f9c34cb944130485d5e90bfb97830b1c0b9"
+      "sha256": "2080f382b8059c80b25478030a9e52e1a82decd6d4c3b37252db33a4a5a98bf8",
+      "type": "native-composition",
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/gear-of-wars-combats/9565a29350d274d0255b5e65638897fbeeb78046/assets/stages_v6/gridlock_gow4_master.png",
+          "sha256": "6fbba543e665f1ffd101cfe4aabafc8fef17e558863bb93008bef64d3f4a48d6"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/gear-of-wars-combats/9565a29350d274d0255b5e65638897fbeeb78046/assets/marcus_neutral_cutout.png",
+          "sha256": "ff56c1c274bf365a45912c1ec2507ebe47a21b8e738c3ebe415df017f792c3ba"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/gear-of-wars-combats/9565a29350d274d0255b5e65638897fbeeb78046/assets/characters_v5/raam_gow1_fullbody.png",
+          "sha256": "d5090cda44057420ff40438a3e3f8d18c94167b95e1bed83a04fc6b2bcd97f95"
+        }
+      ],
+      "composition": "Assemblage pour le launcher du décor et des deux personnages du projet, cadrés sur une pose de chacun.",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/gear-of-wars-combats/version-jouable.webp",
+          "label": "Version jouable · Marcus Fenix contre le général RAAM à Gridlock",
+          "source": "https://raw.githubusercontent.com/darknigthmare/gear-of-wars-combats/9565a29350d274d0255b5e65638897fbeeb78046/prototype/Gears_Combats_Prototype.html",
+          "sha256": "cbcdcc16bb1ed49c8c59315f37626f5d87184d15600249b2376653030e5013ff",
+          "originalDimensions": [
+            1280,
+            720
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Capture Chromium du duel dans la distribution autonome, également vérifiée après pause et reprise hors connexion.",
+          "masterSha256": "89660097c16cd61976155f231ccc255002a8af7a14ae40b6952abcac4d298342",
+          "sourceSha256": "9cede9ec180885a8d1420ba7d7cdef32eded03444cb5bee5bdddfd985e978eef"
+        },
+        {
+          "asset": "assets/screenshots/gear-of-wars-combats/duel.webp",
+          "label": "Face-à-face à Gridlock · rendu Canvas du prototype",
+          "source": "https://raw.githubusercontent.com/darknigthmare/gear-of-wars-combats/9565a29350d274d0255b5e65638897fbeeb78046/prototype/qa/canvas-duel-illustration.png",
+          "sha256": "ed064a4a7cdbc205c3a9fa396f24c5947a40fe25177fd6bf969494dbea03759e",
+          "originalDimensions": [
+            1200,
+            675
+          ],
+          "sourceSha256": "22ab39f8163103af6bb1ac69589c57b107a07ab5dd84efbce0a8ffb84cf17f04"
+        },
+        {
+          "asset": "assets/screenshots/gear-of-wars-combats/berserker.webp",
+          "label": "Le Berserker · rendu Canvas du prototype",
+          "source": "https://raw.githubusercontent.com/darknigthmare/gear-of-wars-combats/9565a29350d274d0255b5e65638897fbeeb78046/prototype/qa/canvas-berserker-illustration.png",
+          "sha256": "0997702cd08cc099f47c4ad34a29b8f3ed4fe1b7727a72d9a675ce96b09e195b",
+          "originalDimensions": [
+            1200,
+            675
+          ],
+          "sourceSha256": "b3a6a8d24da080b0cd089424aa4a7f7f4fb09d438ae0416935792c13b3b3e353"
+        },
+        {
+          "asset": "assets/screenshots/gear-of-wars-combats/king-raven.webp",
+          "label": "Le King Raven · rendu Canvas du prototype",
+          "source": "https://raw.githubusercontent.com/darknigthmare/gear-of-wars-combats/9565a29350d274d0255b5e65638897fbeeb78046/prototype/qa/canvas-raven.png",
+          "sha256": "bc03e2d92cf523e032e980b420f64bb53df16048f9ec61dbc8311a269b8d634d",
+          "originalDimensions": [
+            1200,
+            675
+          ],
+          "sourceSha256": "3eddcbd908c2eede62f56c442b1dae8a8396344e5d5ee425da73b16a2be6054c"
+        }
+      ]
     },
     {
       "id": "gearstorm-boss-circuit",
@@ -556,11 +689,75 @@
     },
     {
       "id": "halo-combats",
-      "label": "Le Cartographe silencieux · décor du projet Halo",
-      "source": "https://raw.githubusercontent.com/darknigthmare/halo-combats-/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/assets/stages_wave10/silent_cartographer_ce_master_v01.png",
-      "sourceSha256": "f2c836dafe6ed83366c1edf1efd33d3ee77696f06be293e77ba79a2c0f45e3ca",
+      "label": "Le Major face à l’Arbiter à Valhalla · composition avec les visuels de Halo Combats",
+      "source": "https://raw.githubusercontent.com/darknigthmare/halo-combats-/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/assets/candidates/valhalla_halo3_master_v2.png",
       "asset": "assets/covers/halo-combats.webp",
-      "sha256": "c4622f0b8a001d4382993c54234b65c42c2d8588b8b9e9a18a25fb3254524829"
+      "sha256": "3e2dc40a5c7a9422a016cfd3d7869d9c10641605b951d779be438433f4dd4c2f",
+      "type": "native-composition",
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/halo-combats-/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/assets/candidates/valhalla_halo3_master_v2.png",
+          "sha256": "a429c7661d32d116b0558d7af0a9174a1f6da72b858c532692bb351ef275f97d"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/halo-combats-/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/assets/characters_wave4/chief_infinite_neutral_right_v01.png",
+          "sha256": "3963bb6268be816657bace42669dfa614eee0864863fea63b252c51340845e9e"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/halo-combats-/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/assets/characters_wave5/arbiter_h3_guard_right_v01.png",
+          "sha256": "50f1cafbccb36b83ddc3ce441a0f385dee7953ef16524c54890c051ccbf9b9f3"
+        }
+      ],
+      "composition": "Assemblage pour le launcher du décor et des deux personnages du projet, cadrés sur une pose de chacun.",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/halo-combats/version-jouable.webp",
+          "label": "Version jouable 0.1 · Spartan contre Élite, graphismes temporaires du prototype",
+          "source": "https://raw.githubusercontent.com/darknigthmare/halo-combats-/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/releases/v1/HALO_COMBATS_V1_COMPLET.zip",
+          "sha256": "d494fe02d522c826a4f061b7a13eef00133fa28759e18a3f98369016eb4dca26",
+          "originalDimensions": [
+            1280,
+            720
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Capture Chromium du duel dans la distribution autonome, également vérifiée après pause et reprise hors connexion.",
+          "masterSha256": "12d2de11c501464908758a56a0402046c5031aed7b68dde65433293df7216f14",
+          "sourceSha256": "4356a550c53e820bc5cf8d215b054feb075a6f14d39d21b42010c5a9026abd51"
+        },
+        {
+          "asset": "assets/screenshots/halo-combats/laboratoire.webp",
+          "label": "Laboratoire de simulation · capture du prototype",
+          "source": "https://raw.githubusercontent.com/darknigthmare/halo-combats-/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/prototype/qa_v10/extensions_simulation-desktop-1365.png",
+          "sha256": "4faa2db6498685efa0c61b65105eb0471eb3bce382b89e6ecbac462a2ddee115",
+          "originalDimensions": [
+            1365,
+            1606
+          ],
+          "sourceSha256": "37ead6e92b77cde57e89859533ae34278e46449a7f24848a7b1aefd8ccd70e17"
+        },
+        {
+          "asset": "assets/screenshots/halo-combats/personnages.webp",
+          "label": "Sélection des participants dans le laboratoire · capture du prototype",
+          "source": "https://raw.githubusercontent.com/darknigthmare/halo-combats-/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/prototype/qa_v10/extensions_roster-desktop-1365.png",
+          "sha256": "0a77f007ea34e8dbf35d4387c1be094ce46a5b2d102ac5a1eaee01cc6e9e1795",
+          "originalDimensions": [
+            1365,
+            2047
+          ],
+          "sourceSha256": "5966b3a95ecb547cb51eca629bb465fdaf1154ed02bcdd23fa4d1250d3d4b0cc"
+        },
+        {
+          "asset": "assets/screenshots/halo-combats/precision.webp",
+          "label": "Épreuve de précision · capture du prototype",
+          "source": "https://raw.githubusercontent.com/darknigthmare/halo-combats-/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/prototype/qa_v10/extensions_precision-desktop-1365.png",
+          "sha256": "34dda782f54be87f341f671fa4a6d76118d44dcac10f13087ccaf9a59eb652df",
+          "originalDimensions": [
+            1365,
+            1317
+          ],
+          "sourceSha256": "7c642a9549f011af425d904ce5df6d26716ab4b018ba22c98ce323821143e653"
+        }
+      ]
     },
     {
       "id": "hearts-and-horns-maid-bar",
@@ -651,6 +848,47 @@
         {
           "source": "https://hellbound-hotel-manager.vercel.app/assets/sprites/portraits/alastor.png",
           "sha256": "e5bedbcca5b20bdbd23f4669d95de8aa2e1c599bd289681c00e9f6debc1548c2"
+        }
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/infernal-versus/accueil.webp",
+          "label": "L’accueil d’Infernal Versus · capture du jeu",
+          "source": "https://hellbound-hotel-manager.vercel.app/combat.html",
+          "sha256": "cca0ca8b6f1889b8bd6ae6e5114bf6fa2f8a7ef20213afb9555d4bce0a355e01",
+          "originalDimensions": [
+            1440,
+            810
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Chromium, site de production, 1440 × 810",
+          "masterSha256": "e4b4ecfaf251b72ca8091bc48ca6347edda4310c3d86dac9a33f4acbaccacdcd"
+        },
+        {
+          "asset": "assets/screenshots/infernal-versus/selection.webp",
+          "label": "Choix des combattants et de l’arène · capture du jeu",
+          "source": "https://hellbound-hotel-manager.vercel.app/combat.html",
+          "sha256": "564e3e1d74a57d05fad4f2eb12ff4697088b5210d1f11b5832c3f43ee44a795f",
+          "originalDimensions": [
+            1440,
+            810
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Chromium, site de production, 1440 × 810",
+          "masterSha256": "276f1316735162d9f0c74dacc027de6a4c32438c59d404b7e6657568b88916fe"
+        },
+        {
+          "asset": "assets/screenshots/infernal-versus/combat.webp",
+          "label": "Charlie contre Blitzø au Hazbin Hotel · capture du duel",
+          "source": "https://hellbound-hotel-manager.vercel.app/combat.html",
+          "sha256": "2c4ad4fbd40ed674e88ecbf82c7c985f51a1d5ac3c64940364b0a8697ffbfb25",
+          "originalDimensions": [
+            1440,
+            810
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Chromium, site de production, 1440 × 810",
+          "masterSha256": "8d4a1f5ce2f7a610644eee9b69d0009f7b5e706f9060729d96f6d26f6e423bcf"
         }
       ]
     },
@@ -813,6 +1051,34 @@
         {
           "source": "https://xion-operator-node.vercel.app/matrix-combat/assets/fighters/trinity/idle.png",
           "sha256": "11956c41854c735ae317962a55d61b3b6e2d8eb2a40332b314a9174110602f5e"
+        }
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/matrix-protocole-de-combat/terminal.webp",
+          "label": "Terminal du Construct · sélection des modes",
+          "source": "https://xion-operator-node.vercel.app/matrix-combat",
+          "sha256": "07ea18d53bb4bff597caf1bf19a8fddec40f1235940f2f8ab12424d34c50e2fb",
+          "originalDimensions": [
+            1440,
+            810
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Chromium, site de production, 1440 × 810",
+          "masterSha256": "09e7e327a6f13bf527c8b9cdcc933fadf5bc9bdd17e4be28c9bc1c382081d7f2"
+        },
+        {
+          "asset": "assets/screenshots/matrix-protocole-de-combat/toit.webp",
+          "label": "Trinity contre Smith sur le toit · capture du prototype",
+          "source": "https://xion-operator-node.vercel.app/matrix-combat",
+          "sha256": "245719ac47d463012673bd51f6ad5cd19fdc37c9126d93b4472ca028dbfa3b5f",
+          "originalDimensions": [
+            1440,
+            810
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Chromium, site de production, 1440 × 810",
+          "masterSha256": "5c4dcdea05effaee01aef37b630a3ce944194fc6ebc1a1e94ccf91ef5e45122b"
         }
       ]
     },
@@ -1037,19 +1303,14 @@
     {
       "id": "silent-hill-halo-of-flesh",
       "asset": "assets/covers/silent-hill-halo-of-flesh.webp",
-      "label": "James Sunderland · illustration d’introduction de sa chronique",
-      "source": "https://raw.githubusercontent.com/darknigthmare/silent-hill-halo-of-flesh/main/assets/chronicles/james_sentence.intro.2475b8ca70a5.webp",
-      "sha256": "0b7e8ffa87844862e9381d0a8ddd332fc6276138e29e771366fc1a942310f027",
+      "label": "Numb Body face à Leonard Wolf à Brookhaven · duel de la version du dépôt",
+      "source": "https://raw.githubusercontent.com/darknigthmare/silent-hill-halo-of-flesh/6b9865bd9e2b3aaf6b8d13d47ccfea98b7fed28e/docs/production/brookhaven-sh3/duel.jpg",
+      "sha256": "a6084a85535bdbedf531d7d6f3de8613d6f302ceedff2820961d17f6a194d138",
       "nativeDimensions": [
-        1672,
-        941
+        1280,
+        720
       ],
-      "sources": [
-        {
-          "source": "https://raw.githubusercontent.com/darknigthmare/silent-hill-halo-of-flesh/main/assets/chronicles/james_sentence.intro.2475b8ca70a5.webp",
-          "sha256": "2475b8ca70a502edcb289d3039d5f69c6f6e9d3c0091ae82a8528cb9dc169dbb"
-        }
-      ]
+      "sourceSha256": "fdbdb809bfd7ae3a61a44e8010f10e57ab3bf061970c22a2d2d25094f38ff685"
     },
     {
       "id": "snake-no-signal",
@@ -1475,6 +1736,342 @@
       "sourceSha256": "d6005af9bb098dc98f76a8898201390891154f4811167dcc281e9fd689f2752f",
       "asset": "assets/covers/yugioh-25d-holograms.webp",
       "sha256": "f1e03146bcb582e864c8372ca83a0a6b451a5cb49e719ef0e3ee9d9b54ebb3de"
+    },
+    {
+      "id": "the-pit",
+      "asset": "assets/covers/the-pit.webp",
+      "label": "City Hunter face à Wolf · composition avec les sprites de The PIT",
+      "type": "native-composition",
+      "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/843c3e21a7a7f4f7e23facdeff85818a2e623f84/public/game/review/the-pit/les-masques-brises-v1/stages/lmb-stage-01-cour-des-masques.png",
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/843c3e21a7a7f4f7e23facdeff85818a2e623f84/public/game/review/the-pit/les-masques-brises-v1/stages/lmb-stage-01-cour-des-masques.png",
+          "sha256": "997867f3a17438d67e1c02f5f724964c350f4948b28d867384d8ff2843801ab8"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/843c3e21a7a7f4f7e23facdeff85818a2e623f84/public/game/sprites/v37/pit/city-hunter/high-guard-right.png",
+          "sha256": "3d1cfd804a182ccee1c89cd50ef42118390504adaf15b8792a701a020d3f626a"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/843c3e21a7a7f4f7e23facdeff85818a2e623f84/public/game/sprites/v91/pit/wolf/masked-idle-left.png",
+          "sha256": "e5c727cc40bf2ea06e7cb6d1da4023f037a29a9f3d9dd47f9b3b7bd7610b2d00"
+        }
+      ],
+      "sha256": "35e62d55b37b5d6b4d3695b34c696a3d61d3c0fa97bd9852aff00b49f38316bb",
+      "composition": "Assemblage pour le launcher du décor et des deux personnages du projet, cadrés sur une pose de chacun.",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/the-pit/projection.webp",
+          "label": "Projection de Scar par Feral Hunter · capture du jeu",
+          "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/843c3e21a7a7f4f7e23facdeff85818a2e623f84/docs/qa/v113-pit/feral-hunter-vs-scar-J1-initial-flight.png",
+          "sha256": "8c437083213e7268c184eed520c52c8eab5157649f4ff8075095eb7a31703383",
+          "originalDimensions": [
+            1440,
+            1050
+          ],
+          "sourceSha256": "90dddbb07677394334a7728c0f7991bb951a548fc868b34be83f2f291d1c0bc1"
+        },
+        {
+          "asset": "assets/screenshots/the-pit/garde.webp",
+          "label": "Scar et Feral Hunter au bord de l’arène · capture du jeu",
+          "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/843c3e21a7a7f4f7e23facdeff85818a2e623f84/docs/qa/v113-pit/scar-vs-feral-hunter-wall-refusal.png",
+          "sha256": "ca45d5b665b7efcb6c0ada38269f7374fb4ed391d2fa8ae25b32033d60d5cdef",
+          "originalDimensions": [
+            1440,
+            1050
+          ],
+          "sourceSha256": "4ba579c4f4698a8c1335d24e2d93915d0d8566c7e584c99f9df6a4c0c427ecbd"
+        },
+        {
+          "asset": "assets/screenshots/the-pit/victoire.webp",
+          "label": "Victoire de Feral Hunter · capture du jeu",
+          "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/843c3e21a7a7f4f7e23facdeff85818a2e623f84/docs/qa/v113-pit/feral-hunter-vs-scar-actual-victory.png",
+          "sha256": "54594967193ee72c718c201aeed1477b3041e2a73cd16f6bb49003a7c145dd6f",
+          "originalDimensions": [
+            1440,
+            1050
+          ],
+          "sourceSha256": "100ff07937b38a438cebca9aa286147461e809eca6559260e10fd0a30acd7929"
+        }
+      ]
+    },
+    {
+      "id": "xeno-trials",
+      "asset": "assets/covers/xeno-trials.webp",
+      "label": "Gorilla Alien face à Arachnoid dans la ruche · composition avec les visuels de Xeno Trials",
+      "type": "native-composition",
+      "source": "https://raw.githubusercontent.com/darknigthmare/aliens-tantalus-frontier/9ea42ab0f83e7a1c896bccc1f7d1e767502c42b4/assets/openai/xeno-trials-v205/stages/hive-vault.png",
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/aliens-tantalus-frontier/9ea42ab0f83e7a1c896bccc1f7d1e767502c42b4/assets/openai/xeno-trials-v205/stages/hive-vault.png",
+          "sha256": "67341abdf53a20eb598323f66682c6e142b85a934060b21043de7b02762931a3"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/aliens-tantalus-frontier/9ea42ab0f83e7a1c896bccc1f7d1e767502c42b4/assets/openai/xeno-trials-v205/characters/gorilla-heavy-impact.png",
+          "sha256": "a520755e2355e89f3a9a462703d869c6cabef33c0512c0203be3b1bdcd112615"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/aliens-tantalus-frontier/9ea42ab0f83e7a1c896bccc1f7d1e767502c42b4/assets/openai/xeno-trials-v205/characters/arachnoid-light-windup.png",
+          "sha256": "82053d2dc53dfa7a25c71e0c7e46117a90134e5934977eae919d13b1554daa2d"
+        }
+      ],
+      "sha256": "223382d3d5a29234150b537058ac79eb54fccc2d15a2935e5cbefb9ae6a14007",
+      "composition": "Assemblage pour le launcher du décor et des deux personnages du projet, cadrés sur une pose de chacun.",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/xeno-trials/accueil-jouable.webp",
+          "label": "Terminal MIRE · Warrior en observation à l’accueil de la version jouable",
+          "source": "https://raw.githubusercontent.com/darknigthmare/aliens-tantalus-frontier/51d22a6d11c2cc4dd0daa45e60f89325d175e2a8/xeno-trials.html",
+          "sha256": "67a6978e34876cb6b6dca1c85d2e893fd01185235be8628179adf2946f31be9a",
+          "originalDimensions": [
+            1365,
+            800
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Capture Chromium du terminal MIRE dans l’édition autonome v246 lancée depuis le kit local, cache déjà chargé.",
+          "masterSha256": "b04cc928d5eb8d09f6585562edc4c8f48bb03e0450cf1b3f2b300570510a6f93",
+          "sourceSha256": "b7736a80f8c07bd04fb01494989290c8d239d05f0d21e3e1b0ac289551b3288e"
+        },
+        {
+          "asset": "assets/screenshots/xeno-trials/terminal-mire.webp",
+          "label": "Récupération du terminal MIRE · illustration de l’accueil autonome",
+          "source": "https://raw.githubusercontent.com/darknigthmare/aliens-tantalus-frontier/51d22a6d11c2cc4dd0daa45e60f89325d175e2a8/assets/openai/campaign/xeno-arbiter-v190/arbiter-recovery.png",
+          "sourceSha256": "7a166494b72948ea997fc0fb20e951b4ab2154046e4656e277e794c3ce9ec431",
+          "sha256": "1e5d3b0982d047d8a5321e5f211c7ecaa38b793935c8ea390b280b7b85d5e21a",
+          "originalDimensions": [
+            1672,
+            941
+          ]
+        },
+        {
+          "asset": "assets/screenshots/xeno-trials/coffre.webp",
+          "label": "Chambre de la ruche · décor de Xeno Trials",
+          "source": "https://raw.githubusercontent.com/darknigthmare/aliens-tantalus-frontier/9ea42ab0f83e7a1c896bccc1f7d1e767502c42b4/assets/openai/xeno-trials-v205/stages/hive-vault.png",
+          "sha256": "465cd9c2770061e9c6c3286492b9954c507de6bb4207baff7d5f47916adc8f80",
+          "originalDimensions": [
+            1672,
+            941
+          ],
+          "sourceSha256": "67341abdf53a20eb598323f66682c6e142b85a934060b21043de7b02762931a3"
+        },
+        {
+          "asset": "assets/screenshots/xeno-trials/anneau.webp",
+          "label": "Anneau du réacteur · décor de Xeno Trials",
+          "source": "https://raw.githubusercontent.com/darknigthmare/aliens-tantalus-frontier/9ea42ab0f83e7a1c896bccc1f7d1e767502c42b4/assets/openai/xeno-trials-v205/stages/reactor-ring.png",
+          "sha256": "4a7ef2b3c88bad1bf404fc7d7800281985404dc846092cd726e23128b7a2051e",
+          "originalDimensions": [
+            1672,
+            941
+          ],
+          "sourceSha256": "90fc4cf3834b17540a1cb8f54322e8dade6189c9659cbecc153735b3f1e3d240"
+        },
+        {
+          "asset": "assets/screenshots/xeno-trials/pont.webp",
+          "label": "Pont de confinement · décor de Xeno Trials",
+          "source": "https://raw.githubusercontent.com/darknigthmare/aliens-tantalus-frontier/9ea42ab0f83e7a1c896bccc1f7d1e767502c42b4/assets/openai/xeno-trials-v205/stages/containment-deck.png",
+          "sha256": "7aeab92eb611662bdaeac98d62aac8a6d08945f52cd69c54ce630b7c444dd1a9",
+          "originalDimensions": [
+            1672,
+            941
+          ],
+          "sourceSha256": "20d1924a46e9284d5759b8eee511c5f652c64cf3b8a0da32688f89174bc7f87a"
+        }
+      ]
+    },
+    {
+      "id": "armax-relay-clash",
+      "asset": "assets/covers/armax-relay-clash.webp",
+      "label": "Mara Vey et Ghoran Brakk sur les quais · composition avec les visuels des Dettes de Nacre",
+      "type": "native-composition",
+      "source": "https://raw.githubusercontent.com/darknigthmare/Mass-Effect-Relay-Chronicles/1e06e94394e5ca1c191c68031638bf42d89746d6/public/assets/armax/lot22/originals/stages/nacre_stage_01.png",
+      "sources": [
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/Mass-Effect-Relay-Chronicles/1e06e94394e5ca1c191c68031638bf42d89746d6/public/assets/armax/lot22/originals/stages/nacre_stage_01.png",
+          "sha256": "49ce37c13fe0925cafd7caf1b842ad81ff8306616b804ddf96ce3f4d75523f96"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/Mass-Effect-Relay-Chronicles/1e06e94394e5ca1c191c68031638bf42d89746d6/public/assets/armax/lot22/originals/fighters/nacre_mara_vey.png",
+          "sha256": "fb3dc1d00846fc36441781efa94a747ac8aec394624659ea0ad18d326bcbe40a"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/darknigthmare/Mass-Effect-Relay-Chronicles/1e06e94394e5ca1c191c68031638bf42d89746d6/public/assets/armax/lot22/originals/fighters/nacre_ghoran_brakk.png",
+          "sha256": "e676fee3054fac6eda4858104d2faa159611e2ba7be6d12a146bed73b4c8ca63"
+        }
+      ],
+      "sha256": "ceb41468fb1b55715b9b215725c5164112a1fc57f8aadc9a40221d4b8465009f",
+      "composition": "Assemblage pour le launcher du décor et des deux personnages du projet, cadrés sur une pose de chacun.",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/armax-relay-clash/selection.webp",
+          "label": "Les Dettes de Nacre · sélection dans le prototype",
+          "source": "https://raw.githubusercontent.com/darknigthmare/Mass-Effect-Relay-Chronicles/1e06e94394e5ca1c191c68031638bf42d89746d6/docs/armax/lot22/qa/ci-armax/run-46016000543/armax-selection-desktop.png",
+          "sha256": "c204c010beca881af3b8022c928bb6cbb1c785cb5f988fff25efd8e770ec8ffe",
+          "originalDimensions": [
+            1440,
+            1000
+          ],
+          "sourceSha256": "80881665d256def99626d197f3c457d81d5b5b15e25a19f48de2e29f9773e855"
+        },
+        {
+          "asset": "assets/screenshots/armax-relay-clash/duel.webp",
+          "label": "Mara Vey contre Tavin Rhex · capture du duel des Dettes de Nacre",
+          "source": "https://raw.githubusercontent.com/darknigthmare/Mass-Effect-Relay-Chronicles/1e06e94394e5ca1c191c68031638bf42d89746d6/docs/armax/lot22/qa/ci-armax/run-46016000543/armax-duel-desktop.png",
+          "sha256": "dc8899e188aadc98f435233b88015385287188b386f134c96710fe83a6f1aa83",
+          "originalDimensions": [
+            1440,
+            1000
+          ],
+          "sourceSha256": "a80583b090200bb7067ee790acee0381f0ca5af4edf5ae3e8c15adc246549b21"
+        }
+      ]
+    },
+    {
+      "id": "dossier-curien",
+      "asset": "assets/covers/dossier-curien.webp",
+      "label": "Rogan et Chariot · illustration de rivalité du Dossier Curien",
+      "source": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/assets/dossier_curien/rogan_rival.png",
+      "sourceSha256": "a447830ba8fbf2c905e39a033d75291d937d4b504f5519b2fa1dd4a7ab27c7f3",
+      "nativeDimensions": [
+        1600,
+        900
+      ],
+      "sha256": "f2fcdbfd034ea5c0f0bb2623df44f3325c5bed60791bcad49873eae60a33bc4b",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/dossier-curien/duel-du-manoir.webp",
+          "label": "Volume du manoir · Thomas Rogan contre l’agent G dans la cour",
+          "source": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/Dossier_Curien.pck",
+          "sha256": "ce244d948b46f4b54625b487d2509a0a8e8e735c87848bd97734e05b19d8d5e3",
+          "originalDimensions": [
+            1280,
+            720
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Capture du volume du manoir en cours de duel contre l’IA, ouvert dans Godot depuis le PCK distribué.",
+          "masterSha256": "29292c9c811d0ccf1f869fddffd510f61a0c8408f61dc6fa894e18942c75d2b4",
+          "sourceSha256": "805dcb0a1d9dca1a538351dc2fd4e32abbf1b8453579111ba965cf2abb46f833"
+        },
+        {
+          "asset": "assets/screenshots/dossier-curien/le-manoir.webp",
+          "label": "Rogan devant le manoir · illustration d’introduction",
+          "source": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/assets/dossier_curien/rogan_intro.png",
+          "sha256": "3303810b6332c4670da7c2c1d59075237e75e271f9eac9578aa4981b36455f0f",
+          "originalDimensions": [
+            1600,
+            900
+          ],
+          "sourceSha256": "78da84e11516c10cd479d51dbda9066ad68c0a5c66be5cbc9fcb5b808f972294"
+        },
+        {
+          "asset": "assets/screenshots/dossier-curien/combat.webp",
+          "label": "Anthologie · Rogan face à Chariot dans le duel du manoir",
+          "source": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/saga/Reawakened_en_jeu.webp",
+          "sha256": "2700dceba5f155f65164cf6ed04e20a70023ba0dace2d385369b5fae0511a1d0",
+          "originalDimensions": [
+            1280,
+            720
+          ],
+          "sourceSha256": "ef287d8919e18c740062135876629702a9a845e9bb8f466e741e96a89d7f4f48"
+        },
+        {
+          "asset": "assets/screenshots/dossier-curien/zombie-revenge.webp",
+          "label": "Anthologie · Zombie Revenge, illustration du parcours de rivalité",
+          "source": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/assets/dossier_curien/saga/revenge_rival.png",
+          "sha256": "904f9df7ca4c856cda953852d9f0071bf4debe30c995a645f32c07a16980dc94",
+          "originalDimensions": [
+            1600,
+            900
+          ],
+          "sourceSha256": "6eb81acc0509e85f5e3a29684abf97da601218272378c5bf6c515f288a504390"
+        },
+        {
+          "asset": "assets/screenshots/dossier-curien/ex.webp",
+          "label": "Anthologie · Loving Deads: The House of the Dead EX, illustration du parcours de rivalité",
+          "source": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/assets/dossier_curien/saga/ex_rival.png",
+          "sha256": "3544eb3c3dce286a8bde14f4ed27a0b29d6b734178f371170de56273101c7b7e",
+          "originalDimensions": [
+            1600,
+            900
+          ],
+          "sourceSha256": "0174dd4183a380bab41a330738ffa014b7077e1417a2e40714fd6e4b88e23c5b"
+        }
+      ]
+    },
+    {
+      "id": "echos-de-la-greve",
+      "asset": "assets/covers/echos-de-la-greve.webp",
+      "label": "Fragile contre Cliff Unger · capture du duel sur la Grève",
+      "source": "https://raw.githubusercontent.com/darknigthmare/Death-Stranding-2D/8d64e08e833d4b613c5cf0607522f859b279d771/docs/combat/apercus/duel-fragile-cliff.webp",
+      "sourceSha256": "6d6feeaa3887dad517b9b930c7cc5ff59f0c3d32fb3ab1dae879f0190e9f2fd0",
+      "nativeDimensions": [
+        1280,
+        682
+      ],
+      "sha256": "48f0521f2a45d03fe9a71720d4b3a98ba6e3787a74497c4975394448ce10acc8",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/echos-de-la-greve/duel-jouable.webp",
+          "label": "Version jouable · Sam Porter Bridges contre Higgs Monaghan sur la Grève",
+          "source": "https://raw.githubusercontent.com/darknigthmare/Death-Stranding-2D/8d64e08e833d4b613c5cf0607522f859b279d771/modes/echos-de-la-greve/index.html",
+          "sha256": "8744569af08d35f26a8045babde06aa8519633403f19561ee95a234c909bc2af",
+          "originalDimensions": [
+            1228,
+            622
+          ],
+          "capturedOn": "2026-12-03",
+          "captureMethod": "Capture Chromium du duel contre l’IA dans le kit local, après pause et reprise en cache sans accès distant.",
+          "masterSha256": "8610c84bf80eccb905fe45af494622e845d09602a45e95351d8b45fe2ffd85f0",
+          "sourceSha256": "a5c1c0c614bcc569e8904620a65bdeac2f895b6bc8729f5c45ceff5b5aee615f"
+        },
+        {
+          "asset": "assets/screenshots/echos-de-la-greve/relais.webp",
+          "label": "Relais de liaison · sélection des équipes",
+          "source": "https://raw.githubusercontent.com/darknigthmare/Death-Stranding-2D/8d64e08e833d4b613c5cf0607522f859b279d771/docs/combat/production/20261127-first-playable/browser-renders/teams-desktop-setup.webp",
+          "sha256": "95cee1e8f3cafa1fa6df99e82f355d8790d7b03f71dde504a0a3b57159cee540",
+          "originalDimensions": [
+            1224,
+            883
+          ],
+          "sourceSha256": "7472967295538ee8cf40000e549b9f398b64819d2dc9d002eb397eb06a78ca4c"
+        },
+        {
+          "asset": "assets/screenshots/echos-de-la-greve/terrain.webp",
+          "label": "Affrontement en équipe · capture du prototype",
+          "source": "https://raw.githubusercontent.com/darknigthmare/Death-Stranding-2D/8d64e08e833d4b613c5cf0607522f859b279d771/docs/combat/production/20261127-first-playable/browser-renders/teams-desktop-live.webp",
+          "sha256": "2bd4cdd5f8668171efffe47aa8501710fb16ac8ab1b9f6c6cbab35548e58a352",
+          "originalDimensions": [
+            1224,
+            971
+          ],
+          "sourceSha256": "6c3488d194a5c8f6a01d6862acd2050ad9ede2b699f9636510ea9f820d4d5021"
+        },
+        {
+          "asset": "assets/screenshots/echos-de-la-greve/renforts.webp",
+          "label": "Entrée des deux soutiens sur le terrain · capture du duel",
+          "source": "https://raw.githubusercontent.com/darknigthmare/Death-Stranding-2D/8d64e08e833d4b613c5cf0607522f859b279d771/docs/combat/production/20261127-team-gameplay/team-renders/both-supports-enter.webp",
+          "sha256": "acff5cb989c32bf807dea99a2ab73435db51fbbb15281b1aefaf27b7c7d3af1a",
+          "originalDimensions": [
+            1280,
+            720
+          ],
+          "sourceSha256": "24876477442da005ee33c0763e938d3d5b5176e3f6de318994037d2897557328"
+        }
+      ]
+    },
+    {
+      "id": "neon-clash-arena-protocol",
+      "label": "Attaque dans l’arène · capture du prototype restauré",
+      "source": "https://neon-clash-arena-protocol.vercel.app/",
+      "type": "runtime-capture",
+      "captureMethod": "Chromium, action Attaque dans le prototype public",
+      "capturedOn": "2026-12-03",
+      "masterSha256": "7becf805f5cddc7dabd0a1c4128e7e6bde33647335cd3525ce6ab92cb6d53e57",
+      "asset": "assets/covers/neon-clash-arena-protocol.webp",
+      "nativeDimensions": [
+        1440,
+        810
+      ],
+      "sha256": "31efbf0e8f2d73520b2eae2aa4fa15e86faab31dae990d2499ccb7095eed0b06"
     }
   ]
 }

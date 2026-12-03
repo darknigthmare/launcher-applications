@@ -1,0 +1,20 @@
+{
+  "death-stranding-2d": {
+    "name": "Death Stranding 2D",
+    "repo": "darknigthmare/Death-Stranding-2D",
+    "revision": "8d64e08e833d4b613c5cf0607522f859b279d771",
+    "entry": "JOUER.html"
+  },
+  "echos-de-la-greve": {
+    "name": "Échos de la Grève",
+    "repo": "darknigthmare/Death-Stranding-2D",
+    "revision": "8d64e08e833d4b613c5cf0607522f859b279d771",
+    "entry": "modes/echos-de-la-greve/index.html"
+  },
+  "xeno-trials": {
+    "name": "Xeno Trials — Terminal MIRE",
+    "repo": "darknigthmare/aliens-tantalus-frontier",
+    "revision": "51d22a6d11c2cc4dd0daa45e60f89325d175e2a8",
+    "entry": "xeno-trials.html"
+  }
+}

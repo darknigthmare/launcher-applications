@@ -1,0 +1,181 @@
+{
+  "xeno-trials": {
+    "source": "https://github.com/darknigthmare/aliens-tantalus-frontier/blob/51d22a6d11c2cc4dd0daa45e60f89325d175e2a8/xeno-trials.html",
+    "basis": "https://github.com/darknigthmare/aliens-tantalus-frontier/blob/51d22a6d11c2cc4dd0daa45e60f89325d175e2a8/docs/forge/xeno-trials/V207-STANDALONE-GAMEPLAY.md",
+    "version": "v246",
+    "distribution": "Lanceur local livré par le catalogue, ressources d’origine de la révision épinglée chargées à la demande. Le guide inclus indique aussi comment récupérer l’intégralité du projet pour jouer hors ligne.",
+    "olderOfficialArchive": "https://github.com/darknigthmare/aliens-tantalus-frontier/releases/tag/xeno-trials-v213",
+    "signedInV213Package": "https://github.com/darknigthmare/aliens-tantalus-frontier/actions/runs/46018965917/artifacts/15207664437",
+    "artifactBytes": 804306821,
+    "artifactSha256": "a30cf4b31c1f3a8a4ff0228cc187aab7907a31c33bef3147437396c73918a52c",
+    "artifactExpires": "2027-02-25T14:46:45Z",
+    "portableKit": {
+      "name": "Xeno Trials — Terminal MIRE",
+      "repo": "darknigthmare/aliens-tantalus-frontier",
+      "revision": "51d22a6d11c2cc4dd0daa45e60f89325d175e2a8",
+      "entry": "xeno-trials.html",
+      "path": "assets/downloads/xeno-trials.zip",
+      "zipSha256": "b923832d7cf436be5f683eb5ff0298ae6485c30c07519ab3c40f8afe0cff0b10",
+      "access": "Serveur local, Python 3.8+. Les ressources originales sont téléchargées lors de leur première utilisation et conservées en cache."
+    },
+    "localTest": "Dans Chromium, ouverture du terminal MIRE, démarrage de l’atelier de calibrage, validation du premier objectif par le moteur de combat, pause et reprise de la simulation."
+  },
+  "dossier-curien": {
+    "source": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/BIBLE_DOSSIER_CURIEN.md",
+    "basis": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/JOUER.md",
+    "packageBytes": 4464104,
+    "packageVersion": "Format PCK 4 ; moteur 4.7.1",
+    "distribution": "Le PCK du manoir propose quatre combattants et trois arènes. Le paquet secondaire Linda / EX inclut les parcours de Zombie Revenge et de Loving Deads EX. Les sources du 20 novembre portent l’anthologie à 33 arènes.",
+    "packageSha256": "805dcb0a1d9dca1a538351dc2fd4e32abbf1b8453579111ba965cf2abb46f833",
+    "anthologySources": "https://github.com/darknigthmare/the-house-of-the-dead-25d/archive/d09741d5cd731762c28ee3f8383fee621d32c376.zip",
+    "anthologyRuntime": "À la racine du dépôt extrait : Godot 4.7.1 → importer le project.godot, puis F5 ou godot --path . → Dossier Curien — Combat 2D. src/main.gd connecte le bouton à _launch_dossier_curien et à DossierCurien.new().",
+    "secondaryDownload": "jouer/anthologie-curien.html",
+    "secondaryEdition": "Anthologie Linda et EX · Godot 4.7.1 · 24 combattants, 26 récits, 18 arènes",
+    "secondaryManifest": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/saga/jeu/fragments.json",
+    "secondaryPackageSha256": "690ebbb7f1c82cc9954ac474ff5b87e9e8a6b29f6fb714ae698ab4c71c7733a3",
+    "secondaryVerification": {
+      "file": "HOTD_Anthologie.pck",
+      "bytes": 95935632,
+      "sha256": "690ebbb7f1c82cc9954ac474ff5b87e9e8a6b29f6fb714ae698ab4c71c7733a3",
+      "browserDownloadedAndReassembled": true,
+      "nativeStartup": "Les deux paquets ont démarré 120 images en mode headless sous Godot 4.7.2 (ed1daf0bf).",
+      "interactive": "Godot 4.7.2 : Linda Rotta contre Magician sur le quai de la cité inondée, tir de liaison, dépense de munitions et dégâts observés."
+    },
+    "manorTest": "Godot 4.7.2 sur bureau Linux : duel Rogan contre G dans la cour du manoir, IA active, jauges et munitions à l’écran."
+  },
+  "echos-de-la-greve": {
+    "source": "https://github.com/darknigthmare/Death-Stranding-2D/blob/8d64e08e833d4b613c5cf0607522f859b279d771/modes/echos-de-la-greve/index.html",
+    "basis": "https://github.com/darknigthmare/Death-Stranding-2D/blob/8d64e08e833d4b613c5cf0607522f859b279d771/README.md",
+    "distribution": "Lanceur local livré par le catalogue, ressources d’origine de la révision épinglée chargées à la demande. Le guide inclus indique aussi comment récupérer l’intégralité du projet pour jouer hors ligne.",
+    "portableKit": {
+      "name": "Échos de la Grève",
+      "repo": "darknigthmare/Death-Stranding-2D",
+      "revision": "8d64e08e833d4b613c5cf0607522f859b279d771",
+      "entry": "modes/echos-de-la-greve/index.html",
+      "path": "assets/downloads/echos-de-la-greve.zip",
+      "zipSha256": "e5ecf5a1cae085e3bcb5a5c8ae93d2d8e31eecbf5cc7f9f138ad7fd22800c9d4",
+      "access": "Serveur local, Python 3.8+. Les ressources originales sont téléchargées lors de leur première utilisation et conservées en cache."
+    },
+    "localTest": "Duel Sam / Higgs, déplacement, pause et reprise dans Chromium. Les deux combattants et le décor ont été comparés aux objets Git. Après la première partie, le même duel a été rejoué avec le dépôt distant inaccessible."
+  },
+  "existing": {
+    "yautja-la-longue-chasse": "The PIT est un mode du jeu hôte, avec profil de combat libre. /pit-lab est un atelier d’animation.",
+    "mass-effect-relay-chronicles": "Armax Relay Clash s’ouvre depuis le titre ou la pause par « Armax · duel 2D ». Le DLC Les Dettes de Nacre apporte les routes personnelles.",
+    "silent-hill-halo-of-flesh": "La fiche publiée correspond déjà au jeu de combat. L’URL /modules/unified-versus.html offre un accès direct à son mode versus.",
+    "digital-circus-encore": "La fiche publique Digital Circus — Encore est déjà le jeu de combat de CainOS. Son module original a le même titre et la même identité.",
+    "resonance-boss-battle": "Le code de Half-Life Resonance livre bossBattle et progression. Aucun deuxième exécutable de duel identifié dans ce dépôt.",
+    "stargate-chevron": "Projet Godot 4.7.2 jouable dans experiments/stargate-chevron/project.godot du dépôt SG2D à accès privé. Aucun paquet de ce module confirmé dans la bibliothèque, parmi les résultats nommés Chevron, Stargate, SG2D ou Routes du Silence."
+  },
+  "the-pit": {
+    "source": "https://github.com/darknigthmare/yautja-la-longue-chasse/blob/843c3e21a7a7f4f7e23facdeff85818a2e623f84/docs/the-pit/BIBLE_THE_PIT.md",
+    "access": "The PIT est un mode du jeu hôte, avec profil de combat libre. /pit-lab est un atelier d’animation."
+  },
+  "armax-relay-clash": {
+    "source": "https://github.com/darknigthmare/Mass-Effect-Relay-Chronicles/blob/6b761f8a/docs/armax/README.md",
+    "access": "Armax Relay Clash s’ouvre depuis le titre ou la pause par « Armax · duel 2D ». Le DLC Les Dettes de Nacre apporte les routes personnelles."
+  },
+  "public-distribution": {
+    "gear-of-wars-combats": {
+      "source": "https://github.com/darknigthmare/gear-of-wars-combats/blob/9565a29350d274d0255b5e65638897fbeeb78046/prototype/Gears_Combats_Prototype.html",
+      "htmlSha256": "9cede9ec180885a8d1420ba7d7cdef32eded03444cb5bee5bdddfd985e978eef",
+      "zip": "assets/downloads/gears-combats-prototype.zip",
+      "zipSha256": "684b7d8fe29a81884a337be4f20990f04e2397ff784324e5069dfbb6d83fb911",
+      "zipBytes": 7519578
+    },
+    "halo-combats": {
+      "archive": "https://github.com/darknigthmare/halo-combats-/raw/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/releases/v1/HALO_COMBATS_V1_COMPLET.zip",
+      "zipSha256": "4356a550c53e820bc5cf8d215b054feb075a6f14d39d21b42010c5a9026abd51",
+      "zipBytes": 8660616
+    },
+    "stargate-chevron": "Prototype Godot retrouvé dans les sources privées. Aucune distribution publique du jeu de combat vérifiée au 3 décembre 2026."
+  },
+  "readerTest": {
+    "capturedAt": "2026-12-03T08:37:03.745Z",
+    "chromium": "158.0.8127.0",
+    "source": {
+      "https://raw.githubusercontent.com/darknigthmare/halo-combats-/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/prototype/halo_combats_prototype.html": {
+        "status": 200,
+        "cors": "*"
+      },
+      "https://raw.githubusercontent.com/darknigthmare/gear-of-wars-combats/9565a29350d274d0255b5e65638897fbeeb78046/prototype/Gears_Combats_Prototype.html": {
+        "status": 200,
+        "cors": "*"
+      }
+    },
+    "proofs": [
+      {
+        "game": "halo",
+        "selector": "jouer/combat.html?jeu=halo",
+        "loadedInOpaqueSandbox": true,
+        "startedRealDuel": true,
+        "pauseAndResume": true,
+        "download": "halo_combats_prototype.html",
+        "sha256": "4e559a77948819c130160c67bccd8c08bf206adf3acf340a2c6a2a40c7ea96de"
+      },
+      {
+        "game": "gears",
+        "selector": "jouer/combat.html?jeu=gears",
+        "loadedInOpaqueSandbox": true,
+        "startedRealDuel": true,
+        "pauseAndResume": true,
+        "download": "Gears_Combats_Prototype.html",
+        "sha256": "9cede9ec180885a8d1420ba7d7cdef32eded03444cb5bee5bdddfd985e978eef"
+      }
+    ],
+    "invalidKeySelectsGame": true,
+    "checksumMismatchRejected": true,
+    "recoveryOfferedOnNetworkFailure": true
+  },
+  "catalogueCrosscheck": {
+    "repositoriesReviewed": 37,
+    "observations": [
+      {
+        "repo": "resident-evil-bow-protocol",
+        "source": "modules/versus.html",
+        "finding": "Le document se présente comme Resident Evil — B.O.W. Protocol · Versus. modules/chronicles.html, le laboratoire et les catalogues appartiennent au jeu déjà référencé."
+      },
+      {
+        "repo": "shadow-codec-ops",
+        "source": "public/cqc/index.html",
+        "finding": "Le lancement indépendant CQC correspond à la fiche cqc-versus-legacy déjà présente. Les répertoires public/sideops et public/vr désignent les autres opérations du jeu hôte."
+      },
+      {
+        "repo": "hellbound-hotel-manager",
+        "source": "combat.html",
+        "finding": "Le titre Hellbound — Infernal Versus réunit les personnages Hazbin Hotel et Helluva Boss. La documentation standalone se nomme également Infernal Versus."
+      },
+      {
+        "repo": "cells-at-work-immune-alert",
+        "source": "fight.html",
+        "finding": "La page jouable porte le mode de combat déjà représenté par Arènes immunitaires. fight-gallery.html en montre les images."
+      },
+      {
+        "repo": "avp-blood-arena",
+        "source": "README.md",
+        "finding": "L’unique point d’entrée index.html dessert le sport tactique déjà catalogué. AVP Hunt // Hive est un jeu de cartes dont les éditions HTML autonome et standard partagent l’identité."
+      },
+      {
+        "repo": "multiverse-breach",
+        "source": "DLC/BlazBlue/index.js",
+        "finding": "Le module BlazBlue exporte ses données et attend les adaptateurs du runtime principal. engineFighter et engineSmash sont des moteurs du jeu hôte, sans point d’entrée de jeu autonome identifié. Breach Blitz est déjà catalogué comme compilation de micro-jeux."
+      },
+      {
+        "repo": "Yautja-hive-warriors",
+        "source": "index.html",
+        "finding": "L’entrée du musou est distincte de ses pages de comparaison QA. Aucune édition d’affrontement séparée retrouvée dans Apex Hunt, Hive Warriors ou le dépôt documentaire Yautja_Base."
+      }
+    ]
+  },
+  "death-stranding-2d": {
+    "portableKit": {
+      "name": "Death Stranding 2D",
+      "repo": "darknigthmare/Death-Stranding-2D",
+      "revision": "8d64e08e833d4b613c5cf0607522f859b279d771",
+      "entry": "JOUER.html",
+      "path": "assets/downloads/death-stranding-2d.zip",
+      "zipSha256": "479755127d512a31b71acf99c5e1ead3b255242e62e2d3872b0eaf1234e6de67",
+      "access": "Serveur local, Python 3.8+. Les ressources originales sont téléchargées lors de leur première utilisation et conservées en cache."
+    },
+    "localTest": "Démarrage sur JOUER.html, nouvelle expédition, briefing puis terrain de l’Arrivée BRIDGES et premier terminal vérifiés dans Chromium."
+  }
+}

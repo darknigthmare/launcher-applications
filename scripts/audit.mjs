@@ -162,7 +162,8 @@ for (const helper of ["availabilityFor", "isNewApp", "visibleTags", "renderAvail
   assert(inlineScriptBody.includes("function " + helper), "helper UI présent: " + helper);
 }
 assert(
-  inlineScriptBody.includes('activeAvailability === "Nouveauté" ? isNewApp(app)'),
+  inlineScriptBody.includes('if (filter === "Nouveauté") return isNewApp(app)') &&
+    inlineScriptBody.includes("matchesAvailability(app, activeAvailability)"),
   "le filtre Nouveauté se combine aux autres filtres"
 );
 assert(
@@ -805,8 +806,31 @@ for (const cover of covers) {
 }
 assert(!coverFiles.size, "toutes les couvertures livrées ont une provenance");
 for (const app of apps.filter((item) => item.distributionLabel)) {
-  assert(app.link?.endsWith(".zip") && Boolean(app.launchInstructions), `archive et consignes de lancement pour ${app.id}`);
+  assert(/^https:\/\//.test(app.link) && /\.(zip|pck)$/i.test(new URL(app.link).pathname) && Boolean(app.launchInstructions), `archive et consignes de lancement pour ${app.id}`);
 }
+
+for (const app of apps.filter((item) => item.hostGameId || item.parentGameId)) {
+  const parent = apps.find((item) => item.id === (app.hostGameId || app.parentGameId));
+  assert(parent && parent.id !== app.id && app.category === "Jeux",
+    `projet d’origine présent pour ${app.id}`);
+  if (app.hostGameId) {
+    assert(Boolean(app.launchInstructions) && new URL(app.link).href === new URL(parent.link).href,
+      `le mode intégré ${app.id} indique le menu du bon hôte`);
+  }
+}
+const combatProof = JSON.parse(await readFile(path.join(root, "docs/link-proof/combat-2026-12-03.json"), "utf8"));
+for (const [id, record] of Object.entries(combatProof).filter(([, item]) => item.portableKit)) {
+  const kit = record.portableKit;
+  const app = apps.find(item => item.id === id);
+  assert(app?.link === "https://launcher-applications.vercel.app/" + kit.path &&
+    /^[a-f0-9]{40}$/.test(kit.revision) && kit.entry.endsWith(".html"),
+    `distribution locale épinglée : ${id}`);
+  assert(createHash("sha256").update(await readFile(path.join(root, kit.path))).digest("hex") === kit.zipSha256,
+    `empreinte du lanceur distribué : ${id}`);
+}
+const portableGears = combatProof["public-distribution"]["gear-of-wars-combats"];
+assert(createHash("sha256").update(await readFile(path.join(root, portableGears.zip))).digest("hex") === portableGears.zipSha256,
+  "archive compacte du duel Gears vérifiée");
 
 const archiveDocument = JSON.parse(await readFile(path.join(root, "assets", "app-gallery-admin.json"), "utf8"));
 const archiveMap = archiveDocument.previousPresentations || {};
@@ -814,6 +838,8 @@ const fidelityMatrix = JSON.parse(await readFile(path.join(root, "docs", "MEDIA_
 assert(fidelityMatrix.summary?.entries === apps.length, "matrice de fidélité renseignée pour toutes les fiches");
 const fidelityItems = new Map((fidelityMatrix.entries || []).map((item) => [item.id, item]));
 assert(fidelityItems.size === apps.length, "une seule fiche de revue média par application");
+assert(fidelityMatrix.summary?.p0 === fidelityMatrix.entries.filter(item => item.priority === "P0").length,
+  "le total prioritaire compte toutes les fiches P0");
 assert(fidelityItems.get("malaise-party")?.accessPolicy === "vercel-sso", "Malaise Party est identifié comme protégé par Vercel SSO");
 const verifiedGalleries = [...fidelityItems.values()].filter((item) => item.screenshotCaptureProof);
 const verifiedHistoricGalleries = verifiedGalleries.filter((item) => !recoveredApps.some((app) => app.id === item.id));
@@ -1589,8 +1615,8 @@ for (const asset of appShell) {
 assert(appShell.includes("/assets/openai-art-manifest.json"), "le manifeste OpenAI fait partie du shell hors ligne");
 assert(appShell.includes("/assets/illustration-manifest.json"), "la revue des nouvelles illustrations fait partie du shell hors ligne");
 assert(appShellBytes <= 5 * 1024 * 1024, "le préchargement APP_SHELL reste inférieur à 5 Mo");
-assert(serviceWorker.includes('const CACHE_NAME = "launcher-shell-v37"'), "le cache applicatif v1.20 utilise launcher-shell-v37");
-assert(serviceWorker.includes('const RUNTIME_CACHE = "launcher-media-runtime-v5"'), "le cache média renouvelé utilise launcher-media-runtime-v5");
+assert(serviceWorker.includes('const CACHE_NAME = "launcher-shell-v38"'), "le cache applicatif v1.21 utilise launcher-shell-v38");
+assert(serviceWorker.includes('const RUNTIME_CACHE = "launcher-media-runtime-v6"'), "le cache média renouvelé utilise launcher-media-runtime-v6");
 assert(serviceWorker.includes("const MAX_RUNTIME_ENTRIES = 120"), "le cache média différé est borné");
 const mediaRuleMatch = serviceWorker.match(/if\s*\((\/(?:\\.|[^/\n])+\/[a-z]*)\.test\(url\.pathname\)\)/);
 let mediaRule = null;

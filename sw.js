@@ -1,9 +1,11 @@
 const CACHE_PREFIX = "launcher-";
-const CACHE_NAME = "launcher-shell-v37";
-const RUNTIME_CACHE = "launcher-media-runtime-v5";
+const CACHE_NAME = "launcher-shell-v38";
+const RUNTIME_CACHE = "launcher-media-runtime-v6";
 const MAX_RUNTIME_ENTRIES = 120;
 const APP_SHELL = [
   "/index.html",
+  "/jouer/combat.html",
+  "/jouer/anthologie-curien.html",
   "/manifest.webmanifest",
   "/assets/launcher-icon.svg",
   "/assets/launcher-icon-192.png",
@@ -65,16 +67,18 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET" || url.origin !== self.location.origin) return;
 
   if (request.mode === "navigate") {
+    const documentPath = url.pathname === "/" ? "/index.html" : url.pathname;
+    if (!documentPath.endsWith(".html") || !APP_SHELL.includes(documentPath)) return;
     const networkResponse = fetch(request);
     const updatePromise = networkResponse
       .then((response) => {
         if (!isCacheableResponse(response, "text/html")) return;
-        return caches.open(CACHE_NAME).then((cache) => cache.put("/index.html", response.clone()));
+        return caches.open(CACHE_NAME).then((cache) => cache.put(documentPath, response.clone()));
       })
       .catch(() => undefined);
 
     event.waitUntil(updatePromise);
-    event.respondWith(networkResponse.catch(() => caches.match("/index.html")));
+    event.respondWith(networkResponse.catch(() => caches.match(documentPath)));
     return;
   }
 

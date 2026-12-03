@@ -2478,7 +2478,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "recoveredGame": true,
     "sourceRepository": "https://github.com/darknigthmare/CainOS",
     "sourceVersion": "0.7.0",
-    "playStyle": "Combat en duel en 2D"
+    "playStyle": "Combat en duel en 2D",
+    "parentGameId": "cainos"
   },
   {
     "category": "Jeux",
@@ -3026,15 +3027,16 @@ window.LAUNCHER_RECENT_GAMES = [
     "icon": "GW",
     "accent": "#c75250",
     "sourceRepository": "https://github.com/darknigthmare/gear-of-wars-combats",
-    "link": "https://github.com/darknigthmare/gear-of-wars-combats/archive/refs/heads/main.zip",
-    "distributionLabel": "Télécharger le prototype",
-    "launchInstructions": "Extrais le ZIP puis ouvre prototype/Gears_Combats_Prototype.html dans ton navigateur.",
+    "link": "https://launcher-applications.vercel.app/jouer/combat.html?jeu=gears",
+    "launchInstructions": "Ouvre le duel Marcus contre RAAM dans le navigateur. Pour jouer hors ligne, extrais le ZIP de 7,5 Mo et ouvre Gears_Combats_Prototype.html.",
     "addedAt": "2026-12-01",
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "published",
-    "status": "Prototype HTML · ZIP",
-    "playStyle": "Combat en 2D et affrontements de boss"
+    "status": "Navigateur · Prototype jouable",
+    "playStyle": "Combat en 2D et affrontements de boss",
+    "downloadUrl": "assets/downloads/gears-combats-prototype.zip",
+    "downloadLabel": "Télécharger le duel hors ligne · 7,5 Mo"
   },
   {
     "id": "halo-combats",
@@ -3054,15 +3056,16 @@ window.LAUNCHER_RECENT_GAMES = [
     "icon": "HC",
     "accent": "#74c7c2",
     "sourceRepository": "https://github.com/darknigthmare/halo-combats-",
-    "link": "https://github.com/darknigthmare/halo-combats-/archive/refs/heads/main.zip",
-    "distributionLabel": "Télécharger le prototype",
-    "launchInstructions": "Extrais le ZIP puis ouvre prototype/halo_combats_prototype.html pour jouer. Le laboratoire des équipes se trouve dans prototype/halo_extensions_v10.html.",
+    "link": "https://launcher-applications.vercel.app/jouer/combat.html?jeu=halo",
+    "launchInstructions": "Choisis Entraînement, Duel ou Boss Scarab. Pour jouer hors ligne, extrais le ZIP v1 puis ouvre Halo_Combats_V1/prototype/halo_combats_prototype.html. Les visuels du prototype sont provisoires.",
     "addedAt": "2026-12-01",
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "published",
-    "status": "Prototype HTML · ZIP",
-    "playStyle": "Combat en 2D et assaut de boss"
+    "status": "Navigateur · Prototype mécanique",
+    "playStyle": "Combat en 2D et assaut de boss",
+    "downloadUrl": "https://github.com/darknigthmare/halo-combats-/raw/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/releases/v1/HALO_COMBATS_V1_COMPLET.zip",
+    "downloadLabel": "Télécharger la version 1 · 8,7 Mo"
   },
   {
     "id": "the-tower-descent",
@@ -3158,7 +3161,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Fan games",
     "genre": "Aventure & exploration",
     "baseGame": "Death Stranding",
-    "description": "Retrouve La Ligne silencieuse ou entre dans le simulateur des Échos de la Grève. Sam, Fragile et Higgs y croisent leurs techniques dans des duels où cordes, cargaisons et distance de garde changent l’issue du combat.",
+    "description": "Depuis l’écran titre, rejoins la campagne de livraison La Ligne silencieuse ou lance le simulateur de combat Échos de la Grève. Les deux disposent de leur propre menu. La fiche du simulateur donne directement le chemin vers ses duels.",
     "pitch": "Choisis La Ligne silencieuse ou les duels des Échos de la Grève.",
     "tags": [
       "Death Stranding",
@@ -3170,14 +3173,14 @@ window.LAUNCHER_RECENT_GAMES = [
     "icon": "DS",
     "accent": "#a3bfcc",
     "sourceRepository": "https://github.com/darknigthmare/Death-Stranding-2D",
-    "link": "https://github.com/darknigthmare/Death-Stranding-2D/archive/refs/heads/main.zip",
-    "distributionLabel": "Télécharger le prototype",
-    "launchInstructions": "Extrais le ZIP entier, conserve ses sous-dossiers puis ouvre JOUER.html dans ton navigateur.",
+    "link": "https://launcher-applications.vercel.app/assets/downloads/death-stranding-2d.zip",
+    "distributionLabel": "Télécharger le lanceur · 4,1 Mo",
+    "launchInstructions": "Extrais le ZIP. Avec Python 3.8 ou plus récent, ouvre Jouer-Windows.cmd sous Windows ou lance python3 Jouer.py sur Mac et Linux. Garde la fenêtre ouverte. Une connexion est nécessaire la première fois que tu visites une scène. Le lanceur conserve les fichiers déjà chargés.",
     "addedAt": "2026-12-01",
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "published",
-    "status": "Édition HTML · ZIP",
+    "status": "Navigateur local · Python 3.8+",
     "includedModes": [
       "La Ligne silencieuse",
       "Échos de la Grève"
@@ -3208,7 +3211,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "mediaPendingReview": true,
     "releaseState": "published",
     "status": "Web",
-    "playStyle": "Combat en duel en 2D"
+    "playStyle": "Combat en duel en 2D",
+    "parentGameId": "hellbound-hotel-manager"
   },
   {
     "id": "cqc-versus-legacy",
@@ -3237,7 +3241,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "includedModes": [
       "VEILBREAK — La dette des soldats"
     ],
-    "playStyle": "Combat rapproché en duel 2D"
+    "playStyle": "Combat rapproché en duel 2D",
+    "parentGameId": "shadow-codec-ops"
   },
   {
     "id": "matrix-protocole-de-combat",
@@ -3263,7 +3268,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "mediaPendingReview": true,
     "releaseState": "published",
     "status": "Web",
-    "playStyle": "Combat en 2D et duels en relais"
+    "playStyle": "Combat en 2D et duels en relais",
+    "parentGameId": "xion-operator-node"
   },
   {
     "id": "arenes-immunitaires",
@@ -3289,7 +3295,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "mediaPendingReview": true,
     "releaseState": "published",
     "status": "Web",
-    "playStyle": "Combat en 2D et tournoi local"
+    "playStyle": "Combat en 2D et tournoi local",
+    "parentGameId": "cells-at-work-immune-alert"
   },
   {
     "id": "resonance-boss-battle",
@@ -3340,7 +3347,186 @@ window.LAUNCHER_RECENT_GAMES = [
     "recoveredGame": true,
     "mediaPendingReview": true,
     "releaseState": "upcoming",
-    "status": "En préparation",
-    "playStyle": "Combat en 2D et tournoi"
+    "status": "Prototype Godot · accès privé",
+    "playStyle": "Combat en 2D et tournoi",
+    "launchInstructions": "Le prototype Godot existe dans le projet SG2D. Son téléchargement public reste à confirmer."
+  },
+  {
+    "id": "xeno-trials",
+    "name": "Xeno Trials — Terminal MIRE",
+    "baseGame": "Alien",
+    "playStyle": "Combat en 2D, hordes et opérations",
+    "description": "Active le terminal clandestin MIRE de Weyland-Yutani et choisis ton spécimen. En duel, une garde haute laisse passer les frappes basses et l’esquive consomme de l’endurance. Les 19 missions de la campagne autonome ouvrent les 40 simulations des archives Arbiter.",
+    "pitch": "Choisis ton spécimen au terminal MIRE et ouvre les archives Arbiter, mission après mission.",
+    "tags": [
+      "Combat 2D",
+      "Alien",
+      "Duels",
+      "Hordes",
+      "Entraînement",
+      "Campagne"
+    ],
+    "includedModes": [
+      "Duel",
+      "Horde",
+      "Campagne MIRE",
+      "Archives Arbiter",
+      "Laboratoire en équipe"
+    ],
+    "icon": "XT",
+    "accent": "#83c9aa",
+    "sourceRepository": "https://github.com/darknigthmare/aliens-tantalus-frontier",
+    "link": "https://launcher-applications.vercel.app/assets/downloads/xeno-trials.zip",
+    "distributionLabel": "Télécharger le lanceur · 3,8 Mo",
+    "launchInstructions": "Extrais le ZIP. Avec Python 3.8 ou plus récent, ouvre Jouer-Windows.cmd sous Windows ou lance python3 Jouer.py sur Mac et Linux. Garde la fenêtre ouverte. Une connexion est nécessaire la première fois que tu visites une scène. Le lanceur conserve les fichiers déjà chargés.",
+    "status": "Navigateur local · Python 3.8+",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Combat & versus",
+    "addedAt": "2026-12-03",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "parentGameId": "aliens-tantalus-frontier"
+  },
+  {
+    "id": "dossier-curien",
+    "name": "Dossier Curien — Le dossier du manoir",
+    "baseGame": "The House of the Dead",
+    "playStyle": "Combat en duel 2D",
+    "description": "L’AMS reconstitue l’incident du manoir. Incarne Rogan ou G et compte tes six cartouches, ou passe de l’autre côté avec Chariot et Magician. La cour, l’antichambre et le laboratoire accueillent des duels libres et des histoires de trois combats.",
+    "pitch": "Dans la cour du manoir, Chariot avance. Avec Rogan, il te reste six cartouches avant la recharge.",
+    "tags": [
+      "Combat 2D",
+      "The House of the Dead",
+      "Duel local",
+      "Tournoi",
+      "Entraînement"
+    ],
+    "includedModes": [
+      "Histoire",
+      "Duel contre IA",
+      "Duel local",
+      "Tournoi",
+      "Entraînement"
+    ],
+    "icon": "DC",
+    "accent": "#ca7060",
+    "sourceRepository": "https://github.com/darknigthmare/the-house-of-the-dead-25d",
+    "link": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/Dossier_Curien.pck",
+    "distributionLabel": "Télécharger le jeu Godot",
+    "launchInstructions": "Le manoir réunit 4 combattants et 3 arènes. Avec Godot 4.7.1, lance godot --main-pack Dossier_Curien.pck. L’anthologie Linda / EX propose 24 combattants et 18 arènes. Enregistre son paquet de 96 Mo, puis lance godot --main-pack HOTD_Anthologie.pck.",
+    "status": "Volume du manoir · Godot 4.7.1",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Combat & versus",
+    "addedAt": "2026-12-03",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "downloadLabel": "Télécharger l’anthologie Linda / EX · 96 Mo",
+    "downloadUrl": "https://launcher-applications.vercel.app/jouer/anthologie-curien.html",
+    "parentGameId": "the-house-of-the-dead-25d"
+  },
+  {
+    "id": "echos-de-la-greve",
+    "name": "Échos de la Grève",
+    "baseGame": "Death Stranding",
+    "playStyle": "Combat en duel 2D et boss rush",
+    "description": "Dans le simulateur, Sam, Fragile, Higgs et leurs adversaires manient cordes, caisses et capteurs à leur manière. Choisis ton combattant pour un duel ou entre dans Les Nœuds rompus, où une perturbation du réseau fait alterner quatre duels et deux rencontres de boss.",
+    "pitch": "Une corde, une caisse et quelques pas de recul suffisent à changer l’issue du duel.",
+    "tags": [
+      "Combat 2D",
+      "Death Stranding",
+      "Duel",
+      "Tournoi",
+      "Boss Rush"
+    ],
+    "includedModes": [
+      "Les Nœuds rompus",
+      "Versus",
+      "Entraînement",
+      "Tournoi",
+      "Boss Battle"
+    ],
+    "icon": "ÉG",
+    "accent": "#8bbfc0",
+    "sourceRepository": "https://github.com/darknigthmare/Death-Stranding-2D",
+    "link": "https://launcher-applications.vercel.app/assets/downloads/echos-de-la-greve.zip",
+    "distributionLabel": "Télécharger le lanceur · 667 Ko",
+    "launchInstructions": "Extrais le ZIP. Avec Python 3.8 ou plus récent, ouvre Jouer-Windows.cmd sous Windows ou lance python3 Jouer.py sur Mac et Linux. Garde la fenêtre ouverte. Une connexion est nécessaire la première fois que tu visites une scène. Le lanceur conserve les fichiers déjà chargés.",
+    "status": "Navigateur local · Python 3.8+",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Combat & versus",
+    "addedAt": "2026-12-03",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "releaseState": "published",
+    "parentGameId": "death-stranding-2d"
+  },
+  {
+    "id": "the-pit",
+    "name": "The PIT",
+    "hostGameId": "yautja-la-longue-chasse",
+    "baseGame": "Predator",
+    "playStyle": "Combat de profil en duel et parcours arcade",
+    "description": "Choisis ton chasseur et entre dans l’arène. En duel, la garde, la projection et l’allonge de l’équipement changent la façon d’approcher un adversaire. Les douze chasseurs historiques disposent aussi d’un parcours Arcade de huit rencontres.",
+    "pitch": "Entre dans la fosse avec ton Yautja et lis la garde du chasseur adverse.",
+    "tags": [
+      "Combat 2D",
+      "Predator",
+      "Arcade",
+      "Duel",
+      "Circuit"
+    ],
+    "includedModes": [
+      "Duel",
+      "Arcade",
+      "Circuit",
+      "Descente"
+    ],
+    "icon": "PIT",
+    "accent": "#aebe73",
+    "sourceRepository": "https://github.com/darknigthmare/yautja-la-longue-chasse",
+    "link": "https://yautja-la-longue-chasse.vercel.app",
+    "launchInstructions": "Ouvre Yautja : La Longue Chasse, entre dans les modes bonus et sélectionne The PIT. Tu peux utiliser le profil de combat libre sans commencer la campagne.",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Combat & versus",
+    "status": "Mode inclus · Navigateur",
+    "addedAt": "2026-12-03",
+    "releaseState": "published",
+    "recoveredGame": true,
+    "mediaPendingReview": true
+  },
+  {
+    "id": "armax-relay-clash",
+    "name": "Armax Relay Clash — Les Dettes de Nacre",
+    "hostGameId": "mass-effect-relay-chronicles",
+    "baseGame": "Mass Effect",
+    "playStyle": "Duel en 2D contre l’IA",
+    "description": "Sur le Quai de Nacre, Mara Vey et Tavin Rhex se disputent la distance de frappe. Choisis parmi dix combattants et vingt décors, puis engage le duel contre le CPU. La garde et les déplacements te permettent de préparer ta riposte.",
+    "pitch": "Choisis un combattant de Nacre, entre sur le quai et trouve l’ouverture dans sa garde.",
+    "tags": [
+      "Combat 2D",
+      "Mass Effect",
+      "Duel",
+      "Nacre",
+      "IA"
+    ],
+    "icon": "ARC",
+    "accent": "#648bd2",
+    "sourceRepository": "https://github.com/darknigthmare/Mass-Effect-Relay-Chronicles",
+    "link": "https://masseffectrelaychronicles.vercel.app/",
+    "launchInstructions": "Ouvre Mass Effect — Relay Chronicles et choisis « Armax · duel 2D » à l’écran titre ou dans le menu pause. Sélectionne les combattants et le décor, puis lance le duel.",
+    "category": "Jeux",
+    "gameKind": "Fan games",
+    "genre": "Combat & versus",
+    "status": "Mode inclus · Navigateur",
+    "addedAt": "2026-12-03",
+    "releaseState": "published",
+    "recoveredGame": true,
+    "mediaPendingReview": true
   }
 ];
