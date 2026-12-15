@@ -151,7 +151,6 @@
     "images": [
       "assets/screenshots/umbrella-hive-manager/01.png",
       "assets/screenshots/umbrella-hive-manager/02.png",
-      "assets/screenshots/umbrella-hive-manager/03.png",
       "assets/screenshots/umbrella-hive-manager/04.png",
       "assets/screenshots/umbrella-hive-manager/05.png"
     ]
@@ -175,13 +174,8 @@
     ]
   },
   "sg2d-expedition": {
-    "images": [
-      "assets/screenshots/sg2d-expedition/01.png",
-      "assets/screenshots/sg2d-expedition/02.png",
-      "assets/screenshots/sg2d-expedition/03.png",
-      "assets/screenshots/sg2d-expedition/04.png",
-      "assets/screenshots/sg2d-expedition/05.png"
-    ]
+    "images": [],
+    "hidePreview": true
   },
   "spinframe": {
     "images": [
@@ -237,7 +231,6 @@
       "assets/screenshots/kaiju-rupture/01.png",
       "assets/screenshots/kaiju-rupture/02.png",
       "assets/screenshots/kaiju-rupture/03.png",
-      "assets/screenshots/kaiju-rupture/04.png",
       "assets/screenshots/kaiju-rupture/05.png"
     ]
   },
@@ -245,7 +238,6 @@
     "images": [
       "assets/screenshots/jurassic-arsenal/01.png",
       "assets/screenshots/jurassic-arsenal/02.png",
-      "assets/screenshots/jurassic-arsenal/03.png",
       "assets/screenshots/jurassic-arsenal/04.png",
       "assets/screenshots/jurassic-arsenal/05.png"
     ]
@@ -254,7 +246,6 @@
     "images": [
       "assets/screenshots/genomescan-bioarena/01.png",
       "assets/screenshots/genomescan-bioarena/02.png",
-      "assets/screenshots/genomescan-bioarena/03.png",
       "assets/screenshots/genomescan-bioarena/04.png",
       "assets/screenshots/genomescan-bioarena/05.png"
     ]
@@ -303,19 +294,13 @@
     "images": [
       "assets/screenshots/chroma-forge/01.png",
       "assets/screenshots/chroma-forge/02.png",
-      "assets/screenshots/chroma-forge/03.png",
       "assets/screenshots/chroma-forge/04.png",
       "assets/screenshots/chroma-forge/05.png"
     ]
   },
   "yautja-la-longue-chasse": {
-    "images": [
-      "assets/screenshots/yautja-la-longue-chasse/01.png",
-      "assets/screenshots/yautja-la-longue-chasse/02.png",
-      "assets/screenshots/yautja-la-longue-chasse/03.png",
-      "assets/screenshots/yautja-la-longue-chasse/04.png",
-      "assets/screenshots/yautja-la-longue-chasse/05.png"
-    ]
+    "images": [],
+    "hidePreview": true
   },
   "yomi-no-kage": {
     "images": [
@@ -366,7 +351,6 @@
     "images": [
       "assets/screenshots/miyabi-rhythm/01.png",
       "assets/screenshots/miyabi-rhythm/02.png",
-      "assets/screenshots/miyabi-rhythm/03.png",
       "assets/screenshots/miyabi-rhythm/04.png",
       "assets/screenshots/miyabi-rhythm/05.png"
     ]
@@ -381,13 +365,8 @@
     ]
   },
   "catrpg-neuf-royaumes": {
-    "images": [
-      "assets/screenshots/catrpg-neuf-royaumes/01.png",
-      "assets/screenshots/catrpg-neuf-royaumes/02.png",
-      "assets/screenshots/catrpg-neuf-royaumes/03.png",
-      "assets/screenshots/catrpg-neuf-royaumes/04.png",
-      "assets/screenshots/catrpg-neuf-royaumes/05.png"
-    ]
+    "images": [],
+    "hidePreview": true
   },
   "cells-at-work-immune-alert": {
     "images": [
@@ -403,8 +382,7 @@
       "assets/screenshots/port-de-pluie-baie-vivante/01.png",
       "assets/screenshots/port-de-pluie-baie-vivante/02.png",
       "assets/screenshots/port-de-pluie-baie-vivante/03.png",
-      "assets/screenshots/port-de-pluie-baie-vivante/04.png",
-      "assets/screenshots/port-de-pluie-baie-vivante/05.png"
+      "assets/screenshots/port-de-pluie-baie-vivante/04.png"
     ]
   },
   "octo-arsenal": {
@@ -412,17 +390,14 @@
       "assets/screenshots/octo-arsenal/01.png",
       "assets/screenshots/octo-arsenal/02.png",
       "assets/screenshots/octo-arsenal/03.png",
-      "assets/screenshots/octo-arsenal/04.png",
       "assets/screenshots/octo-arsenal/05.png"
     ]
   },
   "breach-blitz-spinoff": {
     "images": [
-      "assets/screenshots/breach-blitz-spinoff/01.png",
       "assets/screenshots/breach-blitz-spinoff/02.png",
       "assets/screenshots/breach-blitz-spinoff/03.png",
-      "assets/screenshots/breach-blitz-spinoff/04.png",
-      "assets/screenshots/breach-blitz-spinoff/05.png"
+      "assets/screenshots/breach-blitz-spinoff/04.png"
     ]
   },
   "echelle-cosmique-evolution-totale": {
@@ -430,7 +405,6 @@
       "assets/screenshots/echelle-cosmique-evolution-totale/01.png",
       "assets/screenshots/echelle-cosmique-evolution-totale/02.png",
       "assets/screenshots/echelle-cosmique-evolution-totale/03.png",
-      "assets/screenshots/echelle-cosmique-evolution-totale/04.png",
       "assets/screenshots/echelle-cosmique-evolution-totale/05.png"
     ]
   },
@@ -475,13 +449,8 @@
     "presentationReview": "pending-fidelity"
   },
   "valkyrie-sweeper-dark-siege": {
-    "images": [
-      "assets/screenshots/valkyrie-sweeper-dark-siege/01.png",
-      "assets/screenshots/valkyrie-sweeper-dark-siege/02.png",
-      "assets/screenshots/valkyrie-sweeper-dark-siege/03.png",
-      "assets/screenshots/valkyrie-sweeper-dark-siege/04.png",
-      "assets/screenshots/valkyrie-sweeper-dark-siege/05.png"
-    ]
+    "images": [],
+    "hidePreview": true
   },
   "dead-ground": {
     "images": [
@@ -503,11 +472,7 @@
   },
   "le-registre-creux-les-epreuves-du-solde": {
     "images": [
-      "assets/screenshots/le-registre-creux-les-epreuves-du-solde/01.webp",
-      "assets/screenshots/le-registre-creux-les-epreuves-du-solde/02.webp",
-      "assets/screenshots/le-registre-creux-les-epreuves-du-solde/03.webp",
-      "assets/screenshots/le-registre-creux-les-epreuves-du-solde/04.webp",
-      "assets/screenshots/le-registre-creux-les-epreuves-du-solde/05.webp"
+      "assets/screenshots/le-registre-creux-les-epreuves-du-solde/01.webp"
     ]
   },
   "echo-drive": {
@@ -541,18 +506,13 @@
     "images": [
       "assets/screenshots/fractal-chaos-recursive-rift/01.webp",
       "assets/screenshots/fractal-chaos-recursive-rift/02.webp",
-      "assets/screenshots/fractal-chaos-recursive-rift/03.webp",
-      "assets/screenshots/fractal-chaos-recursive-rift/04.webp",
-      "assets/screenshots/fractal-chaos-recursive-rift/05.webp"
+      "assets/screenshots/fractal-chaos-recursive-rift/03.webp"
     ]
   },
   "chord-of-dread": {
     "images": [
       "assets/screenshots/chord-of-dread/01.webp",
-      "assets/screenshots/chord-of-dread/02.webp",
-      "assets/screenshots/chord-of-dread/03.webp",
-      "assets/screenshots/chord-of-dread/04.webp",
-      "assets/screenshots/chord-of-dread/05.webp"
+      "assets/screenshots/chord-of-dread/02.webp"
     ]
   },
   "croq-collect-le-tresor-au-fond-du-paquet": {
@@ -575,11 +535,7 @@
   },
   "l-envers-service-de-nuit": {
     "images": [
-      "assets/screenshots/l-envers-service-de-nuit/01.webp",
-      "assets/screenshots/l-envers-service-de-nuit/02.webp",
-      "assets/screenshots/l-envers-service-de-nuit/03.webp",
-      "assets/screenshots/l-envers-service-de-nuit/04.webp",
-      "assets/screenshots/l-envers-service-de-nuit/05.webp"
+      "assets/screenshots/l-envers-service-de-nuit/01.webp"
     ]
   },
   "carrion-walk-la-faim-des-rues": {
@@ -605,18 +561,12 @@
       "assets/screenshots/l-envers-du-salut/01.webp",
       "assets/screenshots/l-envers-du-salut/02.webp",
       "assets/screenshots/l-envers-du-salut/03.webp",
-      "assets/screenshots/l-envers-du-salut/04.webp",
-      "assets/screenshots/l-envers-du-salut/05.webp"
+      "assets/screenshots/l-envers-du-salut/04.webp"
     ]
   },
   "chrono-recoil": {
-    "images": [
-      "assets/screenshots/chrono-recoil/01.webp",
-      "assets/screenshots/chrono-recoil/02.webp",
-      "assets/screenshots/chrono-recoil/03.webp",
-      "assets/screenshots/chrono-recoil/04.webp",
-      "assets/screenshots/chrono-recoil/05.webp"
-    ]
+    "images": [],
+    "hidePreview": true
   },
   "dicebound-rpg": {
     "images": [
@@ -625,7 +575,15 @@
       "assets/screenshots/dicebound-rpg/03.webp",
       "assets/screenshots/dicebound-rpg/04.webp",
       "assets/screenshots/dicebound-rpg/05.webp"
-    ]
+    ],
+    "labels": [
+      "Illustration 1",
+      "Illustration 2",
+      "Illustration 3",
+      "Illustration 4",
+      "Illustration 5"
+    ],
+    "previewLabel": "Illustration de présentation"
   },
   "fractal-chaos-studio": {
     "images": [
@@ -648,10 +606,7 @@
   "eclipse-frontline-afterfall": {
     "images": [
       "assets/screenshots/eclipse-frontline-afterfall/01.webp",
-      "assets/screenshots/eclipse-frontline-afterfall/02.webp",
-      "assets/screenshots/eclipse-frontline-afterfall/03.webp",
-      "assets/screenshots/eclipse-frontline-afterfall/04.webp",
-      "assets/screenshots/eclipse-frontline-afterfall/05.webp"
+      "assets/screenshots/eclipse-frontline-afterfall/03.webp"
     ]
   },
   "le-rocher-qui-te-connait": {
@@ -665,11 +620,7 @@
   },
   "lazarus-assembly": {
     "images": [
-      "assets/screenshots/lazarus-assembly/01.webp",
-      "assets/screenshots/lazarus-assembly/02.webp",
-      "assets/screenshots/lazarus-assembly/03.webp",
-      "assets/screenshots/lazarus-assembly/04.webp",
-      "assets/screenshots/lazarus-assembly/05.webp"
+      "assets/screenshots/lazarus-assembly/01.webp"
     ]
   },
   "encrevivante-le-livre-qui-vous-regarde": {
@@ -677,17 +628,12 @@
       "assets/screenshots/encrevivante-le-livre-qui-vous-regarde/01.webp",
       "assets/screenshots/encrevivante-le-livre-qui-vous-regarde/02.webp",
       "assets/screenshots/encrevivante-le-livre-qui-vous-regarde/03.webp",
-      "assets/screenshots/encrevivante-le-livre-qui-vous-regarde/04.webp",
-      "assets/screenshots/encrevivante-le-livre-qui-vous-regarde/05.webp"
+      "assets/screenshots/encrevivante-le-livre-qui-vous-regarde/04.webp"
     ]
   },
   "emu-simulator-la-longue-marche": {
     "images": [
-      "assets/screenshots/emu-simulator-la-longue-marche/01.webp",
-      "assets/screenshots/emu-simulator-la-longue-marche/02.webp",
-      "assets/screenshots/emu-simulator-la-longue-marche/03.webp",
-      "assets/screenshots/emu-simulator-la-longue-marche/04.webp",
-      "assets/screenshots/emu-simulator-la-longue-marche/05.webp"
+      "assets/screenshots/emu-simulator-la-longue-marche/01.webp"
     ]
   },
   "steel-stride-walker-front": {
@@ -701,11 +647,7 @@
   },
   "hearts-and-horns-maid-bar": {
     "images": [
-      "assets/screenshots/hearts-and-horns-maid-bar/01.webp",
-      "assets/screenshots/hearts-and-horns-maid-bar/02.webp",
-      "assets/screenshots/hearts-and-horns-maid-bar/03.webp",
-      "assets/screenshots/hearts-and-horns-maid-bar/04.webp",
-      "assets/screenshots/hearts-and-horns-maid-bar/05.webp"
+      "assets/screenshots/hearts-and-horns-maid-bar/01.webp"
     ]
   },
   "world-hive-wars": {
@@ -735,8 +677,7 @@
       "assets/screenshots/tiffany-pixelverse-omniverse/01.webp",
       "assets/screenshots/tiffany-pixelverse-omniverse/02.webp",
       "assets/screenshots/tiffany-pixelverse-omniverse/03.webp",
-      "assets/screenshots/tiffany-pixelverse-omniverse/04.webp",
-      "assets/screenshots/tiffany-pixelverse-omniverse/05.webp"
+      "assets/screenshots/tiffany-pixelverse-omniverse/04.webp"
     ]
   },
   "dead-feed": {
@@ -744,16 +685,12 @@
       "assets/screenshots/dead-feed/01.webp",
       "assets/screenshots/dead-feed/02.webp",
       "assets/screenshots/dead-feed/03.webp",
-      "assets/screenshots/dead-feed/04.webp",
       "assets/screenshots/dead-feed/05.webp"
     ]
   },
   "xeno-trace": {
     "images": [
       "assets/screenshots/xeno-trace/01.webp",
-      "assets/screenshots/xeno-trace/02.webp",
-      "assets/screenshots/xeno-trace/03.webp",
-      "assets/screenshots/xeno-trace/04.webp",
       "assets/screenshots/xeno-trace/05.webp"
     ]
   },
@@ -762,61 +699,41 @@
       "assets/screenshots/digirift-go/01.webp",
       "assets/screenshots/digirift-go/02.webp",
       "assets/screenshots/digirift-go/03.webp",
-      "assets/screenshots/digirift-go/04.webp",
-      "assets/screenshots/digirift-go/05.webp"
+      "assets/screenshots/digirift-go/04.webp"
     ]
   },
   "duel-spirits-worldbound": {
     "images": [
       "assets/screenshots/duel-spirits-worldbound/01.webp",
       "assets/screenshots/duel-spirits-worldbound/02.webp",
-      "assets/screenshots/duel-spirits-worldbound/03.webp",
       "assets/screenshots/duel-spirits-worldbound/04.webp",
       "assets/screenshots/duel-spirits-worldbound/05.webp"
     ]
   },
   "le-vide-doit-manger": {
-    "images": [
-      "assets/screenshots/le-vide-doit-manger/01.webp",
-      "assets/screenshots/le-vide-doit-manger/02.webp",
-      "assets/screenshots/le-vide-doit-manger/03.webp",
-      "assets/screenshots/le-vide-doit-manger/04.webp",
-      "assets/screenshots/le-vide-doit-manger/05.webp"
-    ]
+    "images": [],
+    "hidePreview": true
   },
   "la-riviere-des-absents": {
     "images": [
       "assets/screenshots/la-riviere-des-absents/01.webp",
-      "assets/screenshots/la-riviere-des-absents/02.webp",
-      "assets/screenshots/la-riviere-des-absents/03.webp",
-      "assets/screenshots/la-riviere-des-absents/04.webp",
-      "assets/screenshots/la-riviere-des-absents/05.webp"
+      "assets/screenshots/la-riviere-des-absents/04.webp"
     ]
   },
   "voie-13-peage-de-nuit": {
-    "images": [
-      "assets/screenshots/voie-13-peage-de-nuit/01.webp",
-      "assets/screenshots/voie-13-peage-de-nuit/02.webp",
-      "assets/screenshots/voie-13-peage-de-nuit/03.webp",
-      "assets/screenshots/voie-13-peage-de-nuit/04.webp",
-      "assets/screenshots/voie-13-peage-de-nuit/05.webp"
-    ]
+    "images": [],
+    "hidePreview": true
   },
   "vesper-rite-les-dettes-de-la-maison-creuse": {
     "images": [
       "assets/screenshots/vesper-rite-les-dettes-de-la-maison-creuse/01.webp",
-      "assets/screenshots/vesper-rite-les-dettes-de-la-maison-creuse/02.webp",
-      "assets/screenshots/vesper-rite-les-dettes-de-la-maison-creuse/03.webp",
-      "assets/screenshots/vesper-rite-les-dettes-de-la-maison-creuse/04.webp",
-      "assets/screenshots/vesper-rite-les-dettes-de-la-maison-creuse/05.webp"
+      "assets/screenshots/vesper-rite-les-dettes-de-la-maison-creuse/04.webp"
     ]
   },
   "tetracrypt-the-well": {
     "images": [
       "assets/screenshots/tetracrypt-the-well/01.webp",
-      "assets/screenshots/tetracrypt-the-well/02.webp",
       "assets/screenshots/tetracrypt-the-well/03.webp",
-      "assets/screenshots/tetracrypt-the-well/04.webp",
       "assets/screenshots/tetracrypt-the-well/05.webp"
     ]
   },
@@ -824,45 +741,27 @@
     "images": [
       "assets/screenshots/suture-noire-les-heritiers-du-gouffre/01.webp",
       "assets/screenshots/suture-noire-les-heritiers-du-gouffre/02.webp",
-      "assets/screenshots/suture-noire-les-heritiers-du-gouffre/03.webp",
-      "assets/screenshots/suture-noire-les-heritiers-du-gouffre/04.webp",
-      "assets/screenshots/suture-noire-les-heritiers-du-gouffre/05.webp"
+      "assets/screenshots/suture-noire-les-heritiers-du-gouffre/03.webp"
     ]
   },
   "spiralis-prototype": {
     "images": [
-      "assets/screenshots/spiralis-prototype/01.webp",
-      "assets/screenshots/spiralis-prototype/02.webp",
-      "assets/screenshots/spiralis-prototype/03.webp",
-      "assets/screenshots/spiralis-prototype/04.webp",
-      "assets/screenshots/spiralis-prototype/05.webp"
+      "assets/screenshots/spiralis-prototype/01.webp"
     ]
   },
   "souvenirs-retrouves": {
     "images": [
-      "assets/screenshots/souvenirs-retrouves/01.webp",
-      "assets/screenshots/souvenirs-retrouves/02.webp",
-      "assets/screenshots/souvenirs-retrouves/03.webp",
-      "assets/screenshots/souvenirs-retrouves/04.webp",
-      "assets/screenshots/souvenirs-retrouves/05.webp"
+      "assets/screenshots/souvenirs-retrouves/01.webp"
     ]
   },
   "soleil-mort": {
     "images": [
-      "assets/screenshots/soleil-mort/01.webp",
-      "assets/screenshots/soleil-mort/02.webp",
-      "assets/screenshots/soleil-mort/03.webp",
-      "assets/screenshots/soleil-mort/04.webp",
-      "assets/screenshots/soleil-mort/05.webp"
+      "assets/screenshots/soleil-mort/01.webp"
     ]
   },
   "snake-no-signal": {
     "images": [
-      "assets/screenshots/snake-no-signal/01.webp",
-      "assets/screenshots/snake-no-signal/02.webp",
-      "assets/screenshots/snake-no-signal/03.webp",
-      "assets/screenshots/snake-no-signal/04.webp",
-      "assets/screenshots/snake-no-signal/05.webp"
+      "assets/screenshots/snake-no-signal/01.webp"
     ]
   },
   "rift-titan-protocol": {
@@ -870,53 +769,36 @@
       "assets/screenshots/rift-titan-protocol/01.webp",
       "assets/screenshots/rift-titan-protocol/02.webp",
       "assets/screenshots/rift-titan-protocol/03.webp",
-      "assets/screenshots/rift-titan-protocol/04.webp",
-      "assets/screenshots/rift-titan-protocol/05.webp"
+      "assets/screenshots/rift-titan-protocol/04.webp"
     ]
   },
   "retro-room-prototype": {
     "images": [
       "assets/screenshots/retro-room-prototype/01.webp",
-      "assets/screenshots/retro-room-prototype/02.webp",
       "assets/screenshots/retro-room-prototype/03.webp",
-      "assets/screenshots/retro-room-prototype/04.webp",
-      "assets/screenshots/retro-room-prototype/05.webp"
+      "assets/screenshots/retro-room-prototype/04.webp"
     ]
   },
   "pulse-rail": {
     "images": [
       "assets/screenshots/pulse-rail/01.webp",
-      "assets/screenshots/pulse-rail/02.webp",
-      "assets/screenshots/pulse-rail/03.webp",
-      "assets/screenshots/pulse-rail/04.webp",
-      "assets/screenshots/pulse-rail/05.webp"
+      "assets/screenshots/pulse-rail/02.webp"
     ]
   },
   "nocturne-dead-frequency": {
     "images": [
-      "assets/screenshots/nocturne-dead-frequency/01.webp",
-      "assets/screenshots/nocturne-dead-frequency/02.webp",
-      "assets/screenshots/nocturne-dead-frequency/03.webp",
-      "assets/screenshots/nocturne-dead-frequency/04.webp",
-      "assets/screenshots/nocturne-dead-frequency/05.webp"
+      "assets/screenshots/nocturne-dead-frequency/01.webp"
     ]
   },
   "neon-rift-racers": {
     "images": [
-      "assets/screenshots/neon-rift-racers/01.webp",
-      "assets/screenshots/neon-rift-racers/02.webp",
-      "assets/screenshots/neon-rift-racers/03.webp",
-      "assets/screenshots/neon-rift-racers/04.webp",
-      "assets/screenshots/neon-rift-racers/05.webp"
+      "assets/screenshots/neon-rift-racers/01.webp"
     ]
   },
   "neon-descent": {
     "images": [
       "assets/screenshots/neon-descent/01.webp",
-      "assets/screenshots/neon-descent/02.webp",
-      "assets/screenshots/neon-descent/03.webp",
-      "assets/screenshots/neon-descent/04.webp",
-      "assets/screenshots/neon-descent/05.webp"
+      "assets/screenshots/neon-descent/04.webp"
     ]
   },
   "mr-bean-total-chaos-collection": {
@@ -952,35 +834,24 @@
   },
   "moonlit-maid-cafe-simulator": {
     "images": [
-      "assets/screenshots/moonlit-maid-cafe-simulator/01.webp",
-      "assets/screenshots/moonlit-maid-cafe-simulator/02.webp",
-      "assets/screenshots/moonlit-maid-cafe-simulator/03.webp",
-      "assets/screenshots/moonlit-maid-cafe-simulator/04.webp",
-      "assets/screenshots/moonlit-maid-cafe-simulator/05.webp"
+      "assets/screenshots/moonlit-maid-cafe-simulator/01.webp"
     ]
   },
   "meme-battle-internet-legends": {
     "images": [
       "assets/screenshots/meme-battle-internet-legends/01.webp",
       "assets/screenshots/meme-battle-internet-legends/02.webp",
-      "assets/screenshots/meme-battle-internet-legends/03.webp",
-      "assets/screenshots/meme-battle-internet-legends/04.webp",
-      "assets/screenshots/meme-battle-internet-legends/05.webp"
+      "assets/screenshots/meme-battle-internet-legends/03.webp"
     ]
   },
   "manga-break-le-dernier-brouillon": {
     "images": [
-      "assets/screenshots/manga-break-le-dernier-brouillon/01.webp",
-      "assets/screenshots/manga-break-le-dernier-brouillon/02.webp",
-      "assets/screenshots/manga-break-le-dernier-brouillon/03.webp",
-      "assets/screenshots/manga-break-le-dernier-brouillon/04.webp",
-      "assets/screenshots/manga-break-le-dernier-brouillon/05.webp"
+      "assets/screenshots/manga-break-le-dernier-brouillon/01.webp"
     ]
   },
   "kidz-tv-after-hours": {
     "images": [
       "assets/screenshots/kidz-tv-after-hours/01.webp",
-      "assets/screenshots/kidz-tv-after-hours/02.webp",
       "assets/screenshots/kidz-tv-after-hours/03.webp",
       "assets/screenshots/kidz-tv-after-hours/04.webp",
       "assets/screenshots/kidz-tv-after-hours/05.webp"
@@ -988,16 +859,12 @@
   },
   "harmonic-terraform": {
     "images": [
-      "assets/screenshots/harmonic-terraform/01.webp",
       "assets/screenshots/harmonic-terraform/02.webp",
-      "assets/screenshots/harmonic-terraform/03.webp",
-      "assets/screenshots/harmonic-terraform/04.webp",
-      "assets/screenshots/harmonic-terraform/05.webp"
+      "assets/screenshots/harmonic-terraform/04.webp"
     ]
   },
   "gamevault-room-3d": {
     "images": [
-      "assets/screenshots/gamevault-room-3d/01.webp",
       "assets/screenshots/gamevault-room-3d/02.webp",
       "assets/screenshots/gamevault-room-3d/03.webp",
       "assets/screenshots/gamevault-room-3d/04.webp",
@@ -1015,29 +882,17 @@
   },
   "bounce-arena-prototype-fan-jouable": {
     "images": [
-      "assets/screenshots/bounce-arena-prototype-fan-jouable/01.webp",
-      "assets/screenshots/bounce-arena-prototype-fan-jouable/02.webp",
-      "assets/screenshots/bounce-arena-prototype-fan-jouable/03.webp",
-      "assets/screenshots/bounce-arena-prototype-fan-jouable/04.webp",
-      "assets/screenshots/bounce-arena-prototype-fan-jouable/05.webp"
+      "assets/screenshots/bounce-arena-prototype-fan-jouable/01.webp"
     ]
   },
   "black-signal-bastion-zero": {
     "images": [
-      "assets/screenshots/black-signal-bastion-zero/01.webp",
-      "assets/screenshots/black-signal-bastion-zero/02.webp",
-      "assets/screenshots/black-signal-bastion-zero/03.webp",
-      "assets/screenshots/black-signal-bastion-zero/04.webp",
-      "assets/screenshots/black-signal-bastion-zero/05.webp"
+      "assets/screenshots/black-signal-bastion-zero/01.webp"
     ]
   },
   "astral-dominion": {
     "images": [
-      "assets/screenshots/astral-dominion/01.webp",
-      "assets/screenshots/astral-dominion/02.webp",
-      "assets/screenshots/astral-dominion/03.webp",
-      "assets/screenshots/astral-dominion/04.webp",
-      "assets/screenshots/astral-dominion/05.webp"
+      "assets/screenshots/astral-dominion/01.webp"
     ]
   },
   "arcade-null-high-score-protocol": {
@@ -1045,16 +900,12 @@
       "assets/screenshots/arcade-null-high-score-protocol/01.webp",
       "assets/screenshots/arcade-null-high-score-protocol/02.webp",
       "assets/screenshots/arcade-null-high-score-protocol/03.webp",
-      "assets/screenshots/arcade-null-high-score-protocol/04.webp",
       "assets/screenshots/arcade-null-high-score-protocol/05.webp"
     ]
   },
   "good-morning-hollowbrook": {
     "images": [
       "assets/screenshots/good-morning-hollowbrook/01.webp",
-      "assets/screenshots/good-morning-hollowbrook/02.webp",
-      "assets/screenshots/good-morning-hollowbrook/03.webp",
-      "assets/screenshots/good-morning-hollowbrook/04.webp",
       "assets/screenshots/good-morning-hollowbrook/05.webp"
     ]
   },
@@ -1063,17 +914,12 @@
       "assets/screenshots/petits-poissons-red-tide/01.webp",
       "assets/screenshots/petits-poissons-red-tide/02.webp",
       "assets/screenshots/petits-poissons-red-tide/03.webp",
-      "assets/screenshots/petits-poissons-red-tide/04.webp",
-      "assets/screenshots/petits-poissons-red-tide/05.webp"
+      "assets/screenshots/petits-poissons-red-tide/04.webp"
     ]
   },
   "brigade-premier-degre": {
     "images": [
-      "assets/screenshots/brigade-premier-degre/01.webp",
-      "assets/screenshots/brigade-premier-degre/02.webp",
-      "assets/screenshots/brigade-premier-degre/03.webp",
-      "assets/screenshots/brigade-premier-degre/04.webp",
-      "assets/screenshots/brigade-premier-degre/05.webp"
+      "assets/screenshots/brigade-premier-degre/01.webp"
     ]
   },
   "umbra-les-heures-noires": {
@@ -1087,11 +933,7 @@
   },
   "nocturne-signal": {
     "images": [
-      "assets/screenshots/nocturne-signal/01.webp",
-      "assets/screenshots/nocturne-signal/02.webp",
-      "assets/screenshots/nocturne-signal/03.webp",
-      "assets/screenshots/nocturne-signal/04.webp",
-      "assets/screenshots/nocturne-signal/05.webp"
+      "assets/screenshots/nocturne-signal/01.webp"
     ]
   },
   "terra-testudo-les-mondes-dos": {
@@ -1105,21 +947,12 @@
   },
   "strike-command-desert-thunder": {
     "images": [
-      "assets/screenshots/strike-command-desert-thunder/01.webp",
-      "assets/screenshots/strike-command-desert-thunder/02.webp",
-      "assets/screenshots/strike-command-desert-thunder/03.webp",
-      "assets/screenshots/strike-command-desert-thunder/04.webp",
-      "assets/screenshots/strike-command-desert-thunder/05.webp"
+      "assets/screenshots/strike-command-desert-thunder/01.webp"
     ]
   },
   "intravore": {
-    "images": [
-      "assets/screenshots/intravore/01.webp",
-      "assets/screenshots/intravore/02.webp",
-      "assets/screenshots/intravore/03.webp",
-      "assets/screenshots/intravore/04.webp",
-      "assets/screenshots/intravore/05.webp"
-    ]
+    "images": [],
+    "hidePreview": true
   },
   "nexus-of-torment": {
     "images": [
@@ -1128,7 +961,15 @@
       "assets/screenshots/nexus-of-torment/03.webp",
       "assets/screenshots/nexus-of-torment/04.webp",
       "assets/screenshots/nexus-of-torment/05.webp"
-    ]
+    ],
+    "labels": [
+      "Illustration 1",
+      "Illustration 2",
+      "Illustration 3",
+      "Illustration 4",
+      "Illustration 5"
+    ],
+    "previewLabel": "Illustration de présentation"
   },
   "jawa-the-duskmen": {
     "images": [
@@ -1137,7 +978,15 @@
       "assets/screenshots/jawa-the-duskmen/03.webp",
       "assets/screenshots/jawa-the-duskmen/04.webp",
       "assets/screenshots/jawa-the-duskmen/05.webp"
-    ]
+    ],
+    "labels": [
+      "Illustration 1",
+      "Illustration 2",
+      "Illustration 3",
+      "Illustration 4",
+      "Illustration 5"
+    ],
+    "previewLabel": "Illustration de présentation"
   },
   "mecha-overdrive": {
     "images": [
@@ -1146,7 +995,15 @@
       "assets/screenshots/mecha-overdrive/03.webp",
       "assets/screenshots/mecha-overdrive/04.webp",
       "assets/screenshots/mecha-overdrive/05.webp"
-    ]
+    ],
+    "labels": [
+      "Illustration 1",
+      "Illustration 2",
+      "Illustration 3",
+      "Illustration 4",
+      "Illustration 5"
+    ],
+    "previewLabel": "Illustration de présentation"
   },
   "spermatozoid-kart-omega": {
     "images": [
@@ -1155,7 +1012,15 @@
       "assets/screenshots/spermatozoid-kart-omega/03.webp",
       "assets/screenshots/spermatozoid-kart-omega/04.webp",
       "assets/screenshots/spermatozoid-kart-omega/05.webp"
-    ]
+    ],
+    "labels": [
+      "Illustration 1",
+      "Illustration 2",
+      "Illustration 3",
+      "Illustration 4",
+      "Illustration 5"
+    ],
+    "previewLabel": "Illustration de présentation"
   },
   "riff-rush": {
     "images": [
@@ -1164,7 +1029,15 @@
       "assets/screenshots/riff-rush/03.webp",
       "assets/screenshots/riff-rush/04.webp",
       "assets/screenshots/riff-rush/05.webp"
-    ]
+    ],
+    "labels": [
+      "Illustration 1",
+      "Illustration 2",
+      "Illustration 3",
+      "Illustration 4",
+      "Illustration 5"
+    ],
+    "previewLabel": "Illustration de présentation"
   },
   "backrooms-liminal-escape": {
     "images": [
@@ -1176,13 +1049,8 @@
     ]
   },
   "malaise-party": {
-    "images": [
-      "assets/screenshots/malaise-party/01.webp",
-      "assets/screenshots/malaise-party/02.webp",
-      "assets/screenshots/malaise-party/03.webp",
-      "assets/screenshots/malaise-party/04.webp",
-      "assets/screenshots/malaise-party/05.webp"
-    ]
+    "images": [],
+    "hidePreview": true
   },
   "neon-clash-arena-protocol": {
     "images": [
@@ -1191,16 +1059,17 @@
       "assets/screenshots/neon-clash-arena-protocol/03.webp",
       "assets/screenshots/neon-clash-arena-protocol/04.webp",
       "assets/screenshots/neon-clash-arena-protocol/05.webp"
-    ]
+    ],
+    "hidePreview": true
   },
   "planck-antimatter-dominion": {
     "images": [
       "assets/screenshots/planck-antimatter-dominion/01.webp",
       "assets/screenshots/planck-antimatter-dominion/02.webp",
       "assets/screenshots/planck-antimatter-dominion/03.webp",
-      "assets/screenshots/planck-antimatter-dominion/04.webp",
-      "assets/screenshots/planck-antimatter-dominion/05.webp"
-    ]
+      "assets/screenshots/planck-antimatter-dominion/04.webp"
+    ],
+    "hidePreview": true
   },
   "the-house-of-the-dead-25d": {
     "images": [
@@ -1209,7 +1078,8 @@
       "assets/screenshots/the-house-of-the-dead-25d/03.webp",
       "assets/screenshots/the-house-of-the-dead-25d/04.webp",
       "assets/screenshots/the-house-of-the-dead-25d/05.webp"
-    ]
+    ],
+    "hidePreview": true
   },
   "gearstorm-boss-circuit": {
     "images": [
@@ -1294,7 +1164,6 @@
   },
   "veilbound-les-visages-du-monde-brise": {
     "images": [
-      "assets/screenshots/veilbound-les-visages-du-monde-brise/01.png",
       "assets/screenshots/veilbound-les-visages-du-monde-brise/02.png",
       "assets/screenshots/veilbound-les-visages-du-monde-brise/03.png",
       "assets/screenshots/veilbound-les-visages-du-monde-brise/04.png",
@@ -1344,11 +1213,11 @@
   "echobound": {
     "images": [
       "assets/screenshots/echobound/01.png",
-      "assets/screenshots/echobound/02.png",
       "assets/screenshots/echobound/03.png",
       "assets/screenshots/echobound/04.png",
       "assets/screenshots/echobound/05.png"
-    ]
+    ],
+    "hidePreview": true
   },
   "deadwall-last-enclosure": {
     "images": [
@@ -1858,6 +1727,14 @@
     "mediaPendingReview": true
   },
   "armax-relay-clash": {
+    "images": [],
+    "mediaPendingReview": true
+  },
+  "tempo-bounty-hunter": {
+    "images": [],
+    "mediaPendingReview": true
+  },
+  "the-interview": {
     "images": [],
     "mediaPendingReview": true
   }

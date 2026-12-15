@@ -1,0 +1,145 @@
+{
+  "id": "malaise-party",
+  "url": "https://malaise-party.vercel.app/",
+  "version": "2.0.0",
+  "deployment": "dpl_48yQT8j13Skf8TbjASTMYvNgpCRF",
+  "capturedOn": "2026-12-15",
+  "route": [
+    "Je comprends",
+    "Nouvelle émission",
+    "Allumer les caméras",
+    "Lancer l’émission",
+    "Je suis prêt",
+    "Lancer le dé d’os"
+  ],
+  "sources": [
+    {
+      "url": "https://malaise-party.vercel.app/",
+      "type": "text/html; charset=utf-8",
+      "sha256": "fbf1b3c8839c1eb9551ddad7b4f4b0a554f68f9c3beb26fef6272eb35f8ad6cc"
+    },
+    {
+      "url": "https://malaise-party.vercel.app/public/favicon.svg",
+      "type": "image/svg+xml",
+      "sha256": "f9b52c7b27281b1193822ec3874b030c3267dd7bfdba89d0ec8d7bbb5f64da21"
+    },
+    {
+      "url": "https://malaise-party.vercel.app/src/game/audio.js",
+      "type": "application/javascript; charset=utf-8",
+      "sha256": "52330d771c476906acda6be7f23f98baa02f832f5559c06b5ba4320522dfa0a9"
+    },
+    {
+      "url": "https://malaise-party.vercel.app/src/game/content.js",
+      "type": "application/javascript; charset=utf-8",
+      "sha256": "d110ebee297a8a5ff5708ba59cbee2e498573d5066f3193d452a66e95ea76a5a"
+    },
+    {
+      "url": "https://malaise-party.vercel.app/src/game/core.js",
+      "type": "application/javascript; charset=utf-8",
+      "sha256": "69dea520fa81a46ebb730747d9a90f4fcefce33e229f89e54d2fa0b8c0d29d67"
+    },
+    {
+      "url": "https://malaise-party.vercel.app/src/game/game.js",
+      "type": "application/javascript; charset=utf-8",
+      "sha256": "1b92cdd26c876f69306546eeb3637b05eb45bfbf34eee58436fca8ac9fb69bd2"
+    },
+    {
+      "url": "https://malaise-party.vercel.app/src/game/minigames.js",
+      "type": "application/javascript; charset=utf-8",
+      "sha256": "d7c9f0b6b7aca42ed8f7e6f356dc4477577b3823193edb504493ccdee5b61dba"
+    },
+    {
+      "url": "https://malaise-party.vercel.app/src/game/progression.js",
+      "type": "application/javascript; charset=utf-8",
+      "sha256": "f3586d1f8a0be7947c4a279404eba802c34e0ac5e466ed27fa6cb7e1c556170f"
+    },
+    {
+      "url": "https://malaise-party.vercel.app/src/game/storage.js",
+      "type": "application/javascript; charset=utf-8",
+      "sha256": "2250e2a5fa138facca9afd7d6d01f40cfe79a4b2b055851bb08f0c65f02b474a"
+    },
+    {
+      "url": "https://malaise-party.vercel.app/src/game/ui.js",
+      "type": "application/javascript; charset=utf-8",
+      "sha256": "5eb40a0b94a1687658935a208b4c0be1317db841b6432e7d5385140d8724bd71"
+    },
+    {
+      "url": "https://malaise-party.vercel.app/src/main.js",
+      "type": "application/javascript; charset=utf-8",
+      "sha256": "fee64d4c09467e3f69fec5ce8acdcd724f84734a549a3dd1b0b2f5339bccf8e3"
+    },
+    {
+      "url": "https://malaise-party.vercel.app/src/styles.css",
+      "type": "text/css; charset=utf-8",
+      "sha256": "2420fafcff19ca885472eedef7a4e7202eaef2fdb6586b00ce3bc851c8d04141"
+    }
+  ],
+  "media": {
+    "id": "malaise-party",
+    "asset": "assets/covers/malaise-party.webp",
+    "label": "Le Studio des Absents · écran titre de la version 2.0.0",
+    "source": "https://malaise-party.vercel.app/",
+    "sha256": "51645ca6313451427800b34a50dbc2957115bb545d2ace765ff208e9491e9df7",
+    "capturedOn": "2026-12-15",
+    "captureMethod": "Chromium, interface du jeu v2.0.0, fichiers de production chargés depuis un cache HTTP local sans modification.",
+    "masterSha256": "d2bfa0866c54a23e9b2eeb580daa299adf689616d5da2104464cddbd5c307abc",
+    "nativeDimensions": [
+      2048,
+      1152
+    ],
+    "scenes": [
+      {
+        "asset": "assets/screenshots/malaise-party/casting-v2.webp",
+        "label": "Le casting de la saison · quatre candidats et leurs rôles",
+        "source": "https://malaise-party.vercel.app/",
+        "sha256": "6c4e32daf810820f2556348bc8e8c0994799fbc1e42218964ee86feefd1d06ad",
+        "originalDimensions": [
+          1440,
+          900
+        ],
+        "capturedOn": "2026-12-15",
+        "captureMethod": "Chromium, interface du jeu v2.0.0, fichiers de production chargés depuis un cache HTTP local sans modification.",
+        "masterSha256": "175f9350882e5c2b2ae3c91deb796bf2f0ab354f59f4a7635bb3c0eb5dfd095b"
+      },
+      {
+        "asset": "assets/screenshots/malaise-party/regles-v2.webp",
+        "label": "Bande maîtresse 00 · les règles du Studio des Absents",
+        "source": "https://malaise-party.vercel.app/",
+        "sha256": "0de36e291276eb5befc51a867db517791ff32b9725ba549ab4cb055208dd7163",
+        "originalDimensions": [
+          1440,
+          900
+        ],
+        "capturedOn": "2026-12-15",
+        "captureMethod": "Chromium, interface du jeu v2.0.0, fichiers de production chargés depuis un cache HTTP local sans modification.",
+        "masterSha256": "611406a4446bf1fcec5548b918ad1bd376c1256aa32cca663cbc46b717d0f395"
+      },
+      {
+        "asset": "assets/screenshots/malaise-party/plateau-v2.webp",
+        "label": "Première manche · le plateau et les candidats en direct",
+        "source": "https://malaise-party.vercel.app/",
+        "sha256": "ab536eaf0068e0b78d9327cf4cd3783397018cb3bfe251bdb54455af85d6b5ae",
+        "originalDimensions": [
+          1440,
+          900
+        ],
+        "capturedOn": "2026-12-15",
+        "captureMethod": "Chromium, interface du jeu v2.0.0, fichiers de production chargés depuis un cache HTTP local sans modification.",
+        "masterSha256": "a22278f70a63a5ea36c9ea08558010c2222b942d41df3e7c1017ab7749ed0836"
+      },
+      {
+        "asset": "assets/screenshots/malaise-party/de-v2.webp",
+        "label": "La loge vide · premier lancer de la Survivante",
+        "source": "https://malaise-party.vercel.app/",
+        "sha256": "1f069f3e946f8d513636c1c35642782669d23f393bcf60006612ee7c2f344948",
+        "originalDimensions": [
+          1440,
+          900
+        ],
+        "capturedOn": "2026-12-15",
+        "captureMethod": "Chromium, interface du jeu v2.0.0, fichiers de production chargés depuis un cache HTTP local sans modification.",
+        "masterSha256": "9fc4e673c82406055a89f2236c1e013dd8a50addd9f57f64c2ae3ef229b480b0"
+      }
+    ]
+  }
+}

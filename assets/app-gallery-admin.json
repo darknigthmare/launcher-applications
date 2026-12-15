@@ -1,5 +1,5 @@
 {
-  "purpose": "Anciennes illustrations du launcher, à charger uniquement à l'ouverture du mode édition local. Les images restent publiquement accessibles tant que le dépôt et les fichiers Vercel le sont.",
+  "purpose": "Archives publiques du mode édition et de dev.html. Les visuels retirés du catalogue restent consultables en taille originale.",
   "previousPresentations": {
     "adhd-rpg": "assets/presentations/previous/adhd-rpg.png",
     "multiverse-breach": "assets/presentations/previous/multiverse-breach.png",
@@ -189,5 +189,2405 @@
     "cainos": "assets/previews/previous/cainos.jpg",
     "avp-hunt-hive-tcg": "assets/previews/previous/avp-hunt-hive-tcg.png",
     "vortex-command": "assets/previews/previous/vortex-command.jpg"
+  },
+  "retired": [
+    {
+      "id": "yautja-la-longue-chasse",
+      "kind": "Couverture",
+      "asset": "assets/archives/1.21/yautja-la-longue-chasse.webp",
+      "label": "The PIT · Jungle Hunter",
+      "sha256": "412bb04a748efccea8e06f95f19b305b8bef3c45eda0ea07ae514994b05c9f92",
+      "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/main/public/game/assets/v23/pit/fighters/jungle-hunter-key-art.webp"
+    },
+    {
+      "id": "the-house-of-the-dead-25d",
+      "kind": "Couverture",
+      "asset": "assets/archives/1.21/the-house-of-the-dead-25d.webp",
+      "label": "Dossier Curien · la cour du manoir",
+      "sha256": "9a500cf5b361b255dcfeffee36fab5f24f1e54d1bdc1c6c16c5ca606c4242c6c",
+      "source": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/figures/court_preview.jpg"
+    },
+    {
+      "id": "cainos",
+      "kind": "Couverture",
+      "asset": "assets/archives/1.21/cainos.webp",
+      "label": "Encore — quatorze combattants et douze arènes",
+      "sha256": "0178efb551d4dfed42da8116fc7420f8150ea35995f299f9410e260453d86517",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/cainos/04.png"
+    },
+    {
+      "id": "death-stranding-2d",
+      "kind": "Couverture",
+      "asset": "assets/archives/1.21/death-stranding-2d.webp",
+      "label": "Échos de la Grève · combat en équipe",
+      "sha256": "933dbf4ed235f79de847b6c6feb35291220135d5f8bc9a53df9fad762b61dd77",
+      "source": "https://raw.githubusercontent.com/darknigthmare/Death-Stranding-2D/main/docs/combat/production/20261127-team-gameplay/team-renders/two-teams-ready.webp"
+    },
+    {
+      "id": "sg2d-expedition",
+      "kind": "Couverture",
+      "asset": "assets/archives/1.21/sg2d-expedition.webp",
+      "label": "Porte des étoiles · décor du menu de SG2D: Legacy Command",
+      "sha256": "3e0cd7845688d5f7f518fcb7bf53603517346ea2ca2e7e7bb49ad63f5a268336",
+      "source": "https://sg2d.vercel.app/index.pck"
+    },
+    {
+      "id": "umbrella-hive-manager",
+      "kind": "Capture",
+      "asset": "assets/screenshots/umbrella-hive-manager/03.png",
+      "label": "Écran de transition presque noir",
+      "sha256": "b91bccee51d66e492d78b2ed7b0b2348ca432e11e75c6e9171911a9d91c246cb"
+    },
+    {
+      "id": "catrpg-neuf-royaumes",
+      "kind": "Capture",
+      "asset": "assets/screenshots/catrpg-neuf-royaumes/02.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "05223409eb75d24fa74f9d370cc94472d01770be0bf323516f356dbdebcc1fae"
+    },
+    {
+      "id": "catrpg-neuf-royaumes",
+      "kind": "Capture",
+      "asset": "assets/screenshots/catrpg-neuf-royaumes/03.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "8379183623351eac234fb184d5374a706119952e367bf9b00ae6760a5f2f8ae2"
+    },
+    {
+      "id": "catrpg-neuf-royaumes",
+      "kind": "Capture",
+      "asset": "assets/screenshots/catrpg-neuf-royaumes/04.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "7b25c962d51115a42c7422a51b34c5cde8531a8938b581d1a7d8486db52886db"
+    },
+    {
+      "id": "catrpg-neuf-royaumes",
+      "kind": "Capture",
+      "asset": "assets/screenshots/catrpg-neuf-royaumes/05.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "25c24601d1e3fd8e311ad38cf89f6c3b3bde3924ff4444af8f5feaa37e8e0ea4"
+    },
+    {
+      "id": "catrpg-neuf-royaumes",
+      "kind": "Capture",
+      "asset": "assets/screenshots/catrpg-neuf-royaumes/01.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "5fc03cfc6bff68d0601d5abc69ce69b1e830629671d47ecba9cc0ad31bb6a55f"
+    },
+    {
+      "id": "catrpg-neuf-royaumes",
+      "kind": "Aperçu",
+      "asset": "assets/previews/catrpg-neuf-royaumes.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "4fe9dce7827a109f1212359d1e7970734ff8abad02bd9e95a07751d8d19553a4"
+    },
+    {
+      "id": "breach-blitz-spinoff",
+      "kind": "Capture",
+      "asset": "assets/screenshots/breach-blitz-spinoff/05.png",
+      "label": "Même écran de liaison que la troisième vue",
+      "sha256": "35506130cafa52fb88c738f601be6e12683ddfc7c7874fe02894689906126fd4"
+    },
+    {
+      "id": "breach-blitz-spinoff",
+      "kind": "Capture",
+      "asset": "assets/screenshots/breach-blitz-spinoff/01.png",
+      "label": "Vue utilisée en couverture",
+      "sha256": "ff1a572cc4476416ca1bcc5a94ff2bb8e6b5218cf2ea6e934e9777fca7070dc4"
+    },
+    {
+      "id": "valkyrie-sweeper-dark-siege",
+      "kind": "Capture",
+      "asset": "assets/screenshots/valkyrie-sweeper-dark-siege/01.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "1f094249fd56581c8743e99aac496b3d3cefeff1b586fa60c4b89405f607b639"
+    },
+    {
+      "id": "valkyrie-sweeper-dark-siege",
+      "kind": "Capture",
+      "asset": "assets/screenshots/valkyrie-sweeper-dark-siege/02.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "70e01c78b48dd51fc45b35217e713971e5ce9be1336e050d8a98da4f628212d4"
+    },
+    {
+      "id": "valkyrie-sweeper-dark-siege",
+      "kind": "Capture",
+      "asset": "assets/screenshots/valkyrie-sweeper-dark-siege/03.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "11dd1f67e381307d3ed113441640b6c16e73338ab71910f220e057e7bfc7d4a8"
+    },
+    {
+      "id": "valkyrie-sweeper-dark-siege",
+      "kind": "Capture",
+      "asset": "assets/screenshots/valkyrie-sweeper-dark-siege/04.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "4a6fcea0bd8e34515c4d33ac5964b748f4031f4c461250b20b660fdb7ba21be9"
+    },
+    {
+      "id": "valkyrie-sweeper-dark-siege",
+      "kind": "Capture",
+      "asset": "assets/screenshots/valkyrie-sweeper-dark-siege/05.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "a1487bd986ab01651c49de0c6cd10ed9ed02fa82b1f46ae0904dd4639752fbde"
+    },
+    {
+      "id": "valkyrie-sweeper-dark-siege",
+      "kind": "Aperçu",
+      "asset": "assets/previews/valkyrie-sweeper-dark-siege.jpg",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "5d184b2fbbc2f04195393ac664c0c9462289f797a826fd7b8520e9514f09dba2"
+    },
+    {
+      "id": "echobound",
+      "kind": "Aperçu",
+      "asset": "assets/previews/echobound.png",
+      "label": "Illustration identique au concept de présentation",
+      "sha256": "cbebc09195d01b84a84de424cd56bb36005132c3605b31130680c43cc3954484"
+    },
+    {
+      "id": "echobound",
+      "kind": "Capture",
+      "asset": "assets/screenshots/echobound/02.png",
+      "label": "Vue utilisée en couverture",
+      "sha256": "9efc082074dec30d9133c9a8b1e0ab003b3891d358e6972467b5dd390163584c"
+    },
+    {
+      "id": "le-registre-creux-les-epreuves-du-solde",
+      "kind": "Capture",
+      "asset": "assets/screenshots/le-registre-creux-les-epreuves-du-solde/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "ebb91e01cad5aa9f49572c44b0ea5fc580ee927eb7bb1a0d4d27f8f7f7323a4a"
+    },
+    {
+      "id": "le-registre-creux-les-epreuves-du-solde",
+      "kind": "Capture",
+      "asset": "assets/screenshots/le-registre-creux-les-epreuves-du-solde/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "1941c9c953dd7650d0bf457109374b25175f4b10177031bf430bb14d48edaa6c"
+    },
+    {
+      "id": "le-registre-creux-les-epreuves-du-solde",
+      "kind": "Capture",
+      "asset": "assets/screenshots/le-registre-creux-les-epreuves-du-solde/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "54b1af5285bfec8c4fe6f16576064806c274fde5a5b6205ca061dc9ebbb489a9"
+    },
+    {
+      "id": "le-registre-creux-les-epreuves-du-solde",
+      "kind": "Capture",
+      "asset": "assets/screenshots/le-registre-creux-les-epreuves-du-solde/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "de20f724027936a250b7da607bc19387a6bc6aab7003471d5159a15dadd46ebd"
+    },
+    {
+      "id": "fractal-chaos-recursive-rift",
+      "kind": "Capture",
+      "asset": "assets/screenshots/fractal-chaos-recursive-rift/05.webp",
+      "label": "Écran d’initialisation",
+      "sha256": "1af4d073e457bdbc4391be62f2e1bfcd42b005b8e20c99fda4fcd2ef41755360"
+    },
+    {
+      "id": "fractal-chaos-recursive-rift",
+      "kind": "Capture",
+      "asset": "assets/screenshots/fractal-chaos-recursive-rift/04.webp",
+      "label": "Vue utilisée en couverture",
+      "sha256": "fbf9337b6a309cb3d5e9c6954a3366d2bf78969457f92e835bda0860f14954d8"
+    },
+    {
+      "id": "chord-of-dread",
+      "kind": "Capture",
+      "asset": "assets/screenshots/chord-of-dread/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "0d3d9dc1747dc0effdd597aca65e32494d520bcaa54535c503e36d432a015fd1"
+    },
+    {
+      "id": "chord-of-dread",
+      "kind": "Capture",
+      "asset": "assets/screenshots/chord-of-dread/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "2febbbca0fcccb4efbd051c8b2fade99d4b0e78871db11ae3b73d921663b7274"
+    },
+    {
+      "id": "chord-of-dread",
+      "kind": "Capture",
+      "asset": "assets/screenshots/chord-of-dread/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "3d09e6825e02ecbbced075d793d1a945682adb44442bab44ac3112ad3787d0ff"
+    },
+    {
+      "id": "l-envers-service-de-nuit",
+      "kind": "Capture",
+      "asset": "assets/screenshots/l-envers-service-de-nuit/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "63b3a0b980efdc880c9da160ec3bb8090e23d2ea2dd6b523114233803b35714e"
+    },
+    {
+      "id": "l-envers-service-de-nuit",
+      "kind": "Capture",
+      "asset": "assets/screenshots/l-envers-service-de-nuit/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "198b355236531fb0b87ddc71ce49259983579d11a6f11d76511d6fa536ffc6f6"
+    },
+    {
+      "id": "l-envers-service-de-nuit",
+      "kind": "Capture",
+      "asset": "assets/screenshots/l-envers-service-de-nuit/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "531494c30e6a33cad76aecaeafd08bd036dc6d32c0a4cc902e3d18abdbb46f6e"
+    },
+    {
+      "id": "l-envers-service-de-nuit",
+      "kind": "Capture",
+      "asset": "assets/screenshots/l-envers-service-de-nuit/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "5abe49254c6522921f5071c43aff48f19e3149aeca1ca4e1fe57ce0f5add192b"
+    },
+    {
+      "id": "chrono-recoil",
+      "kind": "Capture",
+      "asset": "assets/screenshots/chrono-recoil/02.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "b09e2191456dce2b4f0f09ca0875f644aa2ce7ec7a355cdb51116036791b815a"
+    },
+    {
+      "id": "chrono-recoil",
+      "kind": "Capture",
+      "asset": "assets/screenshots/chrono-recoil/03.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "28527e83e1b2f71510b5740516155ca8da59388602d44b2b2082ffd286063b31"
+    },
+    {
+      "id": "chrono-recoil",
+      "kind": "Capture",
+      "asset": "assets/screenshots/chrono-recoil/04.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "8d5c5f2faf5f3850091253b311e6f32e21aedd514adf2c8ef8a5830f1610c598"
+    },
+    {
+      "id": "chrono-recoil",
+      "kind": "Capture",
+      "asset": "assets/screenshots/chrono-recoil/05.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "14b2b932aa3321b25f4d50e2b4b3c797d23206d7c5a0f3e2fc8ff41cdbc56527"
+    },
+    {
+      "id": "chrono-recoil",
+      "kind": "Capture",
+      "asset": "assets/screenshots/chrono-recoil/01.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "69f148104322c88103873f56703763a3f324c4a711f1cf59b964edbb04284c37"
+    },
+    {
+      "id": "chrono-recoil",
+      "kind": "Aperçu",
+      "asset": "assets/previews/chrono-recoil.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "6fd66d63cdc2d158ef7c722b4bb6cd0316211bb7a229e65552da14d051cc50ab"
+    },
+    {
+      "id": "eclipse-frontline-afterfall",
+      "kind": "Capture",
+      "asset": "assets/screenshots/eclipse-frontline-afterfall/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "b5e7c958375b5388f629581a6df5c71b7ab30ec4f5c20b4c6aea68a22558a282"
+    },
+    {
+      "id": "eclipse-frontline-afterfall",
+      "kind": "Capture",
+      "asset": "assets/screenshots/eclipse-frontline-afterfall/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "593e03e7286dd1c053899515386b25f8187056efd978f4952b6c967221644710"
+    },
+    {
+      "id": "eclipse-frontline-afterfall",
+      "kind": "Capture",
+      "asset": "assets/screenshots/eclipse-frontline-afterfall/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "80fe1617b8dd6b19d9cd3ecee0b0ea4d7240c4f1a1cbed04e2152760a4e8ae9f"
+    },
+    {
+      "id": "lazarus-assembly",
+      "kind": "Capture",
+      "asset": "assets/screenshots/lazarus-assembly/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "abf96380ad1a978b17c90198376160a6283d2e0bd4cfcff48356d5c4d82e875b"
+    },
+    {
+      "id": "lazarus-assembly",
+      "kind": "Capture",
+      "asset": "assets/screenshots/lazarus-assembly/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "ad26ef0820f1063288c2c057a1edcd4c55df1df290d2f0e0f1987bd5bdfec1f6"
+    },
+    {
+      "id": "lazarus-assembly",
+      "kind": "Capture",
+      "asset": "assets/screenshots/lazarus-assembly/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "0dadefbab9cf257b6633b4e1fd79ab357a566f3b52a5bdcf39e0ced35a8f7b23"
+    },
+    {
+      "id": "lazarus-assembly",
+      "kind": "Capture",
+      "asset": "assets/screenshots/lazarus-assembly/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "13eb1c4ee0ff2f55832dcf0681fd2da17afe822d34bac2fb613dcecf347740c2"
+    },
+    {
+      "id": "encrevivante-le-livre-qui-vous-regarde",
+      "kind": "Capture",
+      "asset": "assets/screenshots/encrevivante-le-livre-qui-vous-regarde/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "39edb6544787f176b90819430daa90fa8e0f68574d57e23ed6ee24820b51f32a"
+    },
+    {
+      "id": "emu-simulator-la-longue-marche",
+      "kind": "Capture",
+      "asset": "assets/screenshots/emu-simulator-la-longue-marche/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "48a476d32938f1e6b944baaa9bf40a9e865ca39eb28169d6f65dffffa7674f32"
+    },
+    {
+      "id": "emu-simulator-la-longue-marche",
+      "kind": "Capture",
+      "asset": "assets/screenshots/emu-simulator-la-longue-marche/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "6656bd8dd6cce34e5aa9be41eb1b2ede6f755bb6320eb11066a43f5464fea2ab"
+    },
+    {
+      "id": "emu-simulator-la-longue-marche",
+      "kind": "Capture",
+      "asset": "assets/screenshots/emu-simulator-la-longue-marche/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "6f37a1a1dfabc7306c9e27a69845ebc1a3f0369f03ac81f1bad2354179d1ae7f"
+    },
+    {
+      "id": "emu-simulator-la-longue-marche",
+      "kind": "Capture",
+      "asset": "assets/screenshots/emu-simulator-la-longue-marche/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "ad976e1881c8f44c7a0a4a0611bb4c6db2048e5351ed6448a3ae18dd461e5258"
+    },
+    {
+      "id": "hearts-and-horns-maid-bar",
+      "kind": "Capture",
+      "asset": "assets/screenshots/hearts-and-horns-maid-bar/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "b2eb621ee9b18dce89cd0e6f944a1b4d569297d2a785431d3aa52bf1377ceaa2"
+    },
+    {
+      "id": "hearts-and-horns-maid-bar",
+      "kind": "Capture",
+      "asset": "assets/screenshots/hearts-and-horns-maid-bar/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "a8537d4515b2b1092131c6f906d56110665491b2a767cef2ec9dfb1561628e04"
+    },
+    {
+      "id": "hearts-and-horns-maid-bar",
+      "kind": "Capture",
+      "asset": "assets/screenshots/hearts-and-horns-maid-bar/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "43ecfc5b987bc4e8e14842a839140f404262378c9dfd22c75b2206157181996c"
+    },
+    {
+      "id": "hearts-and-horns-maid-bar",
+      "kind": "Capture",
+      "asset": "assets/screenshots/hearts-and-horns-maid-bar/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "f85c1526e0933380db7f106847ec40c5d84d3002781bb0e7174dbd065644bdce"
+    },
+    {
+      "id": "tiffany-pixelverse-omniverse",
+      "kind": "Capture",
+      "asset": "assets/screenshots/tiffany-pixelverse-omniverse/05.webp",
+      "label": "Écran titre déjà visible",
+      "sha256": "0283685d050aafb2952cc5257d3c51b96789f6de5e5fec06408c0d966615dd1b"
+    },
+    {
+      "id": "xeno-trace",
+      "kind": "Capture",
+      "asset": "assets/screenshots/xeno-trace/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "6fda0ada8d4bd37ca0745a76df2b9117e483dcf8c1e227395c39f67ffca4311b"
+    },
+    {
+      "id": "xeno-trace",
+      "kind": "Capture",
+      "asset": "assets/screenshots/xeno-trace/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "559d8cb8b3ac0f092cdefe7107e5bf30363d2fdebb6bd086e5c59570dd63b01e"
+    },
+    {
+      "id": "xeno-trace",
+      "kind": "Capture",
+      "asset": "assets/screenshots/xeno-trace/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "d490a9cab2f8e57c604220a816ead2893cdf17663ff629d8d40db010c62296ce"
+    },
+    {
+      "id": "digirift-go",
+      "kind": "Capture",
+      "asset": "assets/screenshots/digirift-go/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "dc4369d02a36151879e669e0b2c0d4b27b1da6bdcf1fcbca287721aae46bf1e1"
+    },
+    {
+      "id": "duel-spirits-worldbound",
+      "kind": "Capture",
+      "asset": "assets/screenshots/duel-spirits-worldbound/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "6067f7be61c0b8213fd5d8f54942021b05c00d5faef0fd009900cb40de584f29"
+    },
+    {
+      "id": "le-vide-doit-manger",
+      "kind": "Capture",
+      "asset": "assets/screenshots/le-vide-doit-manger/02.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "d5a46ae1f4ee3bce14ce13c242f8f915a8ac6badc033fb202a1100af0fea87e9"
+    },
+    {
+      "id": "le-vide-doit-manger",
+      "kind": "Capture",
+      "asset": "assets/screenshots/le-vide-doit-manger/03.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "5b0d11a9d5d9525efe7f38b3577836dc0aaeefacc712704e393bc421f2ff6911"
+    },
+    {
+      "id": "le-vide-doit-manger",
+      "kind": "Capture",
+      "asset": "assets/screenshots/le-vide-doit-manger/04.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "3075e3e39d3e1199826a949558b263ac69f69be06231629fc5f67e5a624db791"
+    },
+    {
+      "id": "le-vide-doit-manger",
+      "kind": "Capture",
+      "asset": "assets/screenshots/le-vide-doit-manger/05.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "526005d1cb833e151de2c10e43103f5543310dabc624cd3592efbb47100ef4a6"
+    },
+    {
+      "id": "le-vide-doit-manger",
+      "kind": "Capture",
+      "asset": "assets/screenshots/le-vide-doit-manger/01.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "8e504e3c56143ee0049b386db5482c24cb00c3f124f50184fed2175ef4d0c68b"
+    },
+    {
+      "id": "le-vide-doit-manger",
+      "kind": "Aperçu",
+      "asset": "assets/previews/le-vide-doit-manger.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "e4c80dda1f3c525d28918767931aa268eb8c5c85bfed654763fbeba8372243a3"
+    },
+    {
+      "id": "la-riviere-des-absents",
+      "kind": "Capture",
+      "asset": "assets/screenshots/la-riviere-des-absents/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "7cde907e07020668d6549c279a3cd2573dfebeced3234ff2a1a1acfe5ee3df45"
+    },
+    {
+      "id": "la-riviere-des-absents",
+      "kind": "Capture",
+      "asset": "assets/screenshots/la-riviere-des-absents/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "c648cb25ca326fd8ba8f33492aec350893b81c8eb57155ae0bf0b7025c05bebf"
+    },
+    {
+      "id": "la-riviere-des-absents",
+      "kind": "Capture",
+      "asset": "assets/screenshots/la-riviere-des-absents/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "0efeb2aec7a2cc0395ac88d405eae20b11abc1a763980db342ad316ae85193af"
+    },
+    {
+      "id": "voie-13-peage-de-nuit",
+      "kind": "Capture",
+      "asset": "assets/screenshots/voie-13-peage-de-nuit/02.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "8fd7f5f9184b09fcc775388509806059a80cd594ff48f1a9cd314b36522adff5"
+    },
+    {
+      "id": "voie-13-peage-de-nuit",
+      "kind": "Capture",
+      "asset": "assets/screenshots/voie-13-peage-de-nuit/03.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "79588f23f682218df0932b5e3e892519ea9fef9b5767ac9130eb71215f605a05"
+    },
+    {
+      "id": "voie-13-peage-de-nuit",
+      "kind": "Capture",
+      "asset": "assets/screenshots/voie-13-peage-de-nuit/04.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "45855e2eea92a7a715191fb99b56ecf517c7c9e3189ed68bc1b91338291e1694"
+    },
+    {
+      "id": "voie-13-peage-de-nuit",
+      "kind": "Capture",
+      "asset": "assets/screenshots/voie-13-peage-de-nuit/05.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "da7d2c1695b210564058d54433bb382b161b7c3f71c00be4492517ee1ea7eed7"
+    },
+    {
+      "id": "voie-13-peage-de-nuit",
+      "kind": "Capture",
+      "asset": "assets/screenshots/voie-13-peage-de-nuit/01.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "7579065ab7cae545fa3f8bd26649cbbbad2a7e7796f06aca686e955e373f7cde"
+    },
+    {
+      "id": "voie-13-peage-de-nuit",
+      "kind": "Aperçu",
+      "asset": "assets/previews/voie-13-peage-de-nuit.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "526e1b63c6f90cf803c6d21761c036958fbe2578c96753db138317813a597196"
+    },
+    {
+      "id": "vesper-rite-les-dettes-de-la-maison-creuse",
+      "kind": "Capture",
+      "asset": "assets/screenshots/vesper-rite-les-dettes-de-la-maison-creuse/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "a9f616b8f46d7ed38f0884d28c235189b0b77c21b0d25eb0860d215978dd884f"
+    },
+    {
+      "id": "vesper-rite-les-dettes-de-la-maison-creuse",
+      "kind": "Capture",
+      "asset": "assets/screenshots/vesper-rite-les-dettes-de-la-maison-creuse/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "44c0fc4615944bf9ad12a35394fdcd78eda6a582a9415ccddff94522eed51c1b"
+    },
+    {
+      "id": "vesper-rite-les-dettes-de-la-maison-creuse",
+      "kind": "Capture",
+      "asset": "assets/screenshots/vesper-rite-les-dettes-de-la-maison-creuse/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "a0c1db68fc3ea5822584f18a466b7598b528e921dd3587fe717cdfcc46a53f1f"
+    },
+    {
+      "id": "tetracrypt-the-well",
+      "kind": "Capture",
+      "asset": "assets/screenshots/tetracrypt-the-well/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "c88669a56fa61ce81a5ee9b4b9bf192a1c23f29470d4a1293066a0d88c5de9e6"
+    },
+    {
+      "id": "tetracrypt-the-well",
+      "kind": "Capture",
+      "asset": "assets/screenshots/tetracrypt-the-well/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "12a2575be765907837d420723287baf34a699a27b40d9263f44d3b0880b8fd4b"
+    },
+    {
+      "id": "suture-noire-les-heritiers-du-gouffre",
+      "kind": "Capture",
+      "asset": "assets/screenshots/suture-noire-les-heritiers-du-gouffre/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "b92e2d2c5dce0f781a607fb361d93c1fbf2780cfa07539de64c52face125f48a"
+    },
+    {
+      "id": "suture-noire-les-heritiers-du-gouffre",
+      "kind": "Capture",
+      "asset": "assets/screenshots/suture-noire-les-heritiers-du-gouffre/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "7008a4ac782f27f0801b08890f879f2e4ea755caebb1376410b570541981abb1"
+    },
+    {
+      "id": "spiralis-prototype",
+      "kind": "Capture",
+      "asset": "assets/screenshots/spiralis-prototype/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "a830306a5072e19770302a9f8272af0431da5c8b460d553d58ae55c0fb0d3710"
+    },
+    {
+      "id": "spiralis-prototype",
+      "kind": "Capture",
+      "asset": "assets/screenshots/spiralis-prototype/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "9d6e17fc570290ce9036c147103b689a792ecded0ad1a57eb2cb0a30dbb1bf14"
+    },
+    {
+      "id": "spiralis-prototype",
+      "kind": "Capture",
+      "asset": "assets/screenshots/spiralis-prototype/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "cce3b9164c27cf2e1db543b1ad84643dcdc22510cabdd2d919045581a2928124"
+    },
+    {
+      "id": "spiralis-prototype",
+      "kind": "Capture",
+      "asset": "assets/screenshots/spiralis-prototype/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "fb327fb26f111912eb916f9a067daaea8e8ae53ca1947cf2f73c9acec710549a"
+    },
+    {
+      "id": "souvenirs-retrouves",
+      "kind": "Capture",
+      "asset": "assets/screenshots/souvenirs-retrouves/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "1f3d26a8467de513ae7ce6cc57c37e24f993512a13be9df06b6f66c1470f42ae"
+    },
+    {
+      "id": "souvenirs-retrouves",
+      "kind": "Capture",
+      "asset": "assets/screenshots/souvenirs-retrouves/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "78b7795c5f52b53c768e93d20327e46e413d4805b8ebb611e67de7dc405cbf92"
+    },
+    {
+      "id": "souvenirs-retrouves",
+      "kind": "Capture",
+      "asset": "assets/screenshots/souvenirs-retrouves/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "6b3adabf3ca8dcaeb1d3c9aa0e513fd5f9f6a987170a999c5dc3bf29cc56beb2"
+    },
+    {
+      "id": "souvenirs-retrouves",
+      "kind": "Capture",
+      "asset": "assets/screenshots/souvenirs-retrouves/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "33b0964864ab6a049c1977c2a192957ea71e4cd7021ac08311da9d7a6974a7b2"
+    },
+    {
+      "id": "soleil-mort",
+      "kind": "Capture",
+      "asset": "assets/screenshots/soleil-mort/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "e6080bc8f9710cca99e06bf56c9f494e3dc3de77291dfced4b5c187e43f749c4"
+    },
+    {
+      "id": "soleil-mort",
+      "kind": "Capture",
+      "asset": "assets/screenshots/soleil-mort/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "1a40fbeb78304c72a507e75c4eab4c0e040a2360d8cc9d96bd30bd2a244a3d51"
+    },
+    {
+      "id": "soleil-mort",
+      "kind": "Capture",
+      "asset": "assets/screenshots/soleil-mort/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "71dcb8f3a4ec35b1b3e5b3d5e5ee60d962a64c4b81e9f3ee61169a5d987e773c"
+    },
+    {
+      "id": "soleil-mort",
+      "kind": "Capture",
+      "asset": "assets/screenshots/soleil-mort/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "a8508726c50553b1bb2d529ecebe5d544f0146352dfef68782641f8e1449e8ea"
+    },
+    {
+      "id": "snake-no-signal",
+      "kind": "Capture",
+      "asset": "assets/screenshots/snake-no-signal/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "8e604e38502cc68b6509f83bb94293016c71059eefea60c2bd8a2894ace3f4f3"
+    },
+    {
+      "id": "snake-no-signal",
+      "kind": "Capture",
+      "asset": "assets/screenshots/snake-no-signal/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "d4b6076761d7ccd5345907a191ece686b865fd065ded86234b3435e488562c2a"
+    },
+    {
+      "id": "snake-no-signal",
+      "kind": "Capture",
+      "asset": "assets/screenshots/snake-no-signal/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "4122c29a329fa7121c6834c4bbc92f9f4a7502f7d0d2f95c50dbb8a7c2c5e4c7"
+    },
+    {
+      "id": "snake-no-signal",
+      "kind": "Capture",
+      "asset": "assets/screenshots/snake-no-signal/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "f1be5c043f058fe3bc06f4b8f2c997ba897d47fbcf6bc8951cb6d860747b4b35"
+    },
+    {
+      "id": "rift-titan-protocol",
+      "kind": "Capture",
+      "asset": "assets/screenshots/rift-titan-protocol/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "7e972c949b754df43a3c5e0114c290ad233a0883217a70c4e6063b955290933d"
+    },
+    {
+      "id": "retro-room-prototype",
+      "kind": "Capture",
+      "asset": "assets/screenshots/retro-room-prototype/02.webp",
+      "label": "Salle déjà visible en couverture",
+      "sha256": "a1d0c89a03e7f4634cae34a6c070585462b524d20f04126ccec182b1f0091792"
+    },
+    {
+      "id": "retro-room-prototype",
+      "kind": "Capture",
+      "asset": "assets/screenshots/retro-room-prototype/05.webp",
+      "label": "Salle déjà visible en couverture",
+      "sha256": "76b7279e61b5ecf41fa81005967304c485aa490f0473a8ef514fa66015cffae9"
+    },
+    {
+      "id": "pulse-rail",
+      "kind": "Capture",
+      "asset": "assets/screenshots/pulse-rail/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "6eea0a9b586b467226b92b7c8231a58c58c3cfbdf4a922d12c8ea2ebc3634541"
+    },
+    {
+      "id": "pulse-rail",
+      "kind": "Capture",
+      "asset": "assets/screenshots/pulse-rail/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "8b22dd677c6481cf75f4e68065d2151ca8cbd2c1d97beed6520d73709c0520fb"
+    },
+    {
+      "id": "pulse-rail",
+      "kind": "Capture",
+      "asset": "assets/screenshots/pulse-rail/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "3b336341bec92ef6f1bb886cbc1a9930e00dc4a5eec8868929756ba9a4b6d3b7"
+    },
+    {
+      "id": "nocturne-dead-frequency",
+      "kind": "Capture",
+      "asset": "assets/screenshots/nocturne-dead-frequency/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "9b6f3bfd0d54d4257e282536f6f42b9dae23dd2362b5c9a8db4e7efa5043e18c"
+    },
+    {
+      "id": "nocturne-dead-frequency",
+      "kind": "Capture",
+      "asset": "assets/screenshots/nocturne-dead-frequency/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "93cd7d2204a68f2eb70eee9b634db6a2e6725e04466b873882c723d580229877"
+    },
+    {
+      "id": "nocturne-dead-frequency",
+      "kind": "Capture",
+      "asset": "assets/screenshots/nocturne-dead-frequency/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "78eb50c4e6dc3ac5c1346bffe9256fbe3d11d3e949de0b16d8d1b4066ecf0450"
+    },
+    {
+      "id": "nocturne-dead-frequency",
+      "kind": "Capture",
+      "asset": "assets/screenshots/nocturne-dead-frequency/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "b8e5109e82813f52691c94b4d80a63d2f951eeb8930cb162631b3f7598982ed1"
+    },
+    {
+      "id": "neon-rift-racers",
+      "kind": "Capture",
+      "asset": "assets/screenshots/neon-rift-racers/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "be6e7d2b77a0c60f0ee003e0ad07928593ff1ac6ae0c0e064d055deb8ae70cf1"
+    },
+    {
+      "id": "neon-rift-racers",
+      "kind": "Capture",
+      "asset": "assets/screenshots/neon-rift-racers/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "e30f2d19d47601176c6face5e68d1090b60550f6173b0ec6712635418a5d123f"
+    },
+    {
+      "id": "neon-rift-racers",
+      "kind": "Capture",
+      "asset": "assets/screenshots/neon-rift-racers/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "d5e07df1f50fb901273a5f9d8b8143671c35e7a13f058fbdfae87a52ece47bb9"
+    },
+    {
+      "id": "neon-rift-racers",
+      "kind": "Capture",
+      "asset": "assets/screenshots/neon-rift-racers/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "8a7edacddd4082c64c184456119488167e330024ca913312d6397c0c61caa223"
+    },
+    {
+      "id": "neon-descent",
+      "kind": "Capture",
+      "asset": "assets/screenshots/neon-descent/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "c3d76e45e75da2a75d0d384ab6bb7f92b655a29d4386eb307a72f591de32b482"
+    },
+    {
+      "id": "neon-descent",
+      "kind": "Capture",
+      "asset": "assets/screenshots/neon-descent/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "2d844618f6de8e6d391f1a5c847ad8da8725565e16da007e61a30ba87801e4ee"
+    },
+    {
+      "id": "neon-descent",
+      "kind": "Capture",
+      "asset": "assets/screenshots/neon-descent/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "a4dc906c31838a6a9efb82edcd3deea47cd519e5ccb9b8b07fc12398cd58e108"
+    },
+    {
+      "id": "moonlit-maid-cafe-simulator",
+      "kind": "Capture",
+      "asset": "assets/screenshots/moonlit-maid-cafe-simulator/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "b7761a55313132f558e553547eb0cfc562428b9230c23fb0287e4e73f77c6c3c"
+    },
+    {
+      "id": "moonlit-maid-cafe-simulator",
+      "kind": "Capture",
+      "asset": "assets/screenshots/moonlit-maid-cafe-simulator/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "bf6af5989901f9db485c414e91bf4805d62088da0c02d37654a4f7ba5e4342de"
+    },
+    {
+      "id": "moonlit-maid-cafe-simulator",
+      "kind": "Capture",
+      "asset": "assets/screenshots/moonlit-maid-cafe-simulator/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "70f8cd7574963d0b3ec66cbb93736c16a3d1d15e8a060bbe846472744f304892"
+    },
+    {
+      "id": "moonlit-maid-cafe-simulator",
+      "kind": "Capture",
+      "asset": "assets/screenshots/moonlit-maid-cafe-simulator/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "0d5861455d1eaca8eed033c55f5ff657a37745a1b9f7c5c773d249b751bd2d99"
+    },
+    {
+      "id": "meme-battle-internet-legends",
+      "kind": "Capture",
+      "asset": "assets/screenshots/meme-battle-internet-legends/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "b92ae862f44dd2bd03a6d3deead07972b1233b7e6cec41253af2806dc0b127b3"
+    },
+    {
+      "id": "meme-battle-internet-legends",
+      "kind": "Capture",
+      "asset": "assets/screenshots/meme-battle-internet-legends/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "b4c8d78549d4645b99f48f4e20ad80ea2195aa2ace1b484ccfd88763c1cad070"
+    },
+    {
+      "id": "manga-break-le-dernier-brouillon",
+      "kind": "Capture",
+      "asset": "assets/screenshots/manga-break-le-dernier-brouillon/02.webp",
+      "label": "Écran titre déjà visible en couverture",
+      "sha256": "93c52a2cc53ac59d0fd128312aa89046e4a202fcff53d0c29eedb1d2c6c56834"
+    },
+    {
+      "id": "manga-break-le-dernier-brouillon",
+      "kind": "Capture",
+      "asset": "assets/screenshots/manga-break-le-dernier-brouillon/03.webp",
+      "label": "Écran titre déjà visible en couverture",
+      "sha256": "b67a410a5a5b87f8afc0b3070af2e7ea76d19839488492abed8ba0d6c7cf8dd0"
+    },
+    {
+      "id": "manga-break-le-dernier-brouillon",
+      "kind": "Capture",
+      "asset": "assets/screenshots/manga-break-le-dernier-brouillon/04.webp",
+      "label": "Écran titre déjà visible en couverture",
+      "sha256": "7dd44d328fbd6c5021486ab10cc74cb85ad006c6a15d639069b05e8f8ea2015a"
+    },
+    {
+      "id": "manga-break-le-dernier-brouillon",
+      "kind": "Capture",
+      "asset": "assets/screenshots/manga-break-le-dernier-brouillon/05.webp",
+      "label": "Écran titre déjà visible en couverture",
+      "sha256": "ab626261af90ecc15fd0e2549fcca2a9f19314491c2b28b8098316be4473abab"
+    },
+    {
+      "id": "kidz-tv-after-hours",
+      "kind": "Capture",
+      "asset": "assets/screenshots/kidz-tv-after-hours/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "207394887f2dc663dfb1b7208693ee5a1cd4fb2c6a19c27f7808adb994f7c4bd"
+    },
+    {
+      "id": "harmonic-terraform",
+      "kind": "Capture",
+      "asset": "assets/screenshots/harmonic-terraform/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "768520744860c950bc125f4ef7655df6f0c95af35cdd495831096d0b68e7b13a"
+    },
+    {
+      "id": "harmonic-terraform",
+      "kind": "Capture",
+      "asset": "assets/screenshots/harmonic-terraform/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "37d5902602324b5820ae6d5bedbd9970eb636831130632829d003e8d4a6556d0"
+    },
+    {
+      "id": "harmonic-terraform",
+      "kind": "Capture",
+      "asset": "assets/screenshots/harmonic-terraform/01.webp",
+      "label": "Vue utilisée en couverture",
+      "sha256": "2ae96eda10a3868946e2411ee01131221fe59ded381c030cf95b83c3edbbe539"
+    },
+    {
+      "id": "bounce-arena-prototype-fan-jouable",
+      "kind": "Capture",
+      "asset": "assets/screenshots/bounce-arena-prototype-fan-jouable/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "1bb3bfff021ea1ad36a5f07e17d01af3db36ac9f9e840e5cdd2164d2bbb2a06d"
+    },
+    {
+      "id": "bounce-arena-prototype-fan-jouable",
+      "kind": "Capture",
+      "asset": "assets/screenshots/bounce-arena-prototype-fan-jouable/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "c28935509c7e870f7905c8c89ab6370d1c3e60f14d636c8c18c7718374225dfe"
+    },
+    {
+      "id": "bounce-arena-prototype-fan-jouable",
+      "kind": "Capture",
+      "asset": "assets/screenshots/bounce-arena-prototype-fan-jouable/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "7880a94850d00b94b89cef7b0dfc3f32428467644e0b20c55a083ed2307cd7f5"
+    },
+    {
+      "id": "bounce-arena-prototype-fan-jouable",
+      "kind": "Capture",
+      "asset": "assets/screenshots/bounce-arena-prototype-fan-jouable/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "db35339e43ce51ff256a214092a2341f2f861d536671615529bc3148bdae6eca"
+    },
+    {
+      "id": "black-signal-bastion-zero",
+      "kind": "Capture",
+      "asset": "assets/screenshots/black-signal-bastion-zero/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "a922dd4d80c0fb2edf04649bdcb450b1ad548b860f7e41943b88540dd648e9f4"
+    },
+    {
+      "id": "black-signal-bastion-zero",
+      "kind": "Capture",
+      "asset": "assets/screenshots/black-signal-bastion-zero/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "8f3981c09dabe2ea71bbaa6eeb91c0c9e98b1b7bfd54db6808dca84c905e34da"
+    },
+    {
+      "id": "black-signal-bastion-zero",
+      "kind": "Capture",
+      "asset": "assets/screenshots/black-signal-bastion-zero/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "60ef54d6c468b6866e1f2ed18a0c65d42ee8c91ab68511657facb4935740e33c"
+    },
+    {
+      "id": "black-signal-bastion-zero",
+      "kind": "Capture",
+      "asset": "assets/screenshots/black-signal-bastion-zero/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "a78c398911a45a8237c46eba84490a8bab5c491aab41c80fb7d784e0c298df58"
+    },
+    {
+      "id": "astral-dominion",
+      "kind": "Capture",
+      "asset": "assets/screenshots/astral-dominion/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "7e3b0aa1985db24e61255fa319d9728a085734f98e43520a94daf1a5cf9b9485"
+    },
+    {
+      "id": "astral-dominion",
+      "kind": "Capture",
+      "asset": "assets/screenshots/astral-dominion/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "2987151744b929e9a2c5c9efc07cd22141b7025e6da31f92aa272c4c430fbc19"
+    },
+    {
+      "id": "astral-dominion",
+      "kind": "Capture",
+      "asset": "assets/screenshots/astral-dominion/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "c9f60ec63ba48ec1d24188f40caa12af353286174cd3ca99ca9c7b027d11f63e"
+    },
+    {
+      "id": "astral-dominion",
+      "kind": "Capture",
+      "asset": "assets/screenshots/astral-dominion/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "98200c09e28853b2f8d18485ec3e5c994079d357906db97235feed50744d93b5"
+    },
+    {
+      "id": "good-morning-hollowbrook",
+      "kind": "Capture",
+      "asset": "assets/screenshots/good-morning-hollowbrook/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "114ec39a91a2762317310f4cf058f532a05e09c300aa633e98c10a32ba584f17"
+    },
+    {
+      "id": "good-morning-hollowbrook",
+      "kind": "Capture",
+      "asset": "assets/screenshots/good-morning-hollowbrook/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "42d9dcf43c2ed47ea6207b6e7b52fe6da297ff4e42641fda54f398ebfb2ae23f"
+    },
+    {
+      "id": "good-morning-hollowbrook",
+      "kind": "Capture",
+      "asset": "assets/screenshots/good-morning-hollowbrook/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "057f0b4c2f16da34107d561b8975a8ad68517f647f2850c6509b8467a71cdd38"
+    },
+    {
+      "id": "petits-poissons-red-tide",
+      "kind": "Capture",
+      "asset": "assets/screenshots/petits-poissons-red-tide/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "5a1dc8e13a9ec55bfe45d5c4ebdfd881085047df5f4d82866588fbcb99135de6"
+    },
+    {
+      "id": "brigade-premier-degre",
+      "kind": "Capture",
+      "asset": "assets/screenshots/brigade-premier-degre/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "4f214f63938781afeec032969d6e01c383d38c25ef1b7ac6cfd0fbc0c9867038"
+    },
+    {
+      "id": "brigade-premier-degre",
+      "kind": "Capture",
+      "asset": "assets/screenshots/brigade-premier-degre/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "29610b5393e5b36e79d03cfaa29e4a3342b476fa2ca5a07d2286aca4d3d5c32f"
+    },
+    {
+      "id": "brigade-premier-degre",
+      "kind": "Capture",
+      "asset": "assets/screenshots/brigade-premier-degre/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "12ffda39416ae4dfbefc9cbe9a41318c22f357feffad27fc779c48798b260f15"
+    },
+    {
+      "id": "brigade-premier-degre",
+      "kind": "Capture",
+      "asset": "assets/screenshots/brigade-premier-degre/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "e4d25490701bbb2efc5c66807dae555d76a9d6fbd78d5d14ab8df13b3b06919c"
+    },
+    {
+      "id": "nocturne-signal",
+      "kind": "Capture",
+      "asset": "assets/screenshots/nocturne-signal/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "c11bb955a0c2f41b620e35fa06e5166e3aa185635efb4a685d91b6781aa4aa1f"
+    },
+    {
+      "id": "nocturne-signal",
+      "kind": "Capture",
+      "asset": "assets/screenshots/nocturne-signal/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "c40a429ba924e804420ecba414e8eaca4716ba27f0c3ab6a65972bac058c9a94"
+    },
+    {
+      "id": "nocturne-signal",
+      "kind": "Capture",
+      "asset": "assets/screenshots/nocturne-signal/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "114c4396946030a5a49b877cd7e0f4491e7edb13b21a9a394a5ae8840a2bf016"
+    },
+    {
+      "id": "nocturne-signal",
+      "kind": "Capture",
+      "asset": "assets/screenshots/nocturne-signal/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "c0f3c5fd51f85905618373c664072446a08f191a4a4d2a693ef35fcaf94aeb36"
+    },
+    {
+      "id": "strike-command-desert-thunder",
+      "kind": "Capture",
+      "asset": "assets/screenshots/strike-command-desert-thunder/02.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "0e9353b62eb8dbfb10bb1ae519a98b82a475683359501e9338d930805e863e78"
+    },
+    {
+      "id": "strike-command-desert-thunder",
+      "kind": "Capture",
+      "asset": "assets/screenshots/strike-command-desert-thunder/03.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "e87c377f2120b83c686cc667275b000775d686c8b00cfc65240be8d4351d580a"
+    },
+    {
+      "id": "strike-command-desert-thunder",
+      "kind": "Capture",
+      "asset": "assets/screenshots/strike-command-desert-thunder/04.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "56c8c4a5f2123781cfd9cd3d7ca76452278fb438338e7930292abe3e4923cc4a"
+    },
+    {
+      "id": "strike-command-desert-thunder",
+      "kind": "Capture",
+      "asset": "assets/screenshots/strike-command-desert-thunder/05.webp",
+      "label": "Cadrage partiel ou agrandissement du même écran",
+      "sha256": "0d2bcb89aee30ce3e2d19a04b1a3f4ba0ea105f64c1032016ed7c308c08f36dd"
+    },
+    {
+      "id": "malaise-party",
+      "kind": "Aperçu",
+      "asset": "assets/previews/malaise-party.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "b2dd314fcc6c7aaffd50252361b8cad5ce9e5df95bcdf29f089914aefaaa24a4"
+    },
+    {
+      "id": "malaise-party",
+      "kind": "Capture",
+      "asset": "assets/screenshots/malaise-party/01.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "b0a3146577b472cc564eb54a446951463d14b8433c64fc0a460c14b5893d68b4"
+    },
+    {
+      "id": "malaise-party",
+      "kind": "Capture",
+      "asset": "assets/screenshots/malaise-party/02.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "a1e31923c66e73c327dcf51ebda2cc5a1f0e9fea66136d72bc1321436df670f4"
+    },
+    {
+      "id": "malaise-party",
+      "kind": "Capture",
+      "asset": "assets/screenshots/malaise-party/03.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "647eaa950f582165611ff90d2ef61566a37433953c459c3c2af041f1d961d0e9"
+    },
+    {
+      "id": "malaise-party",
+      "kind": "Capture",
+      "asset": "assets/screenshots/malaise-party/04.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "6a682116b59e2db6a664ee5365d1522c130c3e5c3ef9ddc7644bdd1452f3ce25"
+    },
+    {
+      "id": "malaise-party",
+      "kind": "Capture",
+      "asset": "assets/screenshots/malaise-party/05.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "68badcfae44f379b5e6f786dab1d270e820e452547474cca204a38ef072fa743"
+    },
+    {
+      "id": "neon-clash-arena-protocol",
+      "kind": "Aperçu",
+      "asset": "assets/previews/neon-clash-arena-protocol.webp",
+      "label": "Illustration sans rapport avec le rendu géométrique du prototype",
+      "sha256": "e40e853549b5bceec256795f0e1d25a5d9f36e8784c420fca3eb30b7c5294de2"
+    },
+    {
+      "id": "planck-antimatter-dominion",
+      "kind": "Aperçu",
+      "asset": "assets/previews/planck-antimatter-dominion.webp",
+      "label": "Illustration identique au concept de présentation",
+      "sha256": "f7795640c988e36423292ff7f71cb5d8c7498985f641ce139ed1510c12b9b665"
+    },
+    {
+      "id": "planck-antimatter-dominion",
+      "kind": "Capture",
+      "asset": "assets/screenshots/planck-antimatter-dominion/05.webp",
+      "label": "Vue utilisée en couverture",
+      "sha256": "b38a3cb4ba31b47ebade471ce40974cd23886213c58753e9380230f6ae5a3dc2"
+    },
+    {
+      "id": "the-house-of-the-dead-25d",
+      "kind": "Aperçu",
+      "asset": "assets/previews/the-house-of-the-dead-25d.webp",
+      "label": "Illustration du manoir, remplacée par l’écran titre et les captures",
+      "sha256": "68c5d34b17ecc6e32551eddcac286601f085e25cc68eb2814010c853d7e806b5"
+    },
+    {
+      "id": "kaiju-rupture",
+      "kind": "Capture",
+      "asset": "assets/screenshots/kaiju-rupture/04.png",
+      "label": "Vue utilisée en couverture",
+      "sha256": "646034c67c24112242a5b9f57eca3265d4564a5e0b2e149947d441ab029d7fba"
+    },
+    {
+      "id": "jurassic-arsenal",
+      "kind": "Capture",
+      "asset": "assets/screenshots/jurassic-arsenal/03.png",
+      "label": "Vue utilisée en couverture",
+      "sha256": "1620f13ed473a4021d46fe7c839794703baeefe8d5e72735db11203c3df1e6bf"
+    },
+    {
+      "id": "genomescan-bioarena",
+      "kind": "Capture",
+      "asset": "assets/screenshots/genomescan-bioarena/03.png",
+      "label": "Vue utilisée en couverture",
+      "sha256": "4a95ee40e42a26f375e88742cf0b34418c21e851526bd7950fecb992159a8246"
+    },
+    {
+      "id": "chroma-forge",
+      "kind": "Capture",
+      "asset": "assets/screenshots/chroma-forge/03.png",
+      "label": "Vue utilisée en couverture",
+      "sha256": "4fab9b4f61a91fefa063284c19d42d69890fdc06f68f18b24aef8c414ce4c447"
+    },
+    {
+      "id": "miyabi-rhythm",
+      "kind": "Capture",
+      "asset": "assets/screenshots/miyabi-rhythm/03.png",
+      "label": "Vue utilisée en couverture",
+      "sha256": "7b75d2a69d88eef23b708e132da6344e03e88927bc050e5558806953da7567d7"
+    },
+    {
+      "id": "port-de-pluie-baie-vivante",
+      "kind": "Capture",
+      "asset": "assets/screenshots/port-de-pluie-baie-vivante/05.png",
+      "label": "Vue utilisée en couverture",
+      "sha256": "a7d96b163e0254940c8eeec71c3916c079a939312355ea9b57f31357daa8caa4"
+    },
+    {
+      "id": "octo-arsenal",
+      "kind": "Capture",
+      "asset": "assets/screenshots/octo-arsenal/04.png",
+      "label": "Vue utilisée en couverture",
+      "sha256": "119d0344908fdee4a996b2334bd5d04c46ce720b450ba929f76c5f64de9b965c"
+    },
+    {
+      "id": "echelle-cosmique-evolution-totale",
+      "kind": "Capture",
+      "asset": "assets/screenshots/echelle-cosmique-evolution-totale/04.png",
+      "label": "Vue utilisée en couverture",
+      "sha256": "7681c541f1f10c4965c361a5c7a0221017154e27dc6a404605a13198de7b7506"
+    },
+    {
+      "id": "veilbound-les-visages-du-monde-brise",
+      "kind": "Capture",
+      "asset": "assets/screenshots/veilbound-les-visages-du-monde-brise/01.png",
+      "label": "Vue utilisée en couverture",
+      "sha256": "69f46efd059b0eec4029f9793eff920003634feb00510c735a803bceda943f69"
+    },
+    {
+      "id": "l-envers-du-salut",
+      "kind": "Capture",
+      "asset": "assets/screenshots/l-envers-du-salut/05.webp",
+      "label": "Vue utilisée en couverture",
+      "sha256": "7a94e78f2f9dd5c3e26d8c0893e85b7c3ceb02a415f791e90d217dbd7bd74efd"
+    },
+    {
+      "id": "dead-feed",
+      "kind": "Capture",
+      "asset": "assets/screenshots/dead-feed/04.webp",
+      "label": "Vue utilisée en couverture",
+      "sha256": "ea86beb6676bc69629a58c8854df08a8712876a4f65f8ba81ce51580c0a9c239"
+    },
+    {
+      "id": "gamevault-room-3d",
+      "kind": "Capture",
+      "asset": "assets/screenshots/gamevault-room-3d/01.webp",
+      "label": "Vue utilisée en couverture",
+      "sha256": "7ae50cc2a34b8adb5bfd5e6cc5fc17ae70437f783161ce23c609a1c1c33ba37b"
+    },
+    {
+      "id": "arcade-null-high-score-protocol",
+      "kind": "Capture",
+      "asset": "assets/screenshots/arcade-null-high-score-protocol/04.webp",
+      "label": "Vue utilisée en couverture",
+      "sha256": "ae099931713d35ed93aeb6321a1ea677c098c675ff064e4024d39887cfd813b0"
+    },
+    {
+      "id": "intravore",
+      "kind": "Illustration",
+      "asset": "assets/screenshots/intravore/01.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "ef8f6ebda83077e9e971ad440d90d683dc5fbdbd1342f262e3f9f4dd29835bcc"
+    },
+    {
+      "id": "intravore",
+      "kind": "Illustration",
+      "asset": "assets/screenshots/intravore/02.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "031770724c8a4305b70fe911d0b6bc114345f5a062fb425334c4ec446c6621e1"
+    },
+    {
+      "id": "intravore",
+      "kind": "Illustration",
+      "asset": "assets/screenshots/intravore/03.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "b3d0593694e14af5da83edb3af39ad5d048ecd8ef313c92f47051d84d444e5cd"
+    },
+    {
+      "id": "intravore",
+      "kind": "Illustration",
+      "asset": "assets/screenshots/intravore/04.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "a336be689a186e492193a0f2fd2837b21c0934c2275a6b23592f7ec0f0594ea4"
+    },
+    {
+      "id": "intravore",
+      "kind": "Illustration",
+      "asset": "assets/screenshots/intravore/05.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "93807be6a437c98c330414533d1bb6ac76a7cebd597274bb5c3bea8dedd513c3"
+    },
+    {
+      "id": "intravore",
+      "kind": "Aperçu",
+      "asset": "assets/previews/intravore.webp",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "356dd594e1dad71152dc1098a2a989b54d41c1f0e97ad06a33d31ea9f91074e8"
+    },
+    {
+      "id": "sg2d-expedition",
+      "kind": "Capture",
+      "asset": "assets/screenshots/sg2d-expedition/01.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "bdaa256dd6f99746d233f9918247ed04ce14ba1781bf334789a00c03db910e3d"
+    },
+    {
+      "id": "sg2d-expedition",
+      "kind": "Capture",
+      "asset": "assets/screenshots/sg2d-expedition/02.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "74331eca0487082c94fd54782e41f4abe95318e49f1391538c8e39c42cf98ee8"
+    },
+    {
+      "id": "sg2d-expedition",
+      "kind": "Capture",
+      "asset": "assets/screenshots/sg2d-expedition/03.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "f152f9ae38bc8a701e5c69c201199c0c573361754b82c4d7cd65ac26089f17a9"
+    },
+    {
+      "id": "sg2d-expedition",
+      "kind": "Capture",
+      "asset": "assets/screenshots/sg2d-expedition/04.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "9f3e4bb85f0c3e04e56645f61168f2d44c875f5f3a5a08e9135fb9e8f0adf6fc"
+    },
+    {
+      "id": "sg2d-expedition",
+      "kind": "Capture",
+      "asset": "assets/screenshots/sg2d-expedition/05.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "af55b916abe070842d654e591948c6e2c002a749026776d9f4028b7d1fa06a22"
+    },
+    {
+      "id": "sg2d-expedition",
+      "kind": "Aperçu",
+      "asset": "assets/previews/sg2d-expedition.jpg",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "53f04d966911f6e07491e5a0c0bf70e72611331b795ecca039de9a2450e816fe"
+    },
+    {
+      "id": "yautja-la-longue-chasse",
+      "kind": "Capture",
+      "asset": "assets/screenshots/yautja-la-longue-chasse/01.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "89579c01b2dec368c2ef9de5e12b1853260546a5ce4e4980f5289668e6a642d4"
+    },
+    {
+      "id": "yautja-la-longue-chasse",
+      "kind": "Capture",
+      "asset": "assets/screenshots/yautja-la-longue-chasse/02.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "5f9c2c882f52c62b65111911d23eac9d377f23b2800896aeda3c1d29a19250a8"
+    },
+    {
+      "id": "yautja-la-longue-chasse",
+      "kind": "Capture",
+      "asset": "assets/screenshots/yautja-la-longue-chasse/03.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "e66a05a42a9161de20eb6ec861b67f8ae83a895f8d2944725b318c1d605c1350"
+    },
+    {
+      "id": "yautja-la-longue-chasse",
+      "kind": "Capture",
+      "asset": "assets/screenshots/yautja-la-longue-chasse/04.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "120d5bb1778334c0ddfe8941a7047c166fe1acf1153d347834ea3307e504984b"
+    },
+    {
+      "id": "yautja-la-longue-chasse",
+      "kind": "Capture",
+      "asset": "assets/screenshots/yautja-la-longue-chasse/05.png",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "8adc35119384c8d7502584216edf96aa3fe2ee693e5604cfc079d8fdd60e8abe"
+    },
+    {
+      "id": "yautja-la-longue-chasse",
+      "kind": "Aperçu",
+      "asset": "assets/previews/yautja-la-longue-chasse.jpg",
+      "label": "Galerie précédente · avant le renouvellement des captures",
+      "sha256": "aaff327e45417d33795a6d519f936e58e408f32d5644a441c75dfc1819b8abce"
+    },
+    {
+      "id": "aliens-tantalus-frontier",
+      "kind": "Illustration",
+      "asset": "assets/presentations/aliens-tantalus-frontier.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "42b9d8a8da4194c3d1b24409a695b00b3bfcab92585db9c276d5bbbbce43b5c2"
+    },
+    {
+      "id": "apertire-enrichment-os",
+      "kind": "Illustration",
+      "asset": "assets/presentations/apertire-enrichment-os.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "ce4ad4a4ad36fbf554f79e7e45085880206b8392b90384444fe85fb4c2a75363"
+    },
+    {
+      "id": "astral-dominion",
+      "kind": "Illustration",
+      "asset": "assets/presentations/astral-dominion.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "b24a24724eb061f761bfdc1ee33110868c6dfd6de558dc6b4108f837ca5d563e"
+    },
+    {
+      "id": "avp-blood-arena",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/avp-blood-arena.png",
+      "label": "Illustration de présentation",
+      "sha256": "f1bbf40eadf8d562152cd5823f567c26fb8110ff103c7b681e424e86dab31b73"
+    },
+    {
+      "id": "avp-hunt-hive-tcg",
+      "kind": "Illustration",
+      "asset": "assets/presentations/avp-hunt-hive-tcg.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "28ac187abecd92d84a587bb4e117801fcc0b1bcb44cfff36566d613f2454b68c"
+    },
+    {
+      "id": "avp-hunt-hive-tcg",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/avp-hunt-hive-tcg.png",
+      "label": "Illustration de présentation",
+      "sha256": "029bf1fbbedf686b0371cb5fdd98d8cd85fbdf9686d49f8c29773de8d9755781"
+    },
+    {
+      "id": "aziz-la-lumiere-dort",
+      "kind": "Illustration",
+      "asset": "assets/presentations/aziz-la-lumiere-dort.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "6f17f1f8470ea85d050ed6166083e1edf9a700d19c55d8029ea7a67bb5794869"
+    },
+    {
+      "id": "backrooms-liminal-escape",
+      "kind": "Illustration",
+      "asset": "assets/presentations/backrooms-liminal-escape.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "d63d0eef3c63668aa9ceb15eb12f78238355d550b629411fcb3f8ae624e68e4d"
+    },
+    {
+      "id": "black-case-inventory-protocol",
+      "kind": "Illustration",
+      "asset": "assets/presentations/black-case-inventory-protocol.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "1c8a137cd658bfbf21c226746f2cfba0037852982b8d70c89ba4a7acd1b605ba"
+    },
+    {
+      "id": "black-gospel-the-ninth-cadaver",
+      "kind": "Illustration",
+      "asset": "assets/presentations/black-gospel-the-ninth-cadaver.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "4e124d6a29396cb2692064a9a78b0f67e4ccad7da94bd76bbd76d4b9c4489a2e"
+    },
+    {
+      "id": "black-signal-bastion-zero",
+      "kind": "Illustration",
+      "asset": "assets/presentations/black-signal-bastion-zero.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "ca525960bef730ccd69730fe9c3e7166b42c2fcdc16c18c5cac69c7052e59c64"
+    },
+    {
+      "id": "bounce-arena-prototype-fan-jouable",
+      "kind": "Illustration",
+      "asset": "assets/presentations/bounce-arena-prototype-fan-jouable.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "2ece60a7c0c351fa672cceb2dbbbc9bbb895f92bcb0c44409632b6f12b48b642"
+    },
+    {
+      "id": "brigade-premier-degre",
+      "kind": "Illustration",
+      "asset": "assets/presentations/brigade-premier-degre.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "685282d04abdc38470008a5a64c410849a3b76b3212fd94d0b4b884379f496a3"
+    },
+    {
+      "id": "cainos",
+      "kind": "Illustration",
+      "asset": "assets/presentations/cainos.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "32e303e836d321f5649095bd1b4c81a25e3cebbd0b5326d6ad2096693da216e6"
+    },
+    {
+      "id": "cainos",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/cainos.png",
+      "label": "Illustration de présentation",
+      "sha256": "37f9013a3809ab4369f19bc6ec6907c481a51df36540016ee85175a6da091733"
+    },
+    {
+      "id": "carrion-walk-la-faim-des-rues",
+      "kind": "Illustration",
+      "asset": "assets/presentations/carrion-walk-la-faim-des-rues.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "47907fdf848e6fa59810b50d2685db480553980c254a43985c0efa6ce2be0d15"
+    },
+    {
+      "id": "catrpg-neuf-royaumes",
+      "kind": "Illustration",
+      "asset": "assets/presentations/catrpg-neuf-royaumes.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "f3b5d7647a1dd930c739da898013d1e3c63f71666987ccc0b20a7a9185ba35e2"
+    },
+    {
+      "id": "cells-at-work-immune-alert",
+      "kind": "Illustration",
+      "asset": "assets/presentations/cells-at-work-immune-alert.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "f6092d154e396375d185d3e374e6973d04f58d5285303513b4c41159db51bc1f"
+    },
+    {
+      "id": "chrono-recoil",
+      "kind": "Illustration",
+      "asset": "assets/presentations/chrono-recoil.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "9df201211c09e22ddc25381ae3be8303295d8108c3852405d5f7f84ac6690e9b"
+    },
+    {
+      "id": "dead-ground",
+      "kind": "Illustration",
+      "asset": "assets/presentations/dead-ground.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "978422dfde7e4b1d4ce0143c4beca218f609ff6ce8d082ced6c53e2c55a0e1e2"
+    },
+    {
+      "id": "deadwall-last-enclosure",
+      "kind": "Illustration",
+      "asset": "assets/presentations/deadwall-last-enclosure.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "b28d8206c02fdb10d3b7db7bcf90d95549c6f072f512a40cd45c0753fb32cc2f"
+    },
+    {
+      "id": "deadwall-last-enclosure",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/deadwall-last-enclosure.png",
+      "label": "Illustration de présentation",
+      "sha256": "6cce8c754617f0f52b6471848d94ab9134ab7610337c725fab505bd17f3e7e1c"
+    },
+    {
+      "id": "dicebound-rpg",
+      "kind": "Illustration",
+      "asset": "assets/presentations/dicebound-rpg.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "4b2592bdd8be5e53e8c24877badde03df30accb7099c33fef44cb2ffe2b7ed0d"
+    },
+    {
+      "id": "digirift-go",
+      "kind": "Illustration",
+      "asset": "assets/presentations/digirift-go.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "2f726a786d315aada77e7dfe7bfc6473d5545b1ea05cb04b1e2b218fe0c8ef6a"
+    },
+    {
+      "id": "digital-circus-encore",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/digital-circus-encore.png",
+      "label": "Illustration de présentation",
+      "sha256": "c2f21a264c50bb323a61f913679036480e09558efa822d96fb93ed0365ad76a9"
+    },
+    {
+      "id": "duel-spirits-worldbound",
+      "kind": "Illustration",
+      "asset": "assets/presentations/duel-spirits-worldbound.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "9d6c9c976e7a87a806b8a0f3657c7dd4d65adf61dc8410a82340c94754e2b376"
+    },
+    {
+      "id": "dustline-last-convoy",
+      "kind": "Illustration",
+      "asset": "assets/presentations/dustline-last-convoy.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "440056e49a34f493d003235ebbaface3c49dd14fc117bb24087934a628b9d1fa"
+    },
+    {
+      "id": "echo-drive",
+      "kind": "Illustration",
+      "asset": "assets/presentations/echo-drive.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "608c43c087e738752eae05682a77e8fe0689c7e0fa40d30b22c143d59bdc286c"
+    },
+    {
+      "id": "echo-forest",
+      "kind": "Illustration",
+      "asset": "assets/presentations/echo-forest.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "9441afbf4b3e0b84a957336506db0058831d71a7c1c7f8aa86b042f7065f0b2a"
+    },
+    {
+      "id": "echo-rift",
+      "kind": "Illustration",
+      "asset": "assets/presentations/echo-rift.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "8d8c1744a04a4372606c6c846e57ffc4f1bf6d1e4baaa1d8fa16104e78a6c81b"
+    },
+    {
+      "id": "eclipse-frontline-afterfall",
+      "kind": "Illustration",
+      "asset": "assets/presentations/eclipse-frontline-afterfall.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "9a377fc82bbe21ab79d82e6324ced7eb1047222bd92f76e6d5db5191f1c4d24b"
+    },
+    {
+      "id": "elyra-grand-pas",
+      "kind": "Illustration",
+      "asset": "assets/presentations/elyra-grand-pas.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "3ee37b66277e8094f2aa26d069c257f7670843718583d5fd27a44f707478f5e2"
+    },
+    {
+      "id": "fallout-marseille-mistral",
+      "kind": "Illustration",
+      "asset": "assets/presentations/fallout-marseille-mistral.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "4d6738b3999f6c06b5cf1214e0f10c7eb62390b4b0a609bbf9dbc2611b8880ff"
+    },
+    {
+      "id": "fallout-marseille-mistral",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/fallout-marseille-mistral.png",
+      "label": "Illustration de présentation",
+      "sha256": "7dcfe3ff4bdd8d3d3e969c057b9b8b637fb4b717998960abb996f8a8c3763d1e"
+    },
+    {
+      "id": "feather-beat-parade-nuptiale",
+      "kind": "Illustration",
+      "asset": "assets/presentations/feather-beat-parade-nuptiale.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "57a43b4d0d039478e7eb4f11bebab74ed34f6327df5a4b84de44a66c8f3588b3"
+    },
+    {
+      "id": "fractal-chaos-studio",
+      "kind": "Illustration",
+      "asset": "assets/presentations/fractal-chaos-studio.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "aa10afb0124971949e38ff209ea8c1041caae9bf0b496e7d7c16e26feccb04fd"
+    },
+    {
+      "id": "gearstorm-boss-circuit",
+      "kind": "Illustration",
+      "asset": "assets/presentations/gearstorm-boss-circuit.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "b7e9bf914054558eeb68529237f58aefccb4b0f9ad5e295b81273cc8c69a997c"
+    },
+    {
+      "id": "hearts-and-horns-maid-bar",
+      "kind": "Illustration",
+      "asset": "assets/presentations/hearts-and-horns-maid-bar.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "5ea792d9b347e15c4c521a07ec7190fe4e5ce766818f8481175583aae6962aad"
+    },
+    {
+      "id": "hellbound-hotel-manager",
+      "kind": "Illustration",
+      "asset": "assets/presentations/hellbound-hotel-manager.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "7c11669f113246e4d9477c7521462603f8f418aa148b9832ff32f374996f2c27"
+    },
+    {
+      "id": "hive-ascension",
+      "kind": "Illustration",
+      "asset": "assets/presentations/hive-ascension.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "ad8692cfa16c6ed858866c7230efee2d9882915eea60dec5c19f8df4948b35b0"
+    },
+    {
+      "id": "hive-ascension-cycle",
+      "kind": "Illustration",
+      "asset": "assets/presentations/hive-ascension-cycle.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "fc428a2743f01556cfaaa180fd83bd7e56b56925514d294461320697378279b5"
+    },
+    {
+      "id": "intravore",
+      "kind": "Illustration",
+      "asset": "assets/presentations/intravore.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "e6215cab67fbd36d1e3a4dce99bf87dce87007d7ea8b59d1209957ed91fda5c4"
+    },
+    {
+      "id": "iron-tempest",
+      "kind": "Illustration",
+      "asset": "assets/presentations/iron-tempest.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "3193afbe3e51cbf7c471ca07d41fd55fc884c2fbe8d68f732238e252afccb5b1"
+    },
+    {
+      "id": "jawa-the-duskmen",
+      "kind": "Illustration",
+      "asset": "assets/presentations/jawa-the-duskmen.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "a00642e8e68bd82f936cbd04b66a8b2168e48ff25fc0f10bec16ce2dd3c181a1"
+    },
+    {
+      "id": "jigsaw-mastermind",
+      "kind": "Illustration",
+      "asset": "assets/presentations/jigsaw-mastermind.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "99f6cc9d5dcb08fd95a8664c0f2c36faad953ab2ca22e32fe941ebe5d58a91d9"
+    },
+    {
+      "id": "kc-holographics",
+      "kind": "Illustration",
+      "asset": "assets/presentations/kc-holographics.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "04ba874ddadfe39fed882f8cbae912fdbb714e0f4ec562588ebf3815eb7ad3d2"
+    },
+    {
+      "id": "la-petite-fiole",
+      "kind": "Illustration",
+      "asset": "assets/presentations/la-petite-fiole.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "9e42c28ba166849fb7c8188872896ee142f90bb962bf2500ab0eeb3c22c89ffb"
+    },
+    {
+      "id": "la-riviere-des-absents",
+      "kind": "Illustration",
+      "asset": "assets/presentations/la-riviere-des-absents.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "0a4544dc82b9b2cbcc625b46aedaf593c75a3a133fb6c5c6d0978977f52671fd"
+    },
+    {
+      "id": "lazarus-assembly",
+      "kind": "Illustration",
+      "asset": "assets/presentations/lazarus-assembly.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "90cb9cb074f1602e81e25a0062db685cf318b7b696f314fbf6e774d0851a422e"
+    },
+    {
+      "id": "le-rocher-qui-te-connait",
+      "kind": "Illustration",
+      "asset": "assets/presentations/le-rocher-qui-te-connait.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "6ef60699a29224b1d0fe776bf480ccef521bdb1d9c8cc5f88a427516a2c576ff"
+    },
+    {
+      "id": "le-vide-doit-manger",
+      "kind": "Illustration",
+      "asset": "assets/presentations/le-vide-doit-manger.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "5827e602867ece6da45844996664e20378138569d3b28a8662e48a02b457a1aa"
+    },
+    {
+      "id": "manga-break-le-dernier-brouillon",
+      "kind": "Illustration",
+      "asset": "assets/presentations/manga-break-le-dernier-brouillon.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "2261ae32918cad44ae3bcafeef08c9973d020e4cc60c30a0834706bdc4c2cdba"
+    },
+    {
+      "id": "mass-effect-relay-chronicles",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/mass-effect-relay-chronicles.png",
+      "label": "Illustration de présentation",
+      "sha256": "bd221cce643038924dcc276ca763b5d39e290acf68b512536b50f3d4a3728e09"
+    },
+    {
+      "id": "mecha-overdrive",
+      "kind": "Illustration",
+      "asset": "assets/presentations/mecha-overdrive.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "ebef2300db2827b4477b0a84deda9cca3cb6c042d6f997a5e9147970a252a430"
+    },
+    {
+      "id": "meme-battle-internet-legends",
+      "kind": "Illustration",
+      "asset": "assets/presentations/meme-battle-internet-legends.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "1b9c9c00122580fbe03d59db943c5d9ad53a7615b7024c6e63a5e0b4f7cb54d5"
+    },
+    {
+      "id": "mr-bean-total-chaos-collection",
+      "kind": "Illustration",
+      "asset": "assets/presentations/mr-bean-total-chaos-collection.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "128e980dc18c2dcb24ca6d84a8a9e06554f8e0b889acbaa552b76ad5c5c22d3a"
+    },
+    {
+      "id": "multiverse-breach",
+      "kind": "Illustration",
+      "asset": "assets/presentations/multiverse-breach.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "7e34105291a5db3cfc00e98cd14e6b1b21f7a1cd6678e2e0f630291f4b7f4cb3"
+    },
+    {
+      "id": "neon-descent",
+      "kind": "Illustration",
+      "asset": "assets/presentations/neon-descent.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "b43913f538e662fc0b0b4c4443cf3b47f7ba1957031d6903a10c13fa45c6d60e"
+    },
+    {
+      "id": "nexus-of-torment",
+      "kind": "Illustration",
+      "asset": "assets/presentations/nexus-of-torment.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "ef84835b9109a64748f80bc6a6f8a437cefd5b6aff83fd86b0c4ebbac1fd7d53"
+    },
+    {
+      "id": "nocturne-signal",
+      "kind": "Illustration",
+      "asset": "assets/presentations/nocturne-signal.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "f39153c30f2cc37a85b29178fdaf0d3ceb6860b649d37dab3dec6764ab66eba5"
+    },
+    {
+      "id": "petits-poissons-red-tide",
+      "kind": "Illustration",
+      "asset": "assets/presentations/petits-poissons-red-tide.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "f2a6999249ce79e71d6700cb68d2128938a6ec40de38c53c58a02b968e1a0b92"
+    },
+    {
+      "id": "pip-le-tresor-des-huit-pattes",
+      "kind": "Illustration",
+      "asset": "assets/presentations/pip-le-tresor-des-huit-pattes.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "e9a019a945420d2d3df6c90841c7c470b66b5bbbe68b70b028f6cff1c45e6ded"
+    },
+    {
+      "id": "pulse-rail",
+      "kind": "Illustration",
+      "asset": "assets/presentations/pulse-rail.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "f46e95d569cbc474f931128b38d73dadc066f6820791284fc59b5c8a1a05bdd3"
+    },
+    {
+      "id": "resident-evil-bow-protocol",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/resident-evil-bow-protocol.png",
+      "label": "Illustration de présentation",
+      "sha256": "80e67bf315c2ed9a12d7dc04e3a239278e3db170b680d6d422299a4bd58d87c9"
+    },
+    {
+      "id": "retro-room-prototype",
+      "kind": "Illustration",
+      "asset": "assets/presentations/retro-room-prototype.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "bb8cbfea95b9687e2a72e5a001a87ba5197abbbf36502170af0d8e0ddeee0391"
+    },
+    {
+      "id": "rift-titan-protocol",
+      "kind": "Illustration",
+      "asset": "assets/presentations/rift-titan-protocol.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "1d4ced0f3e333b52f8172585c654a5368111329168dbaa4b9b1775c1bb4d2e7d"
+    },
+    {
+      "id": "scp-foundation-site-director",
+      "kind": "Illustration",
+      "asset": "assets/presentations/scp-foundation-site-director.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "31bace73aaef656424227e1aa2170a876f0e1d60ced06ebbf21ec843c8afa311"
+    },
+    {
+      "id": "sg2d-expedition",
+      "kind": "Illustration",
+      "asset": "assets/presentations/sg2d-expedition.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "e86b2b91cff9c2e680fbf2f25085ab0dd23d0730dc26fd6d22285925dfe0100a"
+    },
+    {
+      "id": "shadow-codec-ops",
+      "kind": "Illustration",
+      "asset": "assets/presentations/shadow-codec-ops.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "6ac4cc227f41f2b53d5e10dc2d18c99eb357842b8b910f556956d6add0cd7443"
+    },
+    {
+      "id": "shadow-codec-ops",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/shadow-codec-ops.png",
+      "label": "Illustration de présentation",
+      "sha256": "72ca42617891b7fd0ba206713233ebec160064222f30142f76e21f188196a091"
+    },
+    {
+      "id": "silent-hill-halo-of-flesh",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/silent-hill-halo-of-flesh.png",
+      "label": "Illustration de présentation",
+      "sha256": "9ac917afc7dda43c30d826246c85856a93cbf8c3a01f97db883e981dffe7c794"
+    },
+    {
+      "id": "snake-no-signal",
+      "kind": "Illustration",
+      "asset": "assets/presentations/snake-no-signal.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "e2b17af75f1b1cf38b7031f2b1718ff239ea97605cbfa0593f036db074ba1292"
+    },
+    {
+      "id": "soma-massilia",
+      "kind": "Illustration",
+      "asset": "assets/presentations/soma-massilia.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "4f37366f73980b4edb4237c7ef6df0cbca367bbe51dd7b2205951869ea6116d0"
+    },
+    {
+      "id": "son-of-a-legacy-forge",
+      "kind": "Illustration",
+      "asset": "assets/presentations/son-of-a-legacy-forge.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "8524b85267b2867f7045143d53e71203dd58fc16fdb358086a6ba66b32068cfe"
+    },
+    {
+      "id": "steel-stride-walker-front",
+      "kind": "Illustration",
+      "asset": "assets/presentations/steel-stride-walker-front.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "6fc38059f4bbb6509f2a4a3020871e764cf3c2a43c208178d373ed1c214846f8"
+    },
+    {
+      "id": "strike-command-desert-thunder",
+      "kind": "Illustration",
+      "asset": "assets/presentations/strike-command-desert-thunder.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "8b4f84527dd2a21fc1fbe34e1524928c981e3300a30c16c6221cb11d2d0e583a"
+    },
+    {
+      "id": "suture-noire-les-heritiers-du-gouffre",
+      "kind": "Illustration",
+      "asset": "assets/presentations/suture-noire-les-heritiers-du-gouffre.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "fcaa6774d9e9443da5f01891c50692d78746783aee62cd9d77317f86afb6a253"
+    },
+    {
+      "id": "terra-testudo-les-mondes-dos",
+      "kind": "Illustration",
+      "asset": "assets/presentations/terra-testudo-les-mondes-dos.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "c32c900539cf1f000a02fa5d8db790648609cee71d55d8326ccfbc072dadd73a"
+    },
+    {
+      "id": "tetracrypt-the-well",
+      "kind": "Illustration",
+      "asset": "assets/presentations/tetracrypt-the-well.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "4eca8e9e228f5b0a223b05efb31444e33d2db884db07b9a64845268fe834e11a"
+    },
+    {
+      "id": "the-house-of-the-dead-25d",
+      "kind": "Illustration",
+      "asset": "assets/presentations/the-house-of-the-dead-25d.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "00b1596b1b3d33175e5cb30bc1a001e51a76b187c8cdcc6ab906b0bc2e9388c9"
+    },
+    {
+      "id": "tiffany-pixelverse-omniverse",
+      "kind": "Illustration",
+      "asset": "assets/presentations/tiffany-pixelverse-omniverse.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "4055781b34414bdb402bc08863978695b15f3ef74359d2dcbadfb11e8a0435b4"
+    },
+    {
+      "id": "umbra-les-heures-noires",
+      "kind": "Illustration",
+      "asset": "assets/presentations/umbra-les-heures-noires.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "744842425d705086acd388a890230ff3573b62ce5da42b40303db33b4c98bedc"
+    },
+    {
+      "id": "umbrella-hive-manager",
+      "kind": "Illustration",
+      "asset": "assets/presentations/umbrella-hive-manager.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "b09b44e9c59b701dbf2509c55bd64d698c0c4a252acdb0deab5cf0be46c9b35f"
+    },
+    {
+      "id": "valkyrie-sweeper-dark-siege",
+      "kind": "Illustration",
+      "asset": "assets/presentations/valkyrie-sweeper-dark-siege.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "fc877c0efb3dac105465f09aff85225b0368cd31a45eec31552207cf5132fc5f"
+    },
+    {
+      "id": "vesper-rite-les-dettes-de-la-maison-creuse",
+      "kind": "Illustration",
+      "asset": "assets/presentations/vesper-rite-les-dettes-de-la-maison-creuse.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "7bc320bf52bf87595dc18e7d060cfc64dcec3097802597bdbbc3e1dd092f15a5"
+    },
+    {
+      "id": "vitrineverse",
+      "kind": "Illustration",
+      "asset": "assets/presentations/vitrineverse.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "7fe0b7e6f870148248582e4c7014a13f2152fdac1236245b4983cd54373f5a5f"
+    },
+    {
+      "id": "world-hive-wars",
+      "kind": "Illustration",
+      "asset": "assets/presentations/world-hive-wars.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "c12c1291576a390549c0e092679ab3383fcce475db0e02900c5eb2f867ba80fb"
+    },
+    {
+      "id": "world-hive-wars",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/world-hive-wars.png",
+      "label": "Illustration de présentation",
+      "sha256": "797b5dcbcb8b59fc79dcbfe27dd4f8da5c0063a309bc0c152672e5411078da9e"
+    },
+    {
+      "id": "xeno-trace",
+      "kind": "Illustration",
+      "asset": "assets/presentations/xeno-trace.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "86c78b0241e8d1b788d53c597f071b452b46073bcd0790fea43677180f540847"
+    },
+    {
+      "id": "xenomorph-tamagotchi",
+      "kind": "Illustration",
+      "asset": "assets/presentations/xenomorph-tamagotchi.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "abd2e1c1c1c538c4a1fd36538638324a8340ff1595fcc71179bedf53baf23361"
+    },
+    {
+      "id": "yautja-apex-hunt",
+      "kind": "Illustration",
+      "asset": "assets/presentations/yautja-apex-hunt.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "6e72ab20358c8fa3eb6bf5203db0ac7402e5a605f64142b4c25a1908c6f4aa2a"
+    },
+    {
+      "id": "yautja-apex-hunt",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/yautja-apex-hunt.png",
+      "label": "Illustration de présentation",
+      "sha256": "a8c34f3407aa578a3db1aa73daf5ee05594c3bb585a705afeaa6d379475609ef"
+    },
+    {
+      "id": "yautja-hive-warriors",
+      "kind": "Illustration",
+      "asset": "assets/presentations/yautja-hive-warriors.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "9d9ead22829b41ccadb845f661ebeb87d083039e24d8f7cfc39c6d76b315fe54"
+    },
+    {
+      "id": "yautja-la-longue-chasse",
+      "kind": "Illustration",
+      "asset": "assets/presentations/yautja-la-longue-chasse.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "306af9d36a55fd1d5584aeae0404f4107fdea5e39fb3646a2908e1c74f9312a9"
+    },
+    {
+      "id": "yomi-no-kage",
+      "kind": "Illustration",
+      "asset": "assets/presentations/yomi-no-kage.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "274fb7aa6784f44bf7b8683c6ff3c1e2863f28b8db1a585c2818ea3f0359a3e4"
+    },
+    {
+      "id": "yugioh-25d-holograms",
+      "kind": "Illustration",
+      "asset": "assets/illustrations/yugioh-25d-holograms.png",
+      "label": "Illustration de présentation",
+      "sha256": "1ecf4c61c379b43094eda0b19e8d22e7727edc7f4f13ca83f53dc2dded62072e"
+    },
+    {
+      "id": "neon-clash-arena-protocol",
+      "kind": "Illustration",
+      "asset": "assets/presentations/neon-clash-arena-protocol.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "c475d4a606d932795856969ddef91001570dcc30e44e9036249c4d5d786bbb1d"
+    },
+    {
+      "id": "kaiju-rupture",
+      "kind": "Illustration",
+      "asset": "assets/presentations/kaiju-rupture.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "d5b7970d28dbeb74f49192b227fcd413b0f5be720ccc26b9f07cc869ad3bdc15"
+    },
+    {
+      "id": "jurassic-arsenal",
+      "kind": "Illustration",
+      "asset": "assets/presentations/jurassic-arsenal.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "17c600eb6cf62ca9cabec7ad87db0eeef5685053a261f7cf076962051e84173f"
+    },
+    {
+      "id": "genomescan-bioarena",
+      "kind": "Illustration",
+      "asset": "assets/presentations/genomescan-bioarena.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "6d719c3b0136c042d7abe982cd3ff56e64fdadb01b5a5921cb8c6f8260e4f2f9"
+    },
+    {
+      "id": "chroma-forge",
+      "kind": "Illustration",
+      "asset": "assets/presentations/chroma-forge.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "97c596da62a2fbea5ca68ae0a5538fbc56ff5a054b974c61c6e135c57ad1bb70"
+    },
+    {
+      "id": "miyabi-rhythm",
+      "kind": "Illustration",
+      "asset": "assets/presentations/miyabi-rhythm.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "27584f2db3388851351f72e04b1b6f6991f18fc5fe0c8a4f282d1b5aa452b5d3"
+    },
+    {
+      "id": "port-de-pluie-baie-vivante",
+      "kind": "Illustration",
+      "asset": "assets/presentations/port-de-pluie-baie-vivante.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "4a526e77630107e83357fbbddc4727bb178358c242f811a937b710eda159a48e"
+    },
+    {
+      "id": "octo-arsenal",
+      "kind": "Illustration",
+      "asset": "assets/presentations/octo-arsenal.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "b6472fe72c3b9f73315565135d54f7718ff76902e195fea909415c5e3e57c49b"
+    },
+    {
+      "id": "breach-blitz-spinoff",
+      "kind": "Illustration",
+      "asset": "assets/presentations/breach-blitz-spinoff.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "c10149103e7c9e96c2a400a667793bbd0f926e51ffb9baa97768a880ff5b9964"
+    },
+    {
+      "id": "echelle-cosmique-evolution-totale",
+      "kind": "Illustration",
+      "asset": "assets/presentations/echelle-cosmique-evolution-totale.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "6465cc4d56f137eb6c7326281ff03664bb258e6f453eb4ca85a749e1272ade3d"
+    },
+    {
+      "id": "echobound",
+      "kind": "Illustration",
+      "asset": "assets/presentations/echobound.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "0ff7b3e3239123623ec0d6f8d436e530e9a965c9ec100d491272a315f8393455"
+    },
+    {
+      "id": "veilbound-les-visages-du-monde-brise",
+      "kind": "Illustration",
+      "asset": "assets/presentations/veilbound-les-visages-du-monde-brise.png",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "3991c7143633a23a54805e201db37ff3ecf1bc600733e5f29bfbdfda764deaa7"
+    },
+    {
+      "id": "fractal-chaos-recursive-rift",
+      "kind": "Illustration",
+      "asset": "assets/presentations/fractal-chaos-recursive-rift.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "b91e3163fa3afba01149f04d58e894cea05532d59894511b3b8cf0d2cc719026"
+    },
+    {
+      "id": "l-envers-du-salut",
+      "kind": "Illustration",
+      "asset": "assets/presentations/l-envers-du-salut.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "f43dd8cbf0eed499dee3e1fda360b5002d3eefaa4f2d3f84122f0bd470b63cb3"
+    },
+    {
+      "id": "dead-feed",
+      "kind": "Illustration",
+      "asset": "assets/presentations/dead-feed.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "9623de7411fff6bae07137c95587e3cb190f0671e6ffa597b749e72f7f859bfd"
+    },
+    {
+      "id": "harmonic-terraform",
+      "kind": "Illustration",
+      "asset": "assets/presentations/harmonic-terraform.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "f7eb339d5f048f588adebc90cd71abc64d504c5f3110f958e2b89f62a1dfbb75"
+    },
+    {
+      "id": "gamevault-room-3d",
+      "kind": "Illustration",
+      "asset": "assets/presentations/gamevault-room-3d.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "ce15b57c932d4879d93eb7a463a94006c46b48fd3b0b27fb9e9ac7864f51ea8b"
+    },
+    {
+      "id": "arcade-null-high-score-protocol",
+      "kind": "Illustration",
+      "asset": "assets/presentations/arcade-null-high-score-protocol.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "72b76fcf74718382e6effaf65438d5bf828bbd2652ce3a49c2e5d91e781f8a2a"
+    },
+    {
+      "id": "planck-antimatter-dominion",
+      "kind": "Illustration",
+      "asset": "assets/presentations/planck-antimatter-dominion.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "a44110e214cf723bcdaa89906e25e80355c5061df037647942b8f5ac9d2a582f"
+    },
+    {
+      "id": "malaise-party",
+      "kind": "Illustration",
+      "asset": "assets/presentations/malaise-party.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "bdcb7ced6472f24abe04691db6994e7bd8e2725b58053500e2070d43e58bcf95"
+    },
+    {
+      "id": "voie-13-peage-de-nuit",
+      "kind": "Illustration",
+      "asset": "assets/presentations/voie-13-peage-de-nuit.webp",
+      "label": "Ancienne présentation du catalogue",
+      "sha256": "73aac8a73e9089ac9f819dbbb1aa26598d09bda38ed6bfb2b50ada8f471bace2"
+    },
+    {
+      "id": "vortex-command",
+      "kind": "Illustration",
+      "asset": "assets/presentations/vortex-command.png",
+      "label": "Concept conservé pour la direction artistique",
+      "sha256": "2f7463b8d634f94f3fd661aa792fa16199706ceb3679f552a4f160edc991a40b"
+    },
+    {
+      "id": "triarche-ciel-rouge",
+      "kind": "Illustration",
+      "asset": "assets/presentations/triarche-ciel-rouge.png",
+      "label": "Concept conservé pour la direction artistique",
+      "sha256": "07897d9a5a753e7a65b9a8a3001a87e58e2dd033a8b8b0ade236ba34e543899e"
+    },
+    {
+      "id": "moustique-the-video-game",
+      "kind": "Illustration",
+      "asset": "assets/presentations/moustique-the-video-game.webp",
+      "label": "Concept conservé pour la direction artistique",
+      "sha256": "9863d5a82a1770e998e027418aae5a3843115540b836cd6b14f7a987e55ec8a5"
+    }
+  ],
+  "titles": {
+    "adhd-rpg": "NeuroQuest",
+    "aliens-tantalus-frontier": "ALIENS: TANTALUS FRONTIER",
+    "another-day-z": "AnotherDay'Z",
+    "apertire-enrichment-os": "Aperture Enrichment OS",
+    "arcade-null-high-score-protocol": "ARCADE NULL — High Score Protocol",
+    "astral-dominion": "ASTRAL DOMINION",
+    "avp-blood-arena": "AVP BLOOD ARENA — RELANCE TECHNIQUE",
+    "avp-hunt-hive-tcg": "AVP: HUNT // HIVE TCG",
+    "aziz-la-lumiere-dort": "AZIZ — LA LUMIÈRE DORT",
+    "backrooms-liminal-escape": "Backrooms — Liminal Escape",
+    "black-case-inventory-protocol": "BLACK CASE — Inventory Protocol",
+    "black-gospel-the-ninth-cadaver": "BLACK GOSPEL: THE NINTH CADAVER",
+    "black-signal-bastion-zero": "BLACK SIGNAL: BASTION ZERO",
+    "bounce-arena-prototype-fan-jouable": "Bounce Arena — Édition fan originale",
+    "breach-blitz-spinoff": "BREACH BLITZ",
+    "brigade-premier-degre": "Brigade Premier Degré",
+    "budgetia": "Budgetia",
+    "cainos": "C&A Mainframe Console",
+    "can-i-eat-it": "Can I Eat It",
+    "carrion-walk-la-faim-des-rues": "CARRION WALK — La Faim des Rues",
+    "catrpg-neuf-royaumes": "CatRPG — Les Neuf Royaumes",
+    "cells-at-work-immune-alert": "Cellules au travail — Alerte Immunitaire",
+    "chord-of-dread": "CHORD OF DREAD",
+    "chroma-forge": "Chroma Forge",
+    "chrono-recoil": "Chrono Recoil",
+    "combine-administrator-simulator": "Combine Administrator Simulator",
+    "croq-collect-le-tresor-au-fond-du-paquet": "CROQ’COLLECT — Le trésor au fond du paquet",
+    "dead-feed": "DEAD FEED — Le flux vous regarde",
+    "dead-ground": "Dead Ground: Satellite Survival",
+    "deadwall-last-enclosure": "DEADWALL — La Dernière Enceinte",
+    "death-stranding-2d": "Death Stranding 2D",
+    "derriere-le-tain": "DERRIÈRE LE TAIN",
+    "dicebound-rpg": "Dicebound RPG",
+    "digirift-go": "DIGIRIFT GO",
+    "digital-circus-encore": "DIGITAL CIRCUS — ENCORE",
+    "duel-spirits-worldbound": "Duel Spirits: Worldbound",
+    "dustline-last-convoy": "DUSTLINE: LAST CONVOY",
+    "echelle-cosmique-evolution-totale": "Échelle Cosmique — Évolution Totale",
+    "echo-drive": "ECHO//DRIVE",
+    "echo-forest": "Echo Forest",
+    "echo-rift": "ECHO RIFT",
+    "echo-weave": "ECHO//WEAVE 2.0",
+    "echobound": "ECHObound — La Cité des Échos",
+    "eclipse-frontline-afterfall": "Eclipse Frontline: Afterfall",
+    "elyra-grand-pas": "Élyra — Chroniques du Grand Pas",
+    "emu-simulator-la-longue-marche": "Ému Simulator — La Longue Marche",
+    "encrevivante-le-livre-qui-vous-regarde": "ENCREVIVANTE — Le Livre qui vous regarde",
+    "fallout-marseille-mistral": "FALLOUT MARSEILLE — MISTRAL",
+    "feather-beat-parade-nuptiale": "FEATHER BEAT — Parade nuptiale",
+    "fossil-frontier": "Fossil Frontier",
+    "fractal-chaos-recursive-rift": "FRACTAL CHAOS — Recursive Rift",
+    "fractal-chaos-studio": "Fractal Chaos Studio",
+    "gamevault-room-3d": "GameVault Room 3D",
+    "gearstorm-boss-circuit": "GEARSTORM Boss Circuit",
+    "genomescan-bioarena": "GenomeScan: BioArena",
+    "good-morning-hollowbrook": "HOLLOWBROOK — LE DERNIER ÉPISODE",
+    "harmonic-terraform": "HARMONIC TERRAFORM",
+    "hearts-and-horns-maid-bar": "Hearts & Horns — Le Maid-Bar de Minuit",
+    "hellbound-hotel-manager": "Hellbound Hotel Manager",
+    "hellsync-choirbreach": "HELLSYNC: CHOIRBREACH",
+    "hive-ascension": "Hive Ascension",
+    "hive-ascension-cycle": "HIVE ASCENSION — Campagne de la Ruche",
+    "intravore": "INTRAVAULT // Titan Harvest",
+    "iron-tempest": "Iron Tempest",
+    "jawa-the-duskmen": "JAWA: THE DUSKMEN",
+    "jigsaw-mastermind": "Jigsaw Mastermind",
+    "jurassic-arsenal": "Jurassic Arsenal",
+    "kaiju-rupture": "KAIJU // RUPTURE",
+    "kc-holographics": "Yu-Gi-Oh! 2.5D — Parcours solo",
+    "kidz-tv-after-hours": "KIDZ-TV: AFTER HOURS — v2.1.0",
+    "l-envers-du-salut": "L’Envers du Salut",
+    "l-envers-service-de-nuit": "L’ENVERS — Service de nuit",
+    "la-petite-fiole": "La Petite Fiole",
+    "la-riviere-des-absents": "La Rivière des Absents",
+    "lazarus-assembly": "LAZARUS // ASSEMBLY",
+    "le-registre-creux-les-epreuves-du-solde": "LE REGISTRE CREUX — Les Épreuves du Solde",
+    "le-rocher-qui-te-connait": "Le Rocher qui te connaît",
+    "le-seuil-noir-protocole-orphee": "Le Seuil Noir : Protocole Orphée",
+    "le-vide-doit-manger": "Le Vide doit manger",
+    "malaise-party": "MALAISE PARTY — Le Studio des Absents",
+    "manga-break-le-dernier-brouillon": "MANGA//BREAK — Le Dernier Brouillon",
+    "manga-finder": "MangaFinder",
+    "mass-effect-relay-chronicles": "MASS EFFECT — RELAY CHRONICLES",
+    "mecha-overdrive": "MECHA OVERDRIVE — Circuit Zero",
+    "media-gatherer": "MediaGatherer",
+    "meme-battle-internet-legends": "MEME BATTLE — Internet Legends",
+    "miyabi-rhythm": "Miyabi Rhythm",
+    "moonlit-maid-cafe-simulator": "Moonlit Maid Café Simulator",
+    "moustique-the-video-game": "MOUSTIQUE: THE VIDEO GAME",
+    "mr-bean-total-chaos-collection": "Mr Bean — Total Chaos Collection",
+    "multiverse-breach": "Brèche Multiverselle",
+    "neon-clash-arena-protocol": "NEON//CLASH: ARENA PROTOCOL",
+    "neon-descent": "NEON DESCENT: 03:33",
+    "neon-rift-racers": "Neon Rift Racers",
+    "nexus-of-torment": "NEXUS OF TORMENT — Liturgie nerveuse",
+    "nocturne-dead-frequency": "NOCTURNE: Dead Frequency",
+    "nocturne-signal": "NOCTURNE SIGNAL",
+    "octo-arsenal": "OCTO//ARSENAL",
+    "petits-poissons-red-tide": "Petits Poissons: RED TIDE",
+    "pip-le-tresor-des-huit-pattes": "PIP : Le Trésor des Huit Pattes",
+    "planck-antimatter-dominion": "PLANCK: ANTIMATTER DOMINION",
+    "port-de-pluie-baie-vivante": "Port de Pluie — La Baie vivante",
+    "pulse-rail": "PULSE//RAIL",
+    "ragtime-rumble": "Ragtime Rumble — Édition originale",
+    "resident-evil-bow-protocol": "RESIDENT EVIL — B.O.W. PROTOCOL",
+    "retro-room-prototype": "RETRO//ROOM — Prototype Codex 0.1",
+    "rift-titan-protocol": "RIFT//TITAN: PROTOCOL",
+    "scp-foundation-site-director": "SCP Foundation: Site Director — Deep Protocol",
+    "sg2d-expedition": "SG2D: Legacy Command",
+    "shadow-codec-ops": "Shadow Codec Ops",
+    "silent-hill-halo-of-flesh": "SILENT HILL — HALO OF FLESH",
+    "snail-dette-immortelle": "S.N.A.I.L. - La Dette Immortelle",
+    "snake-no-signal": "SNAKE // NO SIGNAL",
+    "soleil-mort": "SOLEIL MORT",
+    "soma-massilia": "SOMA//MASSILIA — La Chair sous Licence",
+    "son-of-a-legacy-forge": "SON OF A…! — Legacy Forge",
+    "souvenirs-retrouves": "Souvenirs Retrouvés",
+    "spinframe": "SpinFrame",
+    "spiralis-prototype": "SPIRALIS — Prototype Codex",
+    "steel-stride-walker-front": "STEEL STRIDE: Walker Front",
+    "strike-command-desert-thunder": "Strike Command: Desert Thunder 2.5D — Version 3.0",
+    "suture-noire-les-heritiers-du-gouffre": "SUTURE NOIRE — Les Héritiers du Gouffre",
+    "terra-testudo-les-mondes-dos": "Terra Testudo — Les Mondes-Dos",
+    "tetracrypt-the-well": "TETRACRYPT: THE WELL",
+    "the-house-of-the-dead-25d": "The House of the Dead 2.5D",
+    "tiffany-pixelverse-omniverse": "Tiffany : Les Portes du Pixelverse — Édition Omniverse",
+    "triarche-ciel-rouge": "TRIARCHE : Ciel Rouge",
+    "umbra-les-heures-noires": "UMBRA — Les Heures Noires",
+    "umbrella-hive-manager": "Red Queen Hive OS",
+    "valkyrie-sweeper-dark-siege": "Infernal City: Valkyrie Sweeper",
+    "veilbound-les-visages-du-monde-brise": "VEILBOUND — Les Visages du Monde Brisé",
+    "vesper-rite-les-dettes-de-la-maison-creuse": "VESPER//RITE — Les Dettes de la Maison-Creuse",
+    "vitrineverse": "VITRINE//VERSE",
+    "voie-13-peage-de-nuit": "VOIE 13 — Péage de nuit",
+    "vortex-command": "Vortex Command",
+    "world-hive-wars": "WORLD HIVE WARS",
+    "xeno-trace": "XENO//TRACE — Hive Signal",
+    "xenomorph-tamagotchi": "MU/TH/UR 6000",
+    "xion-operator-node": "XION // Operator Node",
+    "yautja-apex-hunt": "Yautja: Apex Hunt",
+    "yautja-hive-warriors": "PREDATOR: HIVE WARRIORS",
+    "yautja-la-longue-chasse": "Yautja : La Longue Chasse",
+    "yomi-no-kage": "Yomi no Kage - L'Ombre du Shogun",
+    "yugioh-25d-holograms": "YU-GI-OH! — HOLOGRAM DUEL 2.5D"
   }
 }

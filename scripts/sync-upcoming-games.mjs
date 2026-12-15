@@ -1,5 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { classifyLinkDestination } from "./link-destination-classifier.mjs";
 import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -52,9 +53,12 @@ async function verifyPublicUrl(url) {
       signal: controller.signal
     });
     const contentType = response.headers.get("content-type") || "";
-    return response.status >= 200
-      && response.status < 400
-      && contentType.toLowerCase().includes("text/html");
+    if (!contentType.toLowerCase().includes("text/html")) return false;
+    const result = classifyLinkDestination({
+      requestedUrl: url, effectiveUrl: response.url, status: response.status,
+      headers: response.headers, body: await response.text()
+    });
+    return result.state === "reachable";
   } catch {
     return false;
   } finally {
@@ -238,6 +242,15 @@ async function main() {
   }
 
   if (shouldWrite) {
+    // The audit requires the production URL to agree in both inventories.
+    const matrixPath = path.join(root, "docs/MEDIA_FIDELITY_MATRIX_2026-11-01.json");
+    const matrix = JSON.parse(await readFile(matrixPath, "utf8"));
+    for (const { id, url } of promotions) {
+      const row = matrix.entries.find(entry => entry.id === id);
+      if (!row || row.productionLink) throw new Error("Lien inattendu dans la matrice pour " + id);
+      row.productionLink = url;
+    }
+    await writeFile(matrixPath, JSON.stringify(matrix, null, 2) + "\n", "utf8");
     await writeFile(cataloguePath, serializeCatalogue(catalogue), "utf8");
     const reparsed = extractCatalogue(await readFile(cataloguePath, "utf8"));
     if (JSON.stringify(reparsed) !== JSON.stringify(catalogue)) {

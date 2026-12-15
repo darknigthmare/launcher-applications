@@ -1,5 +1,16 @@
 window.LAUNCHER_RELEASES = [
   {
+    "version": "1.22.0",
+    "date": "2026-12-15",
+    "title": "Deux jeux en préparation et de nouvelles galeries",
+    "highlights": [
+      "Dans The Interview, suis Mathieu à travers la caméra de Lucas. Dans TempoBountyHunter, traque les anomalies à travers les époques. Les deux jeux sont en préparation.",
+      "Découvre la campagne de Death Stranding 2D et les arènes de Half-Life Resonance en images. Les anciens visuels restent consultables dans les archives du mode édition.",
+      "Malaise Party s’ouvre désormais sans connexion Vercel."
+    ],
+    "appIds": ["the-interview", "tempo-bounty-hunter", "death-stranding-2d", "resonance-boss-battle", "malaise-party"]
+  },
+  {
     "version": "1.21.0",
     "date": "2026-12-03",
     "title": "Les jeux de combat et leurs accès",

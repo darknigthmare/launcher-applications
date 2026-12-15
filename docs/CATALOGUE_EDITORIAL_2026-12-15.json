@@ -1,0 +1,471 @@
+{
+  "date": "2026-12-15",
+  "scope": "Révision des textes et de la recherche dans les 177 fiches existantes. Les contrôles portent sur les indications des jeux, leurs pages publiques et les guides des projets. Ils ne constituent pas une recette complète des campagnes.",
+  "affectedCards": 103,
+  "affectedGameCards": 91,
+  "fields": {
+    "description": 56,
+    "pitch": 32,
+    "tags": 72,
+    "name": 9,
+    "playStyle": 7,
+    "launchInstructions": 1,
+    "genre": 1
+  },
+  "changedFieldsById": {
+    "adhd-rpg": [
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "cainos": [
+      "name",
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "manga-finder": [
+      "description",
+      "pitch"
+    ],
+    "budgetia": [
+      "description",
+      "pitch"
+    ],
+    "can-i-eat-it": [
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "xenomorph-tamagotchi": [
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "shadow-codec-ops": [
+      "tags"
+    ],
+    "jigsaw-mastermind": [
+      "pitch",
+      "tags"
+    ],
+    "apertire-enrichment-os": [
+      "description"
+    ],
+    "umbrella-hive-manager": [
+      "description",
+      "pitch"
+    ],
+    "hellbound-hotel-manager": [
+      "tags"
+    ],
+    "combine-administrator-simulator": [
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "sg2d-expedition": [
+      "name",
+      "description",
+      "tags"
+    ],
+    "spinframe": [
+      "description",
+      "pitch"
+    ],
+    "vortex-command": [
+      "description"
+    ],
+    "chroma-forge": [
+      "description",
+      "pitch"
+    ],
+    "yautja-la-longue-chasse": [
+      "description"
+    ],
+    "xion-operator-node": [
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "hive-ascension-cycle": [
+      "name"
+    ],
+    "miyabi-rhythm": [
+      "description",
+      "pitch"
+    ],
+    "kc-holographics": [
+      "name",
+      "playStyle",
+      "launchInstructions",
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "octo-arsenal": [
+      "tags"
+    ],
+    "breach-blitz-spinoff": [
+      "description"
+    ],
+    "yautja-apex-hunt": [
+      "description"
+    ],
+    "valkyrie-sweeper-dark-siege": [
+      "name",
+      "playStyle",
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "dead-ground": [
+      "description"
+    ],
+    "scp-foundation-site-director": [
+      "description",
+      "pitch"
+    ],
+    "echobound": [
+      "name"
+    ],
+    "chord-of-dread": [
+      "description",
+      "tags"
+    ],
+    "echo-forest": [
+      "playStyle",
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "l-envers-service-de-nuit": [
+      "description",
+      "tags"
+    ],
+    "echo-weave": [
+      "description",
+      "tags"
+    ],
+    "xeno-trace": [
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "digirift-go": [
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "duel-spirits-worldbound": [
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "spiralis-prototype": [
+      "description"
+    ],
+    "snake-no-signal": [
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "rift-titan-protocol": [
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "retro-room-prototype": [
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "nocturne-dead-frequency": [
+      "description",
+      "tags"
+    ],
+    "neon-rift-racers": [
+      "playStyle",
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "moustique-the-video-game": [
+      "description",
+      "tags"
+    ],
+    "bounce-arena-prototype-fan-jouable": [
+      "name",
+      "tags"
+    ],
+    "arcade-null-high-score-protocol": [
+      "description",
+      "tags"
+    ],
+    "brigade-premier-degre": [
+      "name",
+      "description",
+      "tags"
+    ],
+    "intravore": [
+      "name",
+      "genre",
+      "playStyle",
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "malaise-party": [
+      "description"
+    ],
+    "planck-antimatter-dominion": [
+      "description"
+    ],
+    "aliens-tantalus-frontier": [
+      "description"
+    ],
+    "mass-effect-relay-chronicles": [
+      "description",
+      "pitch"
+    ],
+    "resident-evil-bow-protocol": [
+      "playStyle",
+      "description"
+    ],
+    "digital-circus-encore": [
+      "description"
+    ],
+    "yugioh-25d-holograms": [
+      "description"
+    ],
+    "riftcasters-chaos-anglers": [
+      "description"
+    ],
+    "deadline-outbreak": [
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "derniere-ligne-zero-repli": [
+      "description"
+    ],
+    "massilia-cyberpunk": [
+      "description"
+    ],
+    "dont-look-when-they-say-soleil": [
+      "description",
+      "pitch"
+    ],
+    "maid-cafe-simulator-deluxe": [
+      "description",
+      "pitch"
+    ],
+    "death-stranding-2d": [
+      "playStyle",
+      "description",
+      "pitch",
+      "tags"
+    ],
+    "resonance-boss-battle": [
+      "description",
+      "pitch"
+    ],
+    "stargate-chevron": [
+      "description",
+      "pitch"
+    ],
+    "armax-relay-clash": [
+      "description"
+    ],
+    "le-registre-creux-les-epreuves-du-solde": [
+      "tags"
+    ],
+    "echo-drive": [
+      "tags"
+    ],
+    "derriere-le-tain": [
+      "tags"
+    ],
+    "fractal-chaos-recursive-rift": [
+      "tags"
+    ],
+    "croq-collect-le-tresor-au-fond-du-paquet": [
+      "tags"
+    ],
+    "carrion-walk-la-faim-des-rues": [
+      "tags"
+    ],
+    "feather-beat-parade-nuptiale": [
+      "tags"
+    ],
+    "dicebound-rpg": [
+      "tags"
+    ],
+    "fractal-chaos-studio": [
+      "tags"
+    ],
+    "le-rocher-qui-te-connait": [
+      "tags"
+    ],
+    "lazarus-assembly": [
+      "tags"
+    ],
+    "encrevivante-le-livre-qui-vous-regarde": [
+      "tags"
+    ],
+    "emu-simulator-la-longue-marche": [
+      "tags"
+    ],
+    "steel-stride-walker-front": [
+      "tags"
+    ],
+    "hearts-and-horns-maid-bar": [
+      "tags"
+    ],
+    "world-hive-wars": [
+      "tags"
+    ],
+    "tiffany-pixelverse-omniverse": [
+      "tags"
+    ],
+    "dead-feed": [
+      "tags"
+    ],
+    "le-vide-doit-manger": [
+      "tags"
+    ],
+    "la-riviere-des-absents": [
+      "tags"
+    ],
+    "voie-13-peage-de-nuit": [
+      "tags"
+    ],
+    "vesper-rite-les-dettes-de-la-maison-creuse": [
+      "tags"
+    ],
+    "tetracrypt-the-well": [
+      "tags"
+    ],
+    "suture-noire-les-heritiers-du-gouffre": [
+      "tags"
+    ],
+    "neon-descent": [
+      "tags"
+    ],
+    "mr-bean-total-chaos-collection": [
+      "tags"
+    ],
+    "meme-battle-internet-legends": [
+      "tags"
+    ],
+    "manga-break-le-dernier-brouillon": [
+      "tags"
+    ],
+    "gamevault-room-3d": [
+      "tags"
+    ],
+    "black-gospel-the-ninth-cadaver": [
+      "tags"
+    ],
+    "astral-dominion": [
+      "tags"
+    ],
+    "petits-poissons-red-tide": [
+      "tags"
+    ],
+    "umbra-les-heures-noires": [
+      "tags"
+    ],
+    "nocturne-signal": [
+      "tags"
+    ],
+    "strike-command-desert-thunder": [
+      "tags"
+    ],
+    "nexus-of-torment": [
+      "tags"
+    ],
+    "jawa-the-duskmen": [
+      "tags"
+    ],
+    "mecha-overdrive": [
+      "tags"
+    ],
+    "spermatozoid-kart-omega": [
+      "tags"
+    ],
+    "riff-rush": [
+      "tags"
+    ]
+  },
+  "selectedChecks": {
+    "sg2d-expedition": {
+      "entryPoint": "https://sg2d.vercel.app",
+      "finding": "Le titre public et le guide présentent une campagne originale. Les missions emploient des adresses de sept à neuf symboles. Le module Stargate Chevron conserve une fiche séparée."
+    },
+    "intravore": {
+      "entryPoint": "https://intravore.vercel.app",
+      "finding": "Le jeu actuel est INTRAVAULT, une campagne solo à la première personne. La coopération figurait dans des références de conception. Les trois issues d’une chasse dépendent du sort réservé au titan."
+    },
+    "valkyrie-sweeper-dark-siege": {
+      "entryPoint": "https://infernal-city-five.vercel.app",
+      "finding": "Le titre déployé est Infernal City: Valkyrie Sweeper. Le briefing d’Haven annonce le Léviathan à la quinzième vague."
+    },
+    "death-stranding-2d": {
+      "entryPoint": "https://github.com/darknigthmare/Death-Stranding-2D/blob/HEAD/JOUER.html",
+      "finding": "Le terminal confirme à tort plusieurs livraisons. La tournée de Sam passe par la station de pompage puis le relais des confluents. Échos de la Grève conserve sa fiche de duel."
+    },
+    "echo-forest": {
+      "entryPoint": "https://echo-forest-three.vercel.app",
+      "finding": "Les onze minutes raconte la disparition de Maëlle. L’expédition classique comporte huit relais. Chaque campagne possède sa propre sauvegarde."
+    },
+    "xion-operator-node": {
+      "entryPoint": "https://xion-operator-node.vercel.app",
+      "finding": "Le navire porte le nom d’Aletheia. L’écran de l’opérateur situe la transmission en D-09. Les lignes téléphoniques servent de sorties."
+    },
+    "cainos": {
+      "entryPoint": "https://cainos.vercel.app",
+      "finding": "Le bureau C&A donne accès aux courriels, aux journaux et aux épisodes à simuler. Encore reste accessible séparément."
+    },
+    "kc-holographics": {
+      "entryPoint": "https://yugioh-25d-holograms.vercel.app",
+      "finding": "La page commune aux deux fiches Yu-Gi-Oh! propose « Ouvrir le parcours » et douze défis en solo. La seconde fiche décrit les duels et la construction de decks."
+    },
+    "xeno-trace": {
+      "entryPoint": "https://xeno-trace.vercel.app",
+      "finding": "La Reine doit être repoussée. Elle ne peut pas être stockée dans l’unité de confinement mobile."
+    },
+    "digirift-go": {
+      "entryPoint": "https://digirift-go.vercel.app",
+      "finding": "Digi-Balises, partenaire de route, capture et digivolution distinguent cette chasse des autres jeux géolocalisés."
+    },
+    "duel-spirits-worldbound": {
+      "entryPoint": "https://duel-spirits-worldbound.vercel.app",
+      "finding": "Les sceaux permettent de capturer les esprits. Les duels opposent deux équipes de trois."
+    },
+    "retro-room-prototype": {
+      "entryPoint": "https://retro-room-prototype.vercel.app",
+      "finding": "Le joueur insère une cartouche ou un disque dans la console avant de se placer devant le téléviseur."
+    },
+    "neon-rift-racers": {
+      "entryPoint": "https://neon-rift-racers.vercel.app",
+      "finding": "La description du jeu indique une course en 2,5D, quatre circuits et sept adversaires."
+    },
+    "snake-no-signal": {
+      "entryPoint": "https://snake-no-signal.vercel.app",
+      "finding": "Le téléphone démarre à 04 h 04. Les fragments reconstituent le numéro. Il faut atteindre l’antenne de sortie."
+    },
+    "echo-weave": {
+      "entryPoint": "https://echo-weave-green.vercel.app",
+      "finding": "Les doubles rejouent les gestes enregistrés à la phrase musicale précédente. Plusieurs sceaux doivent être occupés simultanément."
+    },
+    "deadline-outbreak": {
+      "entryPoint": "https://deadline-outbreak.vercel.app/",
+      "finding": "Le changement de voie détermine le calcul appliqué aux effectifs de l’escouade."
+    },
+    "combine-administrator-simulator": {
+      "entryPoint": "https://combine-administrator-simulator.vercel.app",
+      "finding": "Le jeu de gestion impose une limite quotidienne d’ordres et des contraintes de rations et de production. Boss Battle possède une fiche distincte."
+    }
+  }
+}

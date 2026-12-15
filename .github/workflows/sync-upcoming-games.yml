@@ -50,7 +50,7 @@ jobs:
         run: |
           git diff --check
           npm test
-          test "$(git diff --name-only)" = "assets/recent-games.js"
+          test "$(git diff --name-only)" = "$(printf '%s\n' assets/recent-games.js docs/MEDIA_FIDELITY_MATRIX_2026-11-01.json)"
 
       - name: Créer ou actualiser la pull request
         if: steps.changes.outputs.changed == 'true'
@@ -62,7 +62,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -C "$BRANCH"
-          git add assets/recent-games.js
+          git add assets/recent-games.js docs/MEDIA_FIDELITY_MATRIX_2026-11-01.json
           git commit -m "chore: publier les jeux vérifiés"
           git push --force-with-lease origin "$BRANCH"
           PR_URL="$(gh pr list --head "$BRANCH" --state open --json url --jq '.[0].url')"

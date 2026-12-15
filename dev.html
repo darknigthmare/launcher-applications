@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#101214">
+  <title>Archives visuelles · Dev — Mon Launcher</title>
+  <link rel="icon" href="assets/launcher-icon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f4f0e8;
+      --line: #363b40;
+      --muted: #b6bec7;
+      --gold: #ffcf5a;
+      font: 16px/1.5 system-ui, sans-serif;
+      color: var(--ink);
+      background: #101214;
+    }
+    * { box-sizing: border-box }
+    body { width: min(94%, 1460px); margin: auto; padding: 25px 0 60px }
+    a { color: #87ddff; text-underline-offset: .22em }
+    button, input, select {
+      font: inherit; background: #1b1f23; color: inherit; border: 1px solid var(--line);
+      padding: 10px 14px; border-radius: 9px; min-width: 0;
+    }
+    button, select { cursor: pointer }
+    :focus-visible { outline: 3px solid #70d6ff; outline-offset: 3px }
+    button:hover { border-color: var(--gold); color: var(--gold) }
+    header, .tools, .controls, .caption { display: flex; align-items: center; gap: 12px; flex-wrap: wrap }
+    header, .caption { justify-content: space-between }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 18px }
+    header a { text-decoration: none; font-weight: 650 }
+    header span, .type, #position {
+      font: 600 12px/1.4 ui-monospace, monospace; color: var(--gold);
+      letter-spacing: .1em; text-transform: uppercase;
+    }
+    h1 { font-size: clamp(2rem,4vw,3.8rem); margin: 32px 0 10px; line-height: 1.08; letter-spacing: -.05em }
+    p { margin: 0; color: var(--muted) }
+    .tools { margin: 26px 0 12px }
+    #query { flex: 1 1 280px; max-width: 560px }
+    #type { flex: 0 1 240px }
+    #summary { margin: 14px 0 18px; font-size: .92rem }
+    #wall { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,310px),1fr)); gap: 18px }
+    .frame { display: flex; flex-direction: column; padding: 0; overflow: hidden; text-align: left; border-radius: 14px }
+    .frame img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: contain; background: #090a0d }
+    .frame .type { padding: 16px 16px 5px }
+    .frame strong { padding: 0 16px 16px; overflow-wrap: anywhere; line-height: 1.28 }
+    #more { display: block; margin: 26px auto 0 }
+    [hidden] { display: none !important }
+    dialog { width: min(1200px,96vw); background: #121518; border: 1px solid var(--line); padding: 16px; border-radius: 14px }
+    dialog::backdrop { background: #050709ed }
+    .controls { justify-content: center; gap: 8px }
+    #full { width: 100%; height: min(66dvh, 68vw); min-height: 160px; object-fit: contain; background: #07090b; margin: 14px 0; display: block }
+    h2 { font-size: 1.18rem; margin: 0; line-height: 1.3 }
+    #detail { margin: 6px 0 12px }
+    #original { margin-right: 20px }
+    @media (max-width: 620px) {
+      body { width: 92% }
+      #query, #type { flex-basis: 100%; max-width: none }
+      dialog { padding: 10px }
+      .controls button { padding: 9px 12px }
+      #wall { gap: 16px }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="./">← Mon Launcher</a>
+    <span>Dev / Iconothèque</span>
+  </header>
+  <main>
+    <h1>Archives visuelles</h1>
+    <p>Anciennes couvertures, illustrations et captures conservées pour inspirer de futures versions.</p>
+    <div class="tools" role="search" aria-label="Filtrer les archives">
+      <input id="query" type="search" aria-label="Rechercher un jeu ou une application" placeholder="Rechercher un jeu ou une application…" autocomplete="off">
+      <select id="type" aria-label="Type de visuel">
+        <option value="">Tous les visuels</option>
+        <option>Couverture</option>
+        <option>Illustration</option>
+        <option>Capture</option>
+        <option>Aperçu</option>
+      </select>
+      <button id="reset" type="button">Tout afficher</button>
+    </div>
+    <p id="summary" role="status">Ouverture des archives…</p>
+    <div id="wall"></div>
+    <button id="more" type="button" hidden>Voir la suite</button>
+  </main>
+  <dialog id="viewer" aria-labelledby="title" aria-describedby="detail">
+    <div class="caption">
+      <span id="position"></span>
+      <div class="controls">
+        <button id="prev" type="button" aria-label="Image précédente">←</button>
+        <button id="next" type="button" aria-label="Image suivante">→</button>
+        <button id="close" type="button" autofocus>Fermer</button>
+      </div>
+    </div>
+    <img id="full" alt="">
+    <h2 id="title"></h2>
+    <p id="detail" aria-live="polite"></p>
+    <a id="original" target="_blank" rel="noopener">Ouvrir l’original</a>
+    <a id="card">Voir la fiche actuelle</a>
+  </dialog>
+  <script>
+    const byId = id => document.getElementById(id);
+    const query = byId("query"), type = byId("type"), wall = byId("wall"), viewer = byId("viewer");
+    const normalize = value => value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const images = [];
+    let filtered = [], cursor = 0, index = 0;
+
+    function show(i) {
+      index = (i + filtered.length) % filtered.length;
+      const item = filtered[index];
+      byId("title").textContent = item.title;
+      byId("detail").textContent = item.kind + " · " + item.label;
+      byId("position").textContent = (index + 1) + " / " + filtered.length;
+      byId("full").src = byId("original").href = item.asset;
+      byId("full").alt = item.title + " — " + item.label;
+      byId("card").href = "./?fiche=" + encodeURIComponent(item.id);
+      byId("prev").disabled = byId("next").disabled = filtered.length === 1;
+      if (!viewer.open) viewer.showModal();
+    }
+
+    function appendBatch() {
+      const stop = Math.min(cursor + 24, filtered.length);
+      for (; cursor < stop; cursor++) {
+        const i = cursor, item = filtered[i];
+        const frame = document.createElement("button"), image = document.createElement("img");
+        const tag = document.createElement("span"), name = document.createElement("strong");
+        frame.type = "button";
+        frame.className = "frame";
+        image.loading = "lazy";
+        image.decoding = "async";
+        image.alt = item.label;
+        image.src = item.asset;
+        tag.className = "type";
+        tag.textContent = item.kind;
+        name.textContent = item.title;
+        frame.append(image, tag, name);
+        frame.addEventListener("click", () => show(i));
+        wall.append(frame);
+      }
+      byId("more").hidden = cursor === filtered.length;
+    }
+
+    function render() {
+      const words = normalize(query.value).split(" ");
+      filtered = images.filter(item => (!type.value || item.kind === type.value) && words.every(w => item.search.includes(w)));
+      const n = filtered.length, games = new Set(filtered.map(item => item.id)).size;
+      byId("summary").textContent = n ? n + (n === 1 ? " visuel" : " visuels") + " · " +
+        games + (games === 1 ? " fiche" : " fiches") : "Aucun visuel trouvé. Essaie un autre titre ou retire le filtre.";
+      wall.replaceChildren();
+      cursor = 0;
+      appendBatch();
+    }
+
+    async function init() {
+      const response = await fetch("assets/app-gallery-admin.json", {cache: "no-cache"});
+      if (!response.ok) throw new Error("Archives indisponibles");
+      const data = await response.json();
+      const seen = new Set();
+      function add(id, kind, asset, label) {
+        if (seen.has(asset) || asset.includes("..") || !/^assets\/[a-zA-Z0-9_./-]+\.(?:png|webp|jpe?g)$/i.test(asset)) return;
+        seen.add(asset);
+        const title = data.titles[id] || id;
+        images.push({id, title, kind, asset, label, search: normalize(title + " " + id + " " + label)});
+      }
+      for (const item of data.retired) add(item.id, item.kind, item.asset, item.label);
+      for (const [id, file] of Object.entries(data.previousPresentations)) add(id, "Illustration", file, "Première illustration de la fiche");
+      for (const [id, file] of Object.entries(data.previousPreviews)) add(id, "Aperçu", file, "Ancien aperçu de la fiche");
+      for (const [id, files] of Object.entries(data.previousScreenshots)) {
+        files.forEach((file, i) => add(id, "Capture", file, "Ancienne galerie · vue " + (i + 1)));
+      }
+      query.value = new URLSearchParams(location.search).get("q") || "";
+      query.oninput = type.onchange = render;
+      byId("more").onclick = () => {
+        const firstNew = cursor;
+        appendBatch();
+        wall.children[firstNew]?.focus();
+      };
+      byId("reset").onclick = () => { query.value = type.value = ""; render(); query.focus(); };
+      byId("close").onclick = () => viewer.close();
+      byId("prev").onclick = () => show(index - 1);
+      byId("next").onclick = () => show(index + 1);
+      viewer.onkeydown = event => {
+        if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+          event.preventDefault();
+          show(index + (event.key === "ArrowRight" ? 1 : -1));
+        }
+      };
+      render();
+    }
+
+    init().catch(() => { byId("summary").textContent = "Archives indisponibles. Recharge cette page pour réessayer."; });
+  </script>
+</body>
+</html>
