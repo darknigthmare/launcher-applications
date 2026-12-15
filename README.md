@@ -1,6 +1,14 @@
 # Mon Launcher
 
-Version du dépôt **1.21.0** · **177 fiches, dont 164 dans la collection Jeux** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
+Version du dépôt **1.22.0** · **179 fiches, dont 166 dans la collection Jeux** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
+
+## Version 1.22 — Galeries et archives visuelles (15 décembre 2026)
+
+[The Interview](https://launcher-applications.vercel.app/?fiche=the-interview) et [TempoBountyHunter](https://launcher-applications.vercel.app/?fiche=tempo-bounty-hunter) rejoignent les jeux en préparation. Le catalogue attend une version publique vérifiée avant de proposer « Jouer ». [Malaise Party](https://malaise-party.vercel.app/) utilise maintenant son adresse publique. [Contrôle des accès](docs/link-proof/catalogue-coverage-2026-12-15.json)
+
+Les [103 fiches révisées](docs/CATALOGUE_EDITORIAL_2026-12-15.json) conservent leurs identifiants. Le catalogue présente 25 couvertures nouvelles ou remplacées et 60 vues supplémentaires issues de 13 jeux. Les [sources et empreintes des images](assets/native-covers.json) distinguent les captures en jeu, les menus et les vues de référence. Les deux jeux annoncés ont des titres typographiques en attendant leurs premières captures.
+
+Dans le menu latéral, active **Mode édition** puis ouvre **[Archives visuelles · Dev](https://launcher-applications.vercel.app/dev.html)**. Les 487 visuels archivés couvrent 144 fiches. Recherche un jeu, filtre les visuels par type et ouvre une image pour la voir en entier. Les flèches du clavier permettent de feuilleter la sélection. Le mode édition masque les archives dans le catalogue courant. Comme le reste du site statique, les fichiers de cette page sont publics.
 
 ## Version 1.21 — Jeux de combat (3 décembre 2026)
 
@@ -226,7 +234,7 @@ Les personnalisations restent dans le `localStorage` du navigateur. Elles ne mod
 
 ## Organisation des jeux
 
-Chaque jeu est classé sous `Jeux → Jeux originaux` ou `Jeux → Fan games`, puis dans un genre principal : Action & tir, Stratégie & tactique, Gestion & simulation, Survie & horreur, RPG & progression, Rythme & arcade, Aventure & exploration ou Puzzle & cartes.
+Chaque jeu est classé sous `Jeux → Jeux originaux` ou `Jeux → Fan games`, puis dans un genre principal : Action & tir, Combat & versus, Stratégie & tactique, Gestion & simulation, Survie & horreur, RPG & progression, Rythme & arcade, Aventure & exploration ou Puzzle & cartes.
 
 Les fan-games conservent leur franchise ou jeu de base dans `baseGame`, afin que ce rattachement soit visible et recherchable. AnotherDay’Z est explicitement un jeu original.
 
@@ -242,7 +250,7 @@ Puis ouvrir `http://127.0.0.1:8000`.
 
     npm test
 
-L’audit valide la syntaxe, les identifiants et URL, la taxonomie, les états de publication, les dates d’ajout, le journal SemVer, tous les aperçus et présentations, les 112 illustrations précédentes, les galeries (au moins cinq vues), les icônes, le manifeste, le service worker et le contrat de synchronisation. Il contrôle aussi que chaque ancien visuel est unique, lisible et différent de la présentation OpenAI active, que les vingt-huit applications créées sans illustration antérieure sont explicitement identifiées, que le compte média est cohérent et que le shell PWA reste inférieur à 5 Mo.
+L’audit valide la syntaxe, les identifiants et URL, la taxonomie, les états de publication, les dates d’ajout, le journal SemVer, tous les aperçus et présentations, les 112 illustrations précédentes, les galeries et les fichiers retirés de la vitrine, les icônes, le manifeste, le service worker et le contrat de synchronisation. Il contrôle aussi que chaque ancien visuel est unique, lisible et différent de la présentation OpenAI active, que les vingt-huit applications créées sans illustration antérieure sont explicitement identifiées, que le compte média est cohérent et que le shell PWA reste inférieur à 5 Mo.
 
 Pour simuler la détection sans écrire :
 
@@ -262,7 +270,7 @@ La synchronisation est **fail-closed** : elle ne publie rien si une preuve manqu
 - un projet Vercel réellement lié à ce même dépôt et au même identifiant de dépôt ;
 - un déploiement de production `READY`, promu et doté d’un alias ;
 - une URL HTTPS candidate qui répond correctement ;
-- une modification limitée aux champs `link`, `status` et `releaseState` de l’entrée déjà autorisée.
+- une modification limitée aux champs `link`, `status` et `releaseState` de l’entrée déjà autorisée et au lien `productionLink` correspondant dans la matrice média.
 
 Si les jetons ou identifiants requis sont absents, le script ignore la synchronisation sans modifier le catalogue. Un dépôt ou déploiement absent laisse le jeu en `upcoming`. Le workflow n’écrit jamais directement sur `main` : après audit, il crée ou actualise une pull request dédiée.
 
@@ -279,10 +287,10 @@ Le fichier `assets/upcoming-games.json` fournit également des valeurs par défa
 
 1. Ajouter son objet dans `starterApps` dans `index.html`, ou dans `assets/recent-games.js`, avec un `id` unique.
 2. Renseigner `releaseState` (`upcoming` ou `published`) et `addedAt` au format ISO. Une entrée `published` doit avoir un lien ; une entrée `upcoming` ne doit pas en inventer.
-3. Pour un jeu, renseigner `gameKind`, l’un des huit `genre` et, pour un fan-game, `baseGame`.
-4. Générer une présentation dédiée avec OpenAI `image_gen`, la placer sous `assets/presentations/`, puis enregistrer sa provenance et son SHA-256 dans `assets/openai-art-manifest.json`. Ajouter aussi un aperçu distinct sous `assets/previews/`.
-5. Ajouter au moins cinq vues sous `assets/screenshots/<id>/` et les référencer dans `assets/app-gallery-admin.json`. Si l’application remplace une présentation existante, déplacer l’ancien visuel sous `assets/presentations/previous/` et renseigner `previousPresentation` dans l’objet de galerie, à côté de `images`.
-6. Ajouter le symbole `icon-<id>` dans `assets/app-icons.svg`.
+3. Pour un jeu, renseigner `gameKind`, l’un des neuf genres et, pour un fan-game, `baseGame`.
+4. Privilégier les visuels du jeu. Documenter la couverture et les scènes dans `assets/native-covers.json` avec leurs légendes, leurs sources et leur SHA-256. En l’absence de visuel, indiquer `mediaPendingReview` et conserver une galerie vide.
+5. Conserver les vues de la galerie courante dans `assets/app-gallery.json`. Ranger les éléments retirés dans `retired` et garder le titre dans `titles` de `assets/app-gallery-admin.json`. Lors du remplacement d’un fichier, copier son original sous `assets/archives/<version>/` avant tout écrasement. Mettre à jour la matrice média.
+6. Ajouter le symbole `icon-<id>` dans `assets/app-icons.svg` ou un monogramme pour une nouvelle découverte.
 7. Ajouter la version correspondante à `assets/catalogue-updates.js`, dans l’ordre décroissant des dates.
 8. Incrémenter `CACHE_NAME` dans `sw.js` si le shell change, puis exécuter `npm test` et vérifier le rendu desktop/mobile.
 

@@ -33,8 +33,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Fan games",
     "genre": "Gestion & simulation",
     "baseGame": "SCP Foundation",
-    "description": "Prends la direction d'un Site de la Fondation : construis sa couverture régionale, organise les installations de surface et creuse le complexe de confinement. Recrute le personnel, répartis les ressources et prépare tes procédures face aux crises. Tes décisions engagent le renseignement, l'éthique et la suspicion qui entourent le Site.",
-    "pitch": "Bâtis la couverture, sécurise les anomalies et maintiens ton Site en vie pendant chaque crise.",
+    "description": "En surface, ton établissement doit paraître ordinaire. Sous terre, creuse les salles de confinement, recrute les équipes de la Fondation et répartis les ressources entre les secteurs. Une crise mal gérée peut aussi attirer l’attention des voisins.",
+    "pitch": "En surface, les travaux se poursuivent. Personne ne doit savoir ce que renferme le Site.",
     "tags": [
       "Fan game",
       "Gestion & simulation",
@@ -113,7 +113,7 @@ window.LAUNCHER_RECENT_GAMES = [
   },
   {
     "id": "echobound",
-    "name": "ECHObound — Édition Codex Professionnelle",
+    "name": "ECHObound — La Cité des Échos",
     "category": "Jeux",
     "gameKind": "Jeux originaux",
     "genre": "Aventure & exploration",
@@ -453,7 +453,8 @@ window.LAUNCHER_RECENT_GAMES = [
       "Survie & horreur",
       "Survie",
       "Horreur",
-      "Action",
+      "Discrétion",
+      "Reflets",
       "3D"
     ],
     "icon": "LR",
@@ -476,10 +477,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Rythme & arcade",
-      "Survie",
       "Rythme",
-      "Stratégie",
-      "Action"
+      "Musique",
+      "Course",
+      "Survie"
     ],
     "icon": "ED",
     "link": "https://echo-drive.vercel.app",
@@ -501,10 +502,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Survie & horreur",
-      "Survie",
       "Horreur",
-      "Stratégie",
-      "Action"
+      "Miroir",
+      "Observation",
+      "Vue subjective"
     ],
     "icon": "DL",
     "link": "https://derriere-le-tain.vercel.app",
@@ -551,9 +552,9 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Action & tir",
-      "Rythme",
-      "Stratégie",
-      "Gestion",
+      "Fractales",
+      "Roguelite",
+      "Géométrie",
       "Action"
     ],
     "icon": "FC",
@@ -571,7 +572,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Rythme & arcade",
     "baseGame": "",
-    "description": "Mara Vey ne se déplace pas librement : les cinq pistes de sa partition gouvernent ses pas, sa respiration, sa lampe et ses gestes de survie. Traverse neuf chapitres répartis en trois actes ; chaque accord réussi permet d'avancer dans une scène à la première personne, chaque erreur met physiquement Mara en danger. Choisis tes routes, relie les indices et poursuis l'une des trois fins.",
+    "description": "Une piste fait avancer Mara Vey, une autre règle son souffle. Sur les cinq pistes de la partition, tes gestes commandent jusqu’à la lumière de sa lampe. Relie les indices et choisis ton chemin à travers neuf chapitres, sans laisser la Présence te rattraper.",
     "pitch": "La partition est ton corps. Joue juste pour avancer, rate une note et la Présence se rapproche.",
     "tags": [
       "Jeu original",
@@ -579,7 +580,7 @@ window.LAUNCHER_RECENT_GAMES = [
       "Horreur",
       "Survie",
       "Rythme",
-      "Stratégie"
+      "Cinq pistes"
     ],
     "icon": "CO",
     "link": "https://chord-of-dread.vercel.app",
@@ -601,8 +602,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Aventure & exploration",
-      "Aventure",
-      "Action",
+      "Céréales",
+      "Figurines",
       "Collection",
       "3D"
     ],
@@ -621,15 +622,16 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Aventure & exploration",
     "baseGame": "",
-    "description": "Explore la forêt pour retrouver les cassettes et remettre trois relais en service. Chaque calibration exige de tenir sous pression ; économise les piles de ta lampe et surveille tes déplacements, car la menace réagit à ce qu’elle voit et entend.",
-    "pitch": "Retrouve les cassettes, rallume les relais et ménage la lumière qui te reste.",
+    "description": "À 22 h 06, ta sœur appelle à l’aide. Onze minutes plus tard, un radar la photographie au volant. Tu retrouves la voiture vide. Suis les indices et écoute les avertissements des totems. Dans l’expédition classique, huit relais doivent être rétablis avant que le Chœur ne t’absorbe.",
+    "pitch": "Il manque onze minutes au récit de la disparition de Maëlle. La forêt en a gardé la trace.",
     "tags": [
       "Jeu original",
       "Aventure & exploration",
-      "Aventure",
+      "Enquête",
       "Horreur",
       "Survie",
-      "Stratégie"
+      "Exploration",
+      "3D"
     ],
     "icon": "EF",
     "link": "https://echo-forest-three.vercel.app",
@@ -637,7 +639,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "accent": "#d1e949",
     "presentation": "assets/presentations/echo-forest.webp",
     "image": "assets/previews/echo-forest.webp",
-    "playStyle": "Exploration horrifique et collecte"
+    "playStyle": "Enquête et exploration horrifiques en 3D"
   },
   {
     "id": "l-envers-service-de-nuit",
@@ -646,15 +648,15 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Survie & horreur",
     "baseGame": "",
-    "description": "Le service municipal t'envoie refermer des portes dans une ville qui imite mal la réalité. En vue subjective, utilise sept outils professionnels à travers neuf interventions, du palier 3B au dernier train. Compare le Réel, le Décalage et l'Envers, relève les anomalies et protège les habitants ; les traces que tu laisses, les preuves sauvées et tes choix ouvrent quatre conclusions.",
+    "description": "Le service municipal t’envoie refermer des portes dans une ville qui imite mal la réalité. Du palier 3B au dernier train, compare le Réel, le Décalage et l’Envers avec tes outils. À chaque intervention, décide quelles preuves sauver et comment protéger les habitants.",
     "pitch": "Ordre d'intervention : porte 3B. Elle n'existait pas hier. Signe le registre avant d'entrer.",
     "tags": [
       "Jeu original",
       "Survie & horreur",
-      "Horreur",
-      "Survie",
-      "Stratégie",
-      "Action"
+      "Enquête",
+      "Anomalies",
+      "Paranormal",
+      "Vue subjective"
     ],
     "icon": "LE",
     "link": "https://l-envers-service-de-nuit.vercel.app",
@@ -677,9 +679,9 @@ window.LAUNCHER_RECENT_GAMES = [
       "Jeu original",
       "Survie & horreur",
       "Survie",
-      "Stratégie",
-      "Gestion",
-      "Action"
+      "Zombies",
+      "Horde",
+      "Contamination"
     ],
     "icon": "CW",
     "link": "https://carrion-walk-la-faim-des-rues.vercel.app",
@@ -702,9 +704,9 @@ window.LAUNCHER_RECENT_GAMES = [
       "Jeu original",
       "Rythme & arcade",
       "Rythme",
-      "Stratégie",
-      "Action",
-      "Collection"
+      "Danse",
+      "Oiseaux",
+      "Chorégraphie"
     ],
     "icon": "FB",
     "link": "https://feather-beat-parade-nuptiale.vercel.app",
@@ -762,7 +764,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "presentation": "assets/presentations/chrono-recoil.webp",
     "image": "assets/previews/chrono-recoil.webp",
     "sourceRepository": "https://github.com/darknigthmare/chrono-recoil",
-    "sourceVersion": "1.6.0",
+    "sourceVersion": "1.14.0",
     "playStyle": "Tir rythmique à rebours"
   },
   {
@@ -777,10 +779,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "RPG & progression",
-      "Stratégie",
+      "Tactique",
       "RPG",
-      "Gestion",
-      "Action"
+      "Dés",
+      "Tour par tour"
     ],
     "icon": "DR",
     "link": "https://dicebound-rpg.vercel.app",
@@ -802,9 +804,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Puzzle & cartes",
-      "Aventure",
-      "Stratégie",
-      "Puzzle"
+      "Fractales",
+      "Géométrie",
+      "Mémoire",
+      "Observation"
     ],
     "icon": "FC",
     "link": "https://fractal-chaos-studio.vercel.app",
@@ -821,15 +824,15 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Puzzle & cartes",
     "baseGame": "",
-    "description": "La musique découpe le temps en phrases et transforme tes gestes en mémoires autonomes. Joue avec ces échos, laisse-les poursuivre leur mouvement et tisse les traces de ta présence au fil du morceau.",
+    "description": "À la fin de chaque phrase musicale, un double reprend exactement tes gestes. Place-toi sur un sceau en pensant à celui que tu devras rejoindre à la mesure suivante. Quand tous vos mouvements coïncident, la constellation s’allume.",
     "pitch": "Fais un geste, écoute son écho et tisse la phrase suivante.",
     "tags": [
       "Jeu original",
       "Puzzle & cartes",
       "Puzzle",
       "Rythme",
-      "Stratégie",
-      "Gestion"
+      "Musique",
+      "Échos"
     ],
     "icon": "EW",
     "link": "https://echo-weave-green.vercel.app",
@@ -876,10 +879,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Survie & horreur",
-      "Survie",
+      "Enquête",
       "Horreur",
-      "Rythme",
-      "Stratégie"
+      "Empreintes",
+      "Silhouettes"
     ],
     "icon": "LR",
     "link": "https://le-rocher-qui-te-connait.vercel.app",
@@ -901,10 +904,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Gestion & simulation",
-      "Survie",
-      "Stratégie",
+      "Revenant",
       "Gestion",
-      "Action"
+      "Soins",
+      "Choix narratifs"
     ],
     "icon": "LA",
     "link": "https://lazarus-assembly.vercel.app",
@@ -926,10 +929,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Aventure & exploration",
+      "Livre-jeu",
       "Aventure",
-      "Rythme",
-      "Stratégie",
-      "Action"
+      "Exploration",
+      "Choix narratifs"
     ],
     "icon": "EL",
     "link": "https://encrevivante-le-livre-qui-vous-rega.vercel.app",
@@ -951,10 +954,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Gestion & simulation",
-      "Gestion",
       "Survie",
-      "Stratégie",
-      "Action"
+      "Australie",
+      "Animaux",
+      "Exploration"
     ],
     "icon": "ÉS",
     "link": "https://emu-simulator-la-longue-marche.vercel.app",
@@ -976,9 +979,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Action & tir",
-      "Rythme",
-      "Stratégie",
-      "Action"
+      "Méchas",
+      "Tir tactique",
+      "Escorte",
+      "Deux sticks"
     ],
     "icon": "SS",
     "link": "https://steel-stride-walker-front.vercel.app",
@@ -1000,10 +1004,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Gestion & simulation",
-      "Rythme",
-      "Stratégie",
       "Gestion",
-      "Action"
+      "Romance",
+      "Visual novel",
+      "Mini-jeux"
     ],
     "icon": "HH",
     "link": "https://hearts-and-horns-maid-bar.vercel.app",
@@ -1025,9 +1029,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Fan game",
       "Stratégie & tactique",
-      "Survie",
-      "Stratégie",
-      "Gestion"
+      "Campagne",
+      "Escouade",
+      "Xénomorphes",
+      "Tactique"
     ],
     "icon": "WH",
     "link": "https://world-hive-wars.vercel.app",
@@ -1049,9 +1054,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Fan game",
       "Action & tir",
-      "Rythme",
-      "Stratégie",
-      "Action"
+      "Plateforme",
+      "Action",
+      "Portails",
+      "2D"
     ],
     "icon": "TL",
     "link": "https://tiffany-pixelverse-omniverse.vercel.app",
@@ -1073,9 +1079,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Survie & horreur",
-      "Survie",
       "Horreur",
-      "Action"
+      "Surveillance",
+      "Anomalies",
+      "Direct"
     ],
     "icon": "DF",
     "link": "https://dead-feed.vercel.app",
@@ -1092,14 +1099,15 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Fan games",
     "genre": "RPG & progression",
     "baseGame": "Alien",
-    "description": "Pars sur les traces des Xénomorphes dans une chasse géolocalisée. Repère les signaux, poursuis tes découvertes et enrichis ta collection.",
-    "pitch": "Suis le signal et retrouve ce qui se cache autour de toi.",
+    "description": "Un écho bouge près du nid. Suis-le au radar et synchronise tes impulsions pour confiner le spécimen. Consigne tes observations dans le bestiaire. Si tu rencontres la Reine, ton unité mobile ne suffira pas. Il faudra la repousser.",
+    "pitch": "L’écho grossit. Vérifie la taille du spécimen avant d’ouvrir le caisson.",
     "tags": [
       "Fan game",
       "RPG & progression",
-      "RPG",
-      "Stratégie",
-      "Collection"
+      "Géolocalisation",
+      "Radar",
+      "Xénomorphes",
+      "Bestiaire"
     ],
     "icon": "XT",
     "link": "https://xeno-trace.vercel.app",
@@ -1116,14 +1124,15 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Fan games",
     "genre": "RPG & progression",
     "baseGame": "Digimon",
-    "description": "Pars à la recherche de Digimon dans une chasse géolocalisée et rassemble ta collection au fil de tes déplacements.",
-    "pitch": "Pars sur les traces des Digimon et agrandis ta collection.",
+    "description": "Avec ton partenaire de route, rejoins les Digi-Balises pour y trouver des œufs et des missions. Réussis tes lancers de Chips, rassemble les Noyaux de ta lignée et fais digivolver tes compagnons avant de partir en raid dans une Faille.",
+    "pitch": "Une Faille s’ouvre sur le radar. Quel Digimon t’accompagnera ?",
     "tags": [
       "Fan game",
       "RPG & progression",
-      "RPG",
-      "Action",
-      "Collection"
+      "Géolocalisation",
+      "Digimon",
+      "Collection",
+      "Digivolution"
     ],
     "icon": "DG",
     "link": "https://digirift-go.vercel.app",
@@ -1140,14 +1149,15 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Fan games",
     "genre": "RPG & progression",
     "baseGame": "Yu-Gi-Oh!",
-    "description": "Parcours le monde à la recherche de monstres de Yu-Gi-Oh!, capture-les et engage tes découvertes dans des duels.",
-    "pitch": "Suis la piste des monstres, capture-les et prépare ton prochain duel.",
+    "description": "Une signature apparaît sur ta carte. Approche-toi, choisis ton sceau et lance-le avant que le monstre ne s’échappe. Pour ton prochain duel à trois contre trois, réunis des esprits dont les affinités se complètent.",
+    "pitch": "Ton équipe compte trois places. Cette signature pourrait bien être celle qui te manque.",
     "tags": [
       "Fan game",
       "RPG & progression",
-      "RPG",
-      "Rythme",
-      "Action"
+      "Géolocalisation",
+      "Capture",
+      "Duels",
+      "3 contre 3"
     ],
     "icon": "DS",
     "link": "https://duel-spirits-worldbound.vercel.app",
@@ -1169,9 +1179,9 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Gestion & simulation",
-      "Gestion",
-      "Action",
-      "Collection"
+      "Incrémental",
+      "Collection",
+      "Créature"
     ],
     "icon": "LV",
     "link": "https://le-vide-doit-manger.vercel.app",
@@ -1193,10 +1203,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Puzzle & cartes",
-      "Puzzle",
-      "Rythme",
-      "Gestion",
-      "Action"
+      "Jeu de plateau",
+      "Coopération",
+      "Poursuite",
+      "Poissons"
     ],
     "icon": "LR",
     "link": "https://la-riviere-des-absents.vercel.app",
@@ -1218,10 +1228,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Gestion & simulation",
+      "Inspection",
       "Horreur",
-      "Gestion",
-      "Action",
-      "3D"
+      "Observation",
+      "Décisions"
     ],
     "icon": "V1",
     "link": "https://voie-13-peage-de-nuit.vercel.app",
@@ -1243,7 +1253,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "RPG & progression",
-      "RPG"
+      "RPG",
+      "Rituels",
+      "Exploration",
+      "Rythme"
     ],
     "icon": "VR",
     "link": "https://vesper-rite-les-dettes-de-la-maison.vercel.app",
@@ -1265,10 +1278,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Puzzle & cartes",
-      "Puzzle",
+      "Blocs",
       "Horreur",
-      "Gestion",
-      "Action"
+      "Survie",
+      "Puzzle"
     ],
     "icon": "TT",
     "link": "https://tetracrypt-the-well.vercel.app",
@@ -1290,10 +1303,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "RPG & progression",
-      "RPG",
+      "RPG tactique",
       "Horreur",
-      "Stratégie",
-      "Action"
+      "Capture",
+      "Fusion"
     ],
     "icon": "SN",
     "link": "https://suture-noire-les-heritiers-du-gouff.vercel.app",
@@ -1310,7 +1323,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Survie & horreur",
     "baseGame": "",
-    "description": "Explore les lieux gagnés par la spirale, photographie ce que tu découvres et brise les sceaux rencontrés sur ta route. L’horreur cosmique se dévoile à mesure que tu t’approches du motif.",
+    "description": "Tu as cinq anomalies à photographier et trois sceaux à briser. À mesure que tu t’enfonces dans les lieux contaminés, le motif gagne du terrain. Il te faudra parfois baisser l’appareil et courir.",
     "pitch": "Observe la spirale, photographie ses traces et trouve les sceaux à briser.",
     "tags": [
       "Jeu original",
@@ -1383,15 +1396,16 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Survie & horreur",
     "baseGame": "",
-    "description": "Un ancien téléphone continue de fonctionner alors qu'il ne le devrait plus. Entre dans sa mémoire, retrouve les règles de Snake et affronte le cauchemar de survie qui s'y est installé.",
-    "pitch": "L'écran se rallume. Le jeu n'a pas attendu ton retour pour continuer.",
+    "description": "À 04 h 04, le téléphone retrouvé dans le mur se rallume. Chaque fragment avalé reconstitue un numéro effacé et allonge le serpent. Rejoins l’antenne de sortie sans croiser ta propre trace. Au bout du fil, l’Appelant se réveille.",
+    "pitch": "Le dernier numéro effacé se recompose, chiffre après chiffre.",
     "tags": [
       "Jeu original",
       "Survie & horreur",
+      "Snake",
       "Horreur",
       "Survie",
-      "Rythme",
-      "Action"
+      "Téléphone",
+      "3D"
     ],
     "icon": "SN",
     "link": "https://snake-no-signal.vercel.app",
@@ -1408,13 +1422,14 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Action & tir",
     "baseGame": "",
-    "description": "Le trajet t’emporte au cœur des affrontements : vise les soldats, drones et créatures qui surgissent devant toi. Les exosquelettes et les titans ferment la route ; garde tes tirs sur leurs positions pendant que le parcours avance.",
-    "pitch": "La route avance. Les titans l’attendent. Garde-les en joue.",
+    "description": "La traversée de Whiteout Foundry t’entraîne au milieu des créatures qui se nourrissent de la chaleur de la raffinerie. Intercepte les projectiles, traverse la cité minière en guerre et grimpe à l’assaut d’Asterion, un titan à l’échelle d’une planète.",
+    "pitch": "La raffinerie est gelée. Quelque chose y traque les dernières sources de chaleur.",
     "tags": [
       "Jeu original",
       "Action & tir",
-      "Gestion",
-      "Action",
+      "Rail shooter",
+      "Science-fiction",
+      "Titans",
       "3D"
     ],
     "icon": "RT",
@@ -1432,13 +1447,13 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Gestion & simulation",
     "baseGame": "",
-    "description": "Entre dans une chambre en trois dimensions pour retrouver une collection de jeux rétro. Explore la pièce et rejoins les jeux à travers les objets qui les représentent.",
-    "pitch": "Pousse la porte de ta chambre rétro et retrouve le prochain jeu à lancer.",
+    "description": "Ouvre un boîtier sur l’étagère et glisse le disque ou la cartouche dans la bonne console. Referme le couvercle, appuie sur POWER et installe-toi devant le téléviseur cathodique. Deux jeux t’attendent dans la chambre.",
+    "pitch": "Le voyant s’allume. L’image tremble un instant sur le tube cathodique.",
     "tags": [
       "Jeu original",
       "Gestion & simulation",
-      "Aventure",
-      "Action",
+      "Rétro",
+      "Consoles",
       "Collection",
       "3D"
     ],
@@ -1481,7 +1496,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Rythme & arcade",
     "baseGame": "",
-    "description": "La fréquence morte n'a jamais vraiment cessé d'émettre. Tiens trois morceaux de survival horror rythmique sur quatre pistes : notes doubles et maudites, combos et timing combattent une créature qui se rapproche. Surveille ta santé, ta peur et ta batterie ; dépense la lumière de la lampe pour repousser la menace avant le dernier morceau et son boss.",
+    "description": "La fréquence morte émet encore. Sur quatre pistes, tiens les notes doubles et déjoue les notes maudites. La créature se rapproche à chaque erreur. Ta lampe peut la repousser, mais la batterie doit tenir trois morceaux, jusqu’au dernier face-à-face.",
     "pitch": "Quatre pistes, une batterie qui s'épuise et quelque chose dans le noir qui suit tes ratés.",
     "tags": [
       "Jeu original",
@@ -1489,7 +1504,7 @@ window.LAUNCHER_RECENT_GAMES = [
       "Horreur",
       "Survie",
       "Rythme",
-      "Exploration"
+      "Quatre pistes"
     ],
     "icon": "ND",
     "link": "https://nocturne-dead-frequency.vercel.app",
@@ -1506,13 +1521,15 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Rythme & arcade",
     "baseGame": "",
-    "description": "Prends les commandes d’un bolide antigravité à doubles propulseurs et cherche la trajectoire qui conserve ta vitesse.",
-    "pitch": "Aligne tes propulseurs, choisis ta trajectoire et lance-toi dans la course.",
+    "description": "Sur les circuits clandestins des failles, sept pilotes te disputent la première place. Choisis ton bolide au garage, garde un œil sur ton bouclier et attends la sortie du virage pour libérer le turbo de tes deux propulseurs.",
+    "pitch": "Quatre circuits, sept rivaux et une trajectoire à trouver entre les failles.",
     "tags": [
       "Jeu original",
       "Rythme & arcade",
-      "Rythme",
-      "3D"
+      "Course",
+      "Antigravité",
+      "Championnat",
+      "2,5D"
     ],
     "icon": "NR",
     "link": "https://neon-rift-racers.vercel.app",
@@ -1520,7 +1537,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "accent": "#e949ac",
     "presentation": "assets/presentations/neon-rift-racers.webp",
     "image": "assets/previews/neon-rift-racers.webp",
-    "playStyle": "Course antigravité"
+    "playStyle": "Course antigravité en 2,5D"
   },
   {
     "id": "neon-descent",
@@ -1534,10 +1551,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Action & tir",
-      "Stratégie",
-      "Action",
-      "3D",
-      "Narratif"
+      "FPS",
+      "Survie",
+      "Arène",
+      "Choix narratifs"
     ],
     "icon": "ND",
     "link": "https://neon-descent-lake.vercel.app",
@@ -1559,9 +1576,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Fan game",
       "Rythme & arcade",
-      "Rythme",
-      "Gestion",
-      "Action"
+      "Mini-jeux",
+      "Humour",
+      "Mr Bean",
+      "Comédie"
     ],
     "icon": "MB",
     "link": "https://mr-bean-total-chaos-collection.vercel.app",
@@ -1578,13 +1596,14 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Action & tir",
     "baseGame": "",
-    "description": "À quelques centimètres du sol, une maison entière devient un territoire hostile. Contrôle un moustique en vol 3D dans vingt missions, choisis parmi huit espèces, approche cinq hôtes et trente zones de piqûre. Fenêtres, araignée, objets domestiques, balcon et vols nocturnes exigent discrétion, trajectoire et survie.",
+    "description": "Une fenêtre, une toile d’araignée et un salon entier te séparent de ta prochaine piqûre. Fends l’air à hauteur de table, gagne le balcon ou profite de la nuit pour approcher sans te faire voir. Huit espèces de moustiques se partagent les vingt missions.",
     "pitch": "Déploie tes ailes, évite la toile et trouve une voie jusqu'à ta prochaine piqûre.",
     "tags": [
       "Jeu original",
       "Action & tir",
-      "Survie",
-      "Action",
+      "Vol",
+      "Infiltration",
+      "Moustique",
       "3D"
     ],
     "icon": "MT",
@@ -1630,8 +1649,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Fan game",
       "Combat & versus",
-      "Rythme",
-      "Action"
+      "Combat 2D",
+      "Mèmes",
+      "Arcade",
+      "Duel local"
     ],
     "icon": "MB",
     "link": "https://meme-battle-internet-legends.vercel.app",
@@ -1653,9 +1674,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Action & tir",
-      "Rythme",
+      "Manga",
       "Action",
-      "Narratif"
+      "Encre",
+      "Choix narratifs"
     ],
     "icon": "MB",
     "link": "https://manga-break-le-dernier-brouillon.vercel.app",
@@ -1727,10 +1749,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Gestion & simulation",
-      "Aventure",
-      "Stratégie",
-      "Gestion",
-      "Action"
+      "Rétro",
+      "Jeux vidéo",
+      "Collection",
+      "3D"
     ],
     "icon": "GR",
     "link": "https://gamevault-room-3d.vercel.app",
@@ -1752,10 +1774,9 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Survie & horreur",
-      "Survie",
-      "Rythme",
-      "Stratégie",
-      "Action"
+      "Rail shooter",
+      "Horreur",
+      "Seconde Mort"
     ],
     "icon": "BG",
     "link": "https://black-gospel-the-ninth-cadaver.vercel.app",
@@ -1767,7 +1788,7 @@ window.LAUNCHER_RECENT_GAMES = [
   },
   {
     "id": "bounce-arena-prototype-fan-jouable",
-    "name": "Bounce Arena — édition fan complète",
+    "name": "Bounce Arena — Édition fan originale",
     "category": "Jeux",
     "gameKind": "Fan games",
     "genre": "Rythme & arcade",
@@ -1777,9 +1798,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Fan game",
       "Rythme & arcade",
-      "Rythme",
-      "Stratégie",
-      "Action"
+      "Ricochets",
+      "Adresse",
+      "Campagne",
+      "Collection"
     ],
     "icon": "BA",
     "link": "https://bounce-arena-prototype-fan-jouable.vercel.app",
@@ -1826,10 +1848,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Stratégie & tactique",
-      "Survie",
-      "Rythme",
-      "Stratégie",
-      "Gestion"
+      "Conquête spatiale",
+      "Flottes",
+      "Diplomatie",
+      "Stratégie"
     ],
     "icon": "AD",
     "link": "https://astral-dominion.vercel.app",
@@ -1846,15 +1868,15 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Rythme & arcade",
     "baseGame": "",
-    "description": "La première salle d'ARCADE NULL est normale. Mémorise chaque borne et chaque détail avant que les boucles suivantes ne changent les règles : si la salle est intacte, joue ; si une anomalie apparaît, refuse la partie et retourne à l'entrée. Explore deux zones, démasque 52 anomalies et passe du rang #8 au #1 avec trois mini-jeux, sans perdre ta lucidité.",
+    "description": "Apprends par cœur la place de chaque borne dans la première salle. Au tour suivant, joue si rien n’a bougé ou rebrousse chemin au moindre détail suspect. Pour remonter de la huitième à la première place du classement, il faudra aussi savoir quand refuser une partie.",
     "pitch": "La salle n'a pas bougé ? Joue. Un détail cloche ? Fuis vers la porte. Le classement ne pardonne pas les faux positifs.",
     "tags": [
       "Jeu original",
       "Rythme & arcade",
-      "Survie",
-      "Rythme",
-      "Action",
-      "Exploration"
+      "Anomalies",
+      "Observation",
+      "Mini-jeux",
+      "Arcade"
     ],
     "icon": "AN",
     "link": "https://arcade-null-high-score-protocol.vercel.app",
@@ -1901,9 +1923,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Fan game",
       "Puzzle & cartes",
-      "Puzzle",
-      "Rythme",
-      "Gestion"
+      "Jeu de plateau",
+      "Dés",
+      "Poursuite",
+      "Poissons"
     ],
     "icon": "PP",
     "link": "https://petits-poissons-red-tide.vercel.app",
@@ -1915,17 +1938,19 @@ window.LAUNCHER_RECENT_GAMES = [
   },
   {
     "id": "brigade-premier-degre",
-    "name": "Brigade Premier Degre",
+    "name": "Brigade Premier Degré",
     "category": "Jeux",
     "gameKind": "Jeux originaux",
     "genre": "Aventure & exploration",
     "baseGame": "",
-    "description": "Au commissariat, le dossier de la Seconde Perdue est formel : quelqu'un a volé une seconde à toutes les horloges de la ville. Interroge les témoins, fouille les scènes à indices et déclenche le radar à gags ; dans cette enquête policière interactive, les expressions se matérialisent et chaque mot peut devenir une pièce à conviction. Garde ton sang-froid face à l'absurde.",
+    "description": "Quelqu’un a volé une seconde à toutes les horloges de la ville. Interroge les témoins et active le radar à gags. Au commissariat du Premier Degré, une expression prise au pied de la lettre peut devenir une pièce à conviction.",
     "pitch": "Une seconde a disparu. La brigade prend tout au pied de la lettre, même les dépositions.",
     "tags": [
       "Jeu original",
       "Aventure & exploration",
-      "Aventure"
+      "Enquête",
+      "Humour",
+      "Jeux de mots"
     ],
     "icon": "BP",
     "link": "https://brigade-premier-degre.vercel.app",
@@ -1948,9 +1973,9 @@ window.LAUNCHER_RECENT_GAMES = [
       "Jeu original",
       "Survie & horreur",
       "Horreur",
-      "Survie",
-      "Stratégie",
-      "Action"
+      "Exploration",
+      "Extraction",
+      "Photographie"
     ],
     "icon": "UL",
     "link": "https://umbra-les-heures-noires.vercel.app",
@@ -1975,7 +2000,7 @@ window.LAUNCHER_RECENT_GAMES = [
       "Horreur",
       "Survie",
       "Rythme",
-      "Stratégie"
+      "Cinq voies"
     ],
     "icon": "NS",
     "link": "https://nocturne-signal.vercel.app",
@@ -2022,9 +2047,10 @@ window.LAUNCHER_RECENT_GAMES = [
     "tags": [
       "Jeu original",
       "Action & tir",
-      "Stratégie",
-      "Action",
-      "Narratif"
+      "Hélicoptère",
+      "Secours",
+      "Tactique",
+      "2,5D"
     ],
     "icon": "SC",
     "link": "https://strike-command-desert-thunder.vercel.app",
@@ -2036,20 +2062,21 @@ window.LAUNCHER_RECENT_GAMES = [
   },
   {
     "id": "intravore",
-    "name": "INTRAVORE // LEVIATHAN DESCENT",
+    "name": "INTRAVAULT // Titan Harvest",
     "category": "Jeux",
     "gameKind": "Jeux originaux",
-    "genre": "RPG & progression",
+    "genre": "Action & tir",
     "baseGame": "",
-    "description": "Agrippe-toi aux titans vivants, escalade leur corps et ouvre une brèche pour les explorer de l'intérieur. La chasse se poursuit dans leurs profondeurs organiques, où leurs défenses te séparent des points vitaux.",
-    "pitch": "Accroche-toi aux bio-colosses, ouvre une brèche et combats leurs défenses de l’intérieur.",
+    "description": "Escalade la carapace mouvante d’un titan et ouvre un passage vers ses organes. Au bout des galeries vivantes, choisis entre la purification, le détournement neural et la récolte. Le sort des vingt titans pèsera sur la fin de ta campagne.",
+    "pitch": "Le sol sous tes pieds respire. Tu viens d’atteindre le dos du titan.",
     "tags": [
       "Jeu original",
-      "RPG & progression",
+      "Action & tir",
+      "FPS",
       "Science-fiction",
-      "Coopération",
-      "Bio-colosses",
-      "Disponible"
+      "Titans",
+      "Solo",
+      "INTRAVORE"
     ],
     "icon": "IV",
     "link": "https://intravore.vercel.app",
@@ -2059,7 +2086,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "accent": "#31d8c7",
     "presentation": "assets/presentations/intravore.webp",
     "image": "assets/previews/intravore.webp",
-    "playStyle": "Action-RPG de chasse aux titans"
+    "playStyle": "FPS de chasse biomécanique en solo"
   },
   {
     "id": "nexus-of-torment",
@@ -2075,8 +2102,7 @@ window.LAUNCHER_RECENT_GAMES = [
       "Survie & horreur",
       "FPS",
       "Horde",
-      "Boss",
-      "Disponible"
+      "Boss"
     ],
     "icon": "NT",
     "link": "https://nexus-of-torment.vercel.app",
@@ -2102,8 +2128,7 @@ window.LAUNCHER_RECENT_GAMES = [
       "Gestion & simulation",
       "Star Wars",
       "Jawas",
-      "Récupération",
-      "Disponible"
+      "Récupération"
     ],
     "icon": "JW",
     "link": "https://jawa-the-duskmen.vercel.app",
@@ -2128,9 +2153,8 @@ window.LAUNCHER_RECENT_GAMES = [
       "Jeu original",
       "Rythme & arcade",
       "Course",
-      "Mechas",
-      "Science-fiction",
-      "Disponible"
+      "Méchas",
+      "Science-fiction"
     ],
     "icon": "MO",
     "link": "https://mecha-overdrive.vercel.app",
@@ -2156,8 +2180,7 @@ window.LAUNCHER_RECENT_GAMES = [
       "Rythme & arcade",
       "Kart",
       "Course",
-      "Arcade",
-      "Disponible"
+      "Arcade"
     ],
     "icon": "SK",
     "link": "https://sperm-rush-genesis-grand-prix.vercel.app",
@@ -2183,8 +2206,7 @@ window.LAUNCHER_RECENT_GAMES = [
       "Rythme & arcade",
       "Course",
       "Musique",
-      "Rythme",
-      "Disponible"
+      "Rythme"
     ],
     "icon": "RR",
     "link": "https://riff-rush-nu.vercel.app",
@@ -2230,7 +2252,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Survie & horreur",
     "baseGame": "",
-    "description": "Le Studio des Absents continue d'émettre, même lorsque le public a disparu. Réunis de un à quatre joueurs locaux, traverse un plateau de quarante cases, affronte douze mini-jeux et une finale, gère Sang-froid, Jetons de Public et Clés de Loge. Six candidats, des bots et trois niveaux de tournage conduisent à plusieurs dénouements.",
+    "description": "Le public a disparu, mais le Studio des Absents continue d’émettre. Choisis ton candidat et traverse le plateau de quarante cases, seul ou à plusieurs sur le même écran. Entre deux épreuves, garde ton sang-froid et rassemble les Clés de Loge avant la finale.",
     "pitch": "L'antenne est ouverte. Entre sur le plateau, garde ton sang-froid et tiens jusqu'au générique.",
     "tags": [
       "Jeu original",
@@ -2240,14 +2262,14 @@ window.LAUNCHER_RECENT_GAMES = [
       "Mini-jeux"
     ],
     "icon": "MP",
-    "link": "https://malaise-party-darknigthmares-projects.vercel.app",
+    "link": "https://malaise-party.vercel.app/",
     "releaseState": "published",
     "addedAt": "2026-08-25",
     "status": "Vercel",
     "accent": "#db496f",
     "presentation": "assets/presentations/malaise-party.webp",
     "image": "assets/previews/malaise-party.webp",
-    "accessPolicy": "vercel-sso",
+    "accessPolicy": "",
     "playStyle": "Party game horrifique en multijoueur local"
   },
   {
@@ -2283,7 +2305,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Stratégie & tactique",
     "baseGame": "",
-    "description": "Prends le contrôle d'un réseau stellaire et exploite l'antimatière sans rompre son confinement. Répartis tes ressources, commande tes unités et fortifie les secteurs avant de céder le tour à l'intelligence rivale. Les opérations de campagne mettent tes doctrines à l'épreuve au fil de six opérations successives.",
+    "description": "Ton réseau stellaire dépend de réserves d’antimatière instables. Combien peux-tu en extraire sans rompre le confinement ? Renforce tes secteurs avant que l’intelligence rivale ne joue son tour. La doctrine que tu choisis te suivra au fil des six opérations.",
     "pitch": "Contiens l'antimatière, sécurise tes secteurs et impose ta doctrine au prochain tour.",
     "tags": [
       "Jeu original",
@@ -2365,7 +2387,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Fan games",
     "genre": "Aventure & exploration",
     "baseGame": "Alien",
-    "description": "Aux marges de Tantalus, chaque coursive est un passage à reconnaître et chaque porte un risque calculé. Progresse dans une aventure 2D latérale de survie et d'exploration, ouvre les secteurs interconnectés, conserve tes ressources et retrouve les traces des équipages précédents avant d'engager les xénomorphes.",
+    "description": "À bord de l’USS Tantalus, consulte les signaux d’Echo-9 et prépare ton escouade. Sur le terrain, rouvre les secteurs qui communiquent entre eux et cherche les journaux des équipages disparus. Il te faudra encore assez de ressources pour retrouver le chemin du vaisseau.",
     "pitch": "Rouvre les secteurs de Tantalus, récupère les journaux et garde assez de munitions pour revenir.",
     "tags": [
       "Fan-game",
@@ -2403,8 +2425,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "baseGame": "Mass Effect",
     "icon": "ME",
     "link": "https://masseffectrelaychronicles.vercel.app/",
-    "description": "Le relais s'ouvre sur une Citadelle à parcourir et une Normandy à préparer. Forme ton groupe de trois, rejoins le briefing, puis gagne Eden Prime au moyen de la carte galactique. Gère les jauges de combat, équipe ton groupe et poursuis les Chroniques de l'équipage.",
-    "pitch": "Réunis l'équipage, règle les équipements et franchis le relais vers Eden Prime.",
+    "description": "Après le briefing sur le Normandy, forme une escouade de trois et mets le cap sur Eden Prime. Sur le terrain, surveille les jauges d’action pour donner tes ordres. De retour à la Citadelle, prépare ton équipement pour la prochaine affectation.",
+    "pitch": "La carte galactique pointe vers Eden Prime. Qui accompagnera Shepard ?",
     "tags": [
       "Mass Effect",
       "RPG",
@@ -2436,7 +2458,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "baseGame": "Resident Evil",
     "icon": "RE",
     "link": "https://resident-evil-bow-protocol.vercel.app/",
-    "description": "Le centre de confinement a rouvert ses dossiers B.O.W. Examine les sujets, consulte les archives biologiques et choisis le protocole de confrontation. Explore le répertoire des techniques et prépare les affrontements proposés par les différents modes.",
+    "description": "Dans les archives du centre de confinement, deux dossiers attendent ta signature. Choisis les créatures qui entreront dans l’arène, étudie leurs techniques à l’entraînement puis lance le protocole de confrontation.",
     "pitch": "Ouvre le confinement, consulte le dossier du sujet et engage le protocole.",
     "tags": [
       "Resident Evil",
@@ -2448,7 +2470,7 @@ window.LAUNCHER_RECENT_GAMES = [
     ],
     "accent": "#b64a48",
     "recoveredGame": true,
-    "playStyle": "Combat en duel de créatures B.O.W."
+    "playStyle": "Duels de créatures B.O.W."
   },
   {
     "category": "Jeux",
@@ -2465,7 +2487,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "baseGame": "The Amazing Digital Circus",
     "icon": "DC",
     "link": "https://digital-circus-encore.vercel.app/",
-    "description": "La scène d'Encore accueille quatorze artistes, douze arènes et neuf modes de duel. Choisis ton interprète, répète déplacements, garde et techniques dans le laboratoire, puis entre en scène pour une histoire ou un tournoi. Consulte les commandes et le répertoire pendant le combat pour préparer ta prochaine ouverture.",
+    "description": "Le rideau est encore baissé. Choisis ton artiste, sa tenue et son rival, puis fais apparaître le décor. Répète tes enchaînements au laboratoire ou partage la scène en duel local. Pendant le tournoi, profite de l’entracte pour consulter le tableau.",
     "pitch": "Le rideau ne tombe pas : entre dans le programme Encore et choisis ton duel.",
     "tags": [
       "Digital Circus",
@@ -2496,7 +2518,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "baseGame": "Yu-Gi-Oh!",
     "icon": "YG",
     "link": "https://yugioh-25d-holograms.vercel.app/",
-    "description": "Le plateau holographique prend vie : prépare ton deck, choisis ton duelliste et convoque tes monstres. Passe du plateau tactique à la Vue Réelle, explore l'Atlas des Jetons et développe ta collection d'avatars au fil des duels.",
+    "description": "Construis ton deck, choisis ton duelliste et rejoins l’arène de KaibaCorp en duel libre ou en match contre l’IA. Passe du plateau tactique à la Vue Réelle sans interrompre la partie. Entre deux rencontres, retrouve tes invocations dans l’Atlas des Jetons.",
     "pitch": "Le disque de duel s'allume. Choisis ton deck et matérialise la prochaine invocation.",
     "tags": [
       "Yu-Gi-Oh!",
@@ -2555,7 +2577,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "baseGame": "",
     "icon": "RS",
     "link": "https://riftcasters-chaos-anglers.vercel.app/",
-    "description": "Reprends la relève sur K-13 et Greywater, où les changements de ciel, d'heure et de météo accompagnent les opérations. Consulte les dossiers, prépare ton affectation et prends la Cloueuse de quai pour avancer à travers les secteurs de Greywater Uprising et Full Shift.",
+    "description": "À la relève, consulte les dossiers de K-13 et de Greywater. Emporte la Cloueuse de quai et retrouve tes repères sur les quais, à mesure que l’heure et la météo changent le ciel au-dessus de toi. Greywater Uprising et Full Shift prolongent ta mission.",
     "pitch": "Rejoins Greywater : les ciels changent, mais la relève attend toujours son opérateur.",
     "tags": [
       "Jeu original",
@@ -2616,14 +2638,14 @@ window.LAUNCHER_RECENT_GAMES = [
     "baseGame": "",
     "icon": "DO",
     "link": "https://deadline-outbreak.vercel.app/",
-    "description": "Le convoi n'a plus le temps de s'arrêter. Conduis une escouade automatique sur trois voies, traverse les barrières de calcul et choisis les gains d'effectifs qui permettront d'atteindre les cinq secteurs. Au bout du parcours, un Gardien à deux phases défend une extraction sous horde continue. Chaque perte par classe se répercute sur la ligne suivante.",
-    "pitch": "Tiens la voie, calcule avant la barrière et rallie l'escouade jusqu'à l'extraction.",
+    "description": "Le convoi fonce vers trois portiques. Compare les calculs et change de voie avant le passage de l’escouade. Tes recrues tirent seules, mais c’est toi qui décides combien d’entre elles atteindront le Gardien au bout des cinq secteurs.",
+    "pitch": "Choisis ta voie en un coup d’œil. Tes effectifs dépendent du calcul inscrit sur le portique.",
     "tags": [
       "Jeu original",
       "Survie",
-      "Shooter",
+      "Tir automatique",
       "Trois voies",
-      "Math gates",
+      "Calcul mental",
       "Hordes"
     ],
     "accent": "#c76a3e",
@@ -2737,7 +2759,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "baseGame": "",
     "icon": "DL",
     "link": "https://derniere-ligne-zero-repli.vercel.app/",
-    "description": "Le jour, prépare ton poste de défense, répartis le budget, charge les armes et repère les voies de repli. La nuit, résiste aux hordes de morts-vivants jusqu'à l'aube. Chaque route demande ses propres préparatifs : choisis où engager tes ressources avant que le prochain assaut ne commence.",
+    "description": "De jour, inspecte le poste et répartis ton budget entre les réserves et les défenses de la route. À la tombée de la nuit, les morts reviennent. Chaque vague entame ce que tu as pu mettre de côté pour tenir jusqu’à l’aube.",
     "pitch": "Les routes sont coupées. Compte tes munitions, tiens le poste et traverse la nuit sans repli.",
     "tags": [
       "Jeu original",
@@ -2836,7 +2858,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "baseGame": "",
     "icon": "MC",
     "link": "https://massilia-cyberpunk.vercel.app/",
-    "description": "Branche le Cortex tactique et parcours les rues du centre de Marseille augmentée. Consulte la carte des lieux découverts, explore les secteurs accessibles et garde ton cyberdeck à portée pour lire les informations de la ville.",
+    "description": "À Marseille, la surveillance s’étend jusque dans les rues du centre. Le Cortex tactique garde la trace des secteurs que tu as déjà parcourus. Consulte ta carte et sers-toi du cyberdeck pour déchiffrer les signaux du quartier.",
     "pitch": "Branche le Cortex, parcours Marseille sous surveillance et écoute les signaux de la ville.",
     "tags": [
       "Jeu original",
@@ -2861,8 +2883,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Survie & horreur",
     "baseGame": "",
-    "description": "Une seule décision rythme l'épreuve : avancer ou s'arrêter. Fais monter ton score avec Avancer, utilise Stop pour interrompre la progression et évite les pénalités qui rongent tes points de vie. Le chronomètre tourne ; préserve tes forces avant de recommencer pour améliorer ton résultat.",
-    "pitch": "Avance tant que tu le peux. Arrête-toi avant que la pénalité n'épuise tes forces.",
+    "description": "Le temps presse. Chaque pas te rapporte des points, mais continuer après le signal épuise tes forces. Immobilise-toi au bon moment, puis repars dès que tu peux pour gagner encore quelques points.",
+    "pitch": "Encore un pas avant le signal, ou tu t’arrêtes ici ?",
     "tags": [
       "Jeu original",
       "Survie & horreur",
@@ -2893,8 +2915,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Jeux originaux",
     "genre": "Gestion & simulation",
     "baseGame": "",
-    "description": "Au comptoir du Maid Café, enchaîne les services pour faire monter ton score avant la fin du chronomètre. Chaque commande servie rapporte des points ; les incidents coûtent des points de vie. Recommence le service pour améliorer ton résultat.",
-    "pitch": "Assure les services, garde le rythme et évite les incidents jusqu'à la dernière seconde.",
+    "description": "Le chronomètre du comptoir tourne. Chaque commande servie rapporte 80 points et chaque incident te coûte un peu de vie. Combien de services réussiras-tu à enchaîner avant la fermeture ?",
+    "pitch": "Le café ferme bientôt. Il reste du monde au comptoir.",
     "tags": [
       "Jeu original",
       "Gestion & simulation",
@@ -2964,7 +2986,7 @@ window.LAUNCHER_RECENT_GAMES = [
     ],
     "icon": "OC",
     "accent": "#d68b49",
-    "sourceVersion": "0.12.0",
+    "sourceVersion": "0.16.0",
     "category": "Jeux",
     "gameKind": "Jeux originaux",
     "genre": "Action & tir",
@@ -3161,14 +3183,15 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Fan games",
     "genre": "Aventure & exploration",
     "baseGame": "Death Stranding",
-    "description": "Depuis l’écran titre, rejoins la campagne de livraison La Ligne silencieuse ou lance le simulateur de combat Échos de la Grève. Les deux disposent de leur propre menu. La fiche du simulateur donne directement le chemin vers ses duels.",
-    "pitch": "Choisis La Ligne silencieuse ou les duels des Échos de la Grève.",
+    "description": "Sur la côte, le terminal BRIDGES confirme des livraisons que personne n’a reçues. Avec Sam, accepte la tournée de La Ligne silencieuse, répartis les colis et rapporte les médicaments à la station de pompage. Plus loin, le relais des confluents attend encore une voix humaine.",
+    "pitch": "Trois livraisons validées. Aucun colis à l’arrivée. Reprends la route avec Sam.",
     "tags": [
       "Death Stranding",
       "Campagne",
-      "Combat 2D",
-      "Duel",
-      "Relais"
+      "Livraison",
+      "Exploration",
+      "Relais",
+      "Échos de la Grève"
     ],
     "icon": "DS",
     "accent": "#a3bfcc",
@@ -3185,7 +3208,7 @@ window.LAUNCHER_RECENT_GAMES = [
       "La Ligne silencieuse",
       "Échos de la Grève"
     ],
-    "playStyle": "Aventure de livraison et combat en 2D"
+    "playStyle": "Aventure de livraison en 2D"
   },
   {
     "id": "infernal-versus",
@@ -3305,8 +3328,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Fan games",
     "genre": "Action & tir",
     "baseGame": "Half-Life",
-    "description": "Choisis l’un des six pilotes, adapte ton équipement d’arène et engage un Strider, un Dropship, un Gunship ou Gargantua. Les objectifs changent avec l’adversaire en opération libre, en entraînement et en Boss Rush.",
-    "pitch": "Quatre rencontres de Half-Life à maîtriser aux commandes de ton pilote.",
+    "description": "Au-dessus de la ville, une canonnière se rapproche. Choisis ton pilote parmi les six disponibles et prépare ton équipement d’arène. À chaque rencontre, le Strider, le Dropship, le Gunship et Gargantua imposent un objectif différent.",
+    "pitch": "Le Dropship approche avec sa nacelle. Préfères-tu te mesurer à Gargantua ?",
     "tags": [
       "Half-Life",
       "Boss Rush",
@@ -3332,8 +3355,8 @@ window.LAUNCHER_RECENT_GAMES = [
     "gameKind": "Fan games",
     "genre": "Combat & versus",
     "baseGame": "Stargate",
-    "description": "Carter et Teal’c entrent dans un tournoi local de huit participants. En entraînement, règle le comportement du mannequin et travaille tes enchaînements avant de reprendre les duels.",
-    "pitch": "Carter et Teal’c s’affrontent dans un prototype de combat en arène.",
+    "description": "Le tournoi local réunit huit participants. Choisis le style de Carter ou celui de Teal’c, travaille tes enchaînements sur le mannequin d’entraînement et entre dans l’arène pour tenter de rejoindre la finale.",
+    "pitch": "Carter ou Teal’c ? Sept duels décideront du vainqueur du tournoi.",
     "tags": [
       "Stargate",
       "Combat 2D",
@@ -3506,7 +3529,7 @@ window.LAUNCHER_RECENT_GAMES = [
     "hostGameId": "mass-effect-relay-chronicles",
     "baseGame": "Mass Effect",
     "playStyle": "Duel en 2D contre l’IA",
-    "description": "Sur le Quai de Nacre, Mara Vey et Tavin Rhex se disputent la distance de frappe. Choisis parmi dix combattants et vingt décors, puis engage le duel contre le CPU. La garde et les déplacements te permettent de préparer ta riposte.",
+    "description": "Sur le quai de Nacre, un pas suffit pour mettre Mara Vey hors de portée de Tavin Rhex. Choisis ton combattant et l’un des vingt décors. Face à ton rival, cède du terrain, observe sa garde et trouve le moment de riposter.",
     "pitch": "Choisis un combattant de Nacre, entre sur le quai et trouve l’ouverture dans sa garde.",
     "tags": [
       "Combat 2D",
@@ -3528,5 +3551,61 @@ window.LAUNCHER_RECENT_GAMES = [
     "releaseState": "published",
     "recoveredGame": true,
     "mediaPendingReview": true
+  },
+  {
+    "id": "tempo-bounty-hunter",
+    "name": "TempoBountyHunter",
+    "playStyle": "FPS en équipe à travers plusieurs époques",
+    "pitch": "Ton équipe tient la rue. L’ennemi l’occupe plusieurs siècles plus tôt.",
+    "description": "La même ville existe à plusieurs époques à la fois. Pour remonter la piste des anomalies laissées par les extraterrestres, passe d’un siècle à l’autre avec ton équipe. Dans les couloirs de gravité, la poursuite continue sur les murs et au plafond.",
+    "tags": [
+      "Jeu original",
+      "Action & tir",
+      "Science-fiction",
+      "FPS",
+      "Gravité",
+      "Anomalies temporelles"
+    ],
+    "category": "Jeux",
+    "gameKind": "Jeux originaux",
+    "genre": "Action & tir",
+    "baseGame": "",
+    "icon": "TB",
+    "accent": "#66e8d0",
+    "addedAt": "2026-12-15",
+    "link": "",
+    "status": "En préparation de publication",
+    "releaseState": "upcoming",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "sourceRepository": "https://github.com/darknigthmare/TempoBountyHunter"
+  },
+  {
+    "id": "the-interview",
+    "name": "The Interview",
+    "playStyle": "Enquête horrifique à travers la caméra d’un partenaire",
+    "pitch": "Tu diriges Mathieu. C’est Lucas qui tient la caméra.",
+    "description": "Le cordon de quarantaine est derrière vous. Dans le viseur de Lucas, Mathieu suit la trace du premier malade. Guide Lucas entre les portes pour garder Mathieu dans le cadre, mettre les témoins à l’abri et rapporter les preuves.",
+    "tags": [
+      "Jeu original",
+      "Survie & horreur",
+      "Enquête",
+      "Caméra",
+      "Survie",
+      "Quarantaine"
+    ],
+    "category": "Jeux",
+    "gameKind": "Jeux originaux",
+    "genre": "Survie & horreur",
+    "baseGame": "",
+    "icon": "TI",
+    "accent": "#f7af81",
+    "addedAt": "2026-12-15",
+    "link": "",
+    "status": "En préparation de publication",
+    "releaseState": "upcoming",
+    "recoveredGame": true,
+    "mediaPendingReview": true,
+    "sourceRepository": "https://github.com/darknigthmare/TheInterview"
   }
 ];

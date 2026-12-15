@@ -125,6 +125,88 @@
           "source": "https://angel-of-the-dead.vercel.app/src/i18n.js",
           "sha256": "6aba30cdf293c68c2ddd1d3aa12364362a16ea82a173d431583916cd32174523"
         }
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/angel-of-the-dead/01-angel-marees.webp",
+          "label": "Rue des Marées · Aubin Féral attend face au Refuge",
+          "type": "gameplay",
+          "source": "https://angel-of-the-dead.vercel.app/src/main.js",
+          "sourceSha256": "2fe49e595e1c1e181340622c4b2a19e7d12bea19235b3bbf85f2f90e5c91be66",
+          "captureSha256": "7d4b21e72924dceff9ed142b2dc3398d099f94a43d8c33e2917c7e88e0a81257",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "63fb0a763ba91c27c3e7f64ea41080cb6572517c2a18c7ce540565b997039f32",
+          "captureMethod": "Version 0.7.0 en local, qualité basse. Après la cinématique et la consultation du dossier, sortie du Refuge et demi-tour. Parcours automatisé avec les commandes du test du jeu.",
+          "sourceRevision": "5a6e8a4cf2df9096f7ff5ea8991f260011906999",
+          "sourceGitBlob": "13fd70faf75699c84320b3228c31dbce4388f19c"
+        },
+        {
+          "asset": "assets/screenshots/angel-of-the-dead/02-angel-abri.webp",
+          "label": "Saint-Orme · le dossier du bureau attend au Refuge",
+          "type": "gameplay",
+          "source": "https://angel-of-the-dead.vercel.app/src/main.js",
+          "sourceSha256": "2fe49e595e1c1e181340622c4b2a19e7d12bea19235b3bbf85f2f90e5c91be66",
+          "captureSha256": "6f3f252da76d8a39670622279039c3ac59e12b37d90d17e90b700e1cb5eb853a",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "1e1b3de332339de175c819b00251bf1037c5b5d2d9ac868c51636afcfc4671fe",
+          "captureMethod": "Première vue en jeu après la cinématique du prologue, dans le Refuge.",
+          "sourceRevision": "5a6e8a4cf2df9096f7ff5ea8991f260011906999",
+          "sourceGitBlob": "13fd70faf75699c84320b3228c31dbce4388f19c"
+        },
+        {
+          "asset": "assets/screenshots/angel-of-the-dead/03-angel-carnet.webp",
+          "label": "Le Cercle de Cendre · pistes du Nécrologe",
+          "type": "interface",
+          "source": "https://angel-of-the-dead.vercel.app/src/main.js",
+          "sourceSha256": "2fe49e595e1c1e181340622c4b2a19e7d12bea19235b3bbf85f2f90e5c91be66",
+          "captureSha256": "9966eee03e611c830f5352953c4c4c2ad1f20928e24ad0fcb4ed4fc93bf8a634",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "08f81e2d3a7d0060ce0e844fff9af1d69fef8efb877ed57dfd36b4c7f81dfc9a",
+          "captureMethod": "Depuis la rue, ouverture du carnet et consultation de l’onglet Dossiers.",
+          "sourceRevision": "5a6e8a4cf2df9096f7ff5ea8991f260011906999",
+          "sourceGitBlob": "13fd70faf75699c84320b3228c31dbce4388f19c"
+        },
+        {
+          "asset": "assets/screenshots/angel-of-the-dead/04-angel-start.webp",
+          "label": "Ouvrir une nouvelle page · menu du Nécrologe",
+          "type": "interface",
+          "source": "https://angel-of-the-dead.vercel.app/src/main.js",
+          "sourceSha256": "2fe49e595e1c1e181340622c4b2a19e7d12bea19235b3bbf85f2f90e5c91be66",
+          "captureSha256": "60d0899dd2454b5f45f3b146941c175c238e2f7d1908baef94bc5130d57456f1",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "4fda5787e91cc89487ca853a0f359622f28f81b75d49402da11db44cea30f975",
+          "captureMethod": "Écran de départ en français avant de choisir une partie.",
+          "sourceRevision": "5a6e8a4cf2df9096f7ff5ea8991f260011906999",
+          "sourceGitBlob": "13fd70faf75699c84320b3228c31dbce4388f19c"
+        }
       ]
     },
     {
@@ -324,11 +406,21 @@
     },
     {
       "id": "cainos",
-      "label": "Encore — quatorze combattants et douze arènes",
-      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/38667f6fd5f9a7fbb9b8f951de45f36d7555fb08/assets/screenshots/cainos/04.png",
-      "sourceSha256": "d1d55ef00fb865c8d9d3a77a0b58af7f2812a2e33f5517183485f37f03cb4bd4",
       "asset": "assets/covers/cainos.webp",
-      "sha256": "0178efb551d4dfed42da8116fc7420f8150ea35995f299f9410e260453d86517"
+      "label": "C&A Mainframe Terminal · archives du bureau après calibration",
+      "type": "runtime-capture",
+      "source": "https://cainos.vercel.app/",
+      "sourceSha256": "76b169ac4a3248dea65baa4aebdaaf134d120476c6cfc8b43d36f20bfa63ad3f",
+      "captureMethod": "Session vierge dans Chromium 1440 × 810. Initialisation, étalonnage des trois nœuds, redémarrage du terminal puis ouverture du dossier C&A_Archive.",
+      "captureSha256": "d8cf0d4464e608292a123bf6d59d019fa212747789d5d1cbdbc0f760f534f912",
+      "nativeDimensions": [
+        1440,
+        810
+      ],
+      "sha256": "c62d0a51055e96be3b9db573f36e4e97b9994c72884d01fff9847a6ea0b007f5",
+      "sourceRevision": "abdd607b0261ed7dc3ab65c94d3ca7f3dbd24ab3",
+      "sourceGitBlob": "3eec3c3c5a4bf825a077f87d0d41924c10bf8529",
+      "evidence": "https://github.com/darknigthmare/CainOS/blob/abdd607b0261ed7dc3ab65c94d3ca7f3dbd24ab3/index.html"
     },
     {
       "id": "carrion-walk-la-faim-des-rues",
@@ -352,7 +444,99 @@
         1920,
         1080
       ],
-      "sha256": "fbdc8ccb1dbbcc39216b12d5c7e970f1317052c6e9e4dd1617bb052b9f9b6b20"
+      "sha256": "fbdc8ccb1dbbcc39216b12d5c7e970f1317052c6e9e4dd1617bb052b9f9b6b20",
+      "scenes": [
+        {
+          "label": "Une aventure des neuf vies · menu principal",
+          "type": "interface",
+          "source": "https://catrpg-neuf-royaumes.vercel.app/",
+          "sourceSha256": "b07948ed7e86194aab27679923bcc671a62e5d9226e42c520c0579e01cca319c",
+          "captureSha256": "c18f6e5bfb0c4848acd6670a4a59dfec3399c16202f262a5c332872d0738ac03",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "asset": "assets/screenshots/catrpg-neuf-royaumes/01-start.webp",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "sha256": "199c9d05e6d512e2f5828edbee7389222ee0b94d05cd46e9e585d7c03542ea66",
+          "captureMethod": "CatRPG 1.17.0. Captures du déploiement public sous Chromium en session locale. Commencer l’aventure et jouer sans photo pour découvrir la Cité, ouvrir la carte puis le journal."
+        },
+        {
+          "label": "Choix du compagnon · avec ou sans photo",
+          "type": "interface",
+          "source": "https://catrpg-neuf-royaumes.vercel.app/",
+          "sourceSha256": "b07948ed7e86194aab27679923bcc671a62e5d9226e42c520c0579e01cca319c",
+          "captureSha256": "21af9edd5bb812d0a071055b2bbf6228736655423de1122d944244077008c40c",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "asset": "assets/screenshots/catrpg-neuf-royaumes/02-compagnon.webp",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "sha256": "65c7f20cea730ab0fa2e074be21ce1e8aa49b9d250a4a0f80e31836847f9a770",
+          "captureMethod": "CatRPG 1.17.0. Captures du déploiement public sous Chromium en session locale. Commencer l’aventure et jouer sans photo pour découvrir la Cité, ouvrir la carte puis le journal."
+        },
+        {
+          "label": "Luna à la Cité aux Mille Toits",
+          "type": "gameplay",
+          "source": "https://catrpg-neuf-royaumes.vercel.app/",
+          "sourceSha256": "b07948ed7e86194aab27679923bcc671a62e5d9226e42c520c0579e01cca319c",
+          "captureSha256": "4856b4cec430cb6e12344cb6f6b618fc145fe4ac9ab5ca45644a9b7bbe98cdaa",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "asset": "assets/screenshots/catrpg-neuf-royaumes/03-city.webp",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "sha256": "a51810df24555b72c83cbae3bd381896cbbca599e7b4037b56c331b48e9542c8",
+          "captureMethod": "CatRPG 1.17.0. Captures du déploiement public sous Chromium en session locale. Commencer l’aventure et jouer sans photo pour découvrir la Cité, ouvrir la carte puis le journal."
+        },
+        {
+          "label": "Carte de la Cité aux Mille Toits",
+          "type": "interface",
+          "source": "https://catrpg-neuf-royaumes.vercel.app/",
+          "sourceSha256": "b07948ed7e86194aab27679923bcc671a62e5d9226e42c520c0579e01cca319c",
+          "captureSha256": "3370185a6c99da01304d255d3055f0c1a0f68036b96686b197f32f8173a17420",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "asset": "assets/screenshots/catrpg-neuf-royaumes/04-map.webp",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "sha256": "3fb80c1f29b564e379f4086422ecac05aef611bd28abe8fc0714da89eef69925",
+          "captureMethod": "CatRPG 1.17.0. Captures du déploiement public sous Chromium en session locale. Commencer l’aventure et jouer sans photo pour découvrir la Cité, ouvrir la carte puis le journal."
+        },
+        {
+          "label": "Journal de l’aventure",
+          "type": "interface",
+          "source": "https://catrpg-neuf-royaumes.vercel.app/",
+          "sourceSha256": "b07948ed7e86194aab27679923bcc671a62e5d9226e42c520c0579e01cca319c",
+          "captureSha256": "bad0d440a3d0cfbc34786e237711f576f84b21039cdb768d1a822ffc1723176e",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "asset": "assets/screenshots/catrpg-neuf-royaumes/05-journal.webp",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "sha256": "10918c9dac4275b5c8f60908500e76b37c14f3eef85eceee6e589de3d856adf0",
+          "captureMethod": "CatRPG 1.17.0. Captures du déploiement public sous Chromium en session locale. Commencer l’aventure et jouer sans photo pour découvrir la Cité, ouvrir la carte puis le journal."
+        }
+      ]
     },
     {
       "id": "cells-at-work-immune-alert",
@@ -376,6 +560,108 @@
       "nativeDimensions": [
         1535,
         864
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/chrono-recoil/01-cr-finale.webp",
+          "label": "Le Moteur d’Origine · les douze ancrages de la dernière bataille",
+          "type": "gameplay",
+          "source": "https://chrono-recoil.vercel.app/assets/runtime/diagnostics.js",
+          "sourceSha256": "9642e2cb6019bf6b3a2a333cd649e65f80b13ab4c21642851ca620e98b2c63f7",
+          "captureSha256": "0e83abe6da91641708f062afe18da71486ea5ef46b20705ff27089e4e6721968",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "8ede482fce9733127d57eb557d537c051320b644a891e256358c055b347eb3f4",
+          "captureMethod": "Prologue jouable de la version 1.14.0 déployée sur Vercel.",
+          "sourceRevision": "03c2af4610d09d966c4e73c66681eedaa8fe1eb3",
+          "sourceVersion": "1.14.0"
+        },
+        {
+          "asset": "assets/screenshots/chrono-recoil/02-cr-rebours.webp",
+          "label": "Fracture Zéro · le vaisseau remonte la piste",
+          "type": "gameplay",
+          "source": "https://chrono-recoil.vercel.app/assets/runtime/diagnostics.js",
+          "sourceSha256": "9642e2cb6019bf6b3a2a333cd649e65f80b13ab4c21642851ca620e98b2c63f7",
+          "captureSha256": "42b8d09a123d1d0cbb64329362de9d02e7d34e13831515c30f4dc7513d32c4c3",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "9b9d1400e53ec3b02cda1b7b2fb3ac871dc12b74243153fe12f030d71f5e34af",
+          "captureMethod": "Maintien de la commande de retour temporel pendant la première mission.",
+          "sourceRevision": "03c2af4610d09d966c4e73c66681eedaa8fe1eb3",
+          "sourceVersion": "1.14.0"
+        },
+        {
+          "asset": "assets/screenshots/chrono-recoil/03-cr-balise.webp",
+          "label": "Fracture Zéro · une balise de secours tourne en boucle",
+          "type": "interface",
+          "source": "https://chrono-recoil.vercel.app/assets/runtime/diagnostics.js",
+          "sourceSha256": "9642e2cb6019bf6b3a2a333cd649e65f80b13ab4c21642851ca620e98b2c63f7",
+          "captureSha256": "4cfeeb0dcca3dd9bcbd40f979c25b7dd878d2c182f443ec18cb3565937ebb3df",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "5ff9154ab67055f99dcfeb2ce71c3a0241156e85e4654521015e1de4444c6932",
+          "captureMethod": "Ordre de mission ouvert depuis la carte de campagne.",
+          "sourceRevision": "03c2af4610d09d966c4e73c66681eedaa8fe1eb3",
+          "sourceVersion": "1.14.0"
+        },
+        {
+          "asset": "assets/screenshots/chrono-recoil/04-cr-fracture.webp",
+          "label": "Premier vol · changement de voie au bord de la fracture",
+          "type": "gameplay",
+          "source": "https://chrono-recoil.vercel.app/assets/runtime/diagnostics.js",
+          "sourceSha256": "9642e2cb6019bf6b3a2a333cd649e65f80b13ab4c21642851ca620e98b2c63f7",
+          "captureSha256": "1f9c6e6d3874006441eaace827c804c15b9befbde4a46aaee3dbc61f46860652",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "fa8d2ba81edac3d2253a2a1c2842b28a2542c3e5a3d79b8d7e26b15b6a649a05",
+          "captureMethod": "Début de la première mission de campagne en vue 2D illustrée.",
+          "sourceRevision": "03c2af4610d09d966c4e73c66681eedaa8fe1eb3",
+          "sourceVersion": "1.14.0"
+        },
+        {
+          "asset": "assets/screenshots/chrono-recoil/05-cr-accueil.webp",
+          "label": "Le protocole Recoil · treize chronologies à restaurer",
+          "type": "interface",
+          "source": "https://chrono-recoil.vercel.app/assets/runtime/diagnostics.js",
+          "sourceSha256": "9642e2cb6019bf6b3a2a333cd649e65f80b13ab4c21642851ca620e98b2c63f7",
+          "captureSha256": "626c0cbdc4917fb9c86b6893bb8bfa76a0315384e79110b9e1cb19a78b51706a",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "8e746c62c293a24b32e365648b51a683f8931b2fad4aecbcaccb70222651eb96",
+          "captureMethod": "Écran de campagne après le briefing de premier vol.",
+          "sourceRevision": "03c2af4610d09d966c4e73c66681eedaa8fe1eb3",
+          "sourceVersion": "1.14.0"
+        }
       ]
     },
     {
@@ -448,12 +734,81 @@
       ]
     },
     {
+      "scenes": [
+        {
+          "asset": "assets/screenshots/death-stranding-2d/01-ds-scan.webp",
+          "label": "Arrivée BRIDGES · l’Odradek sonde le sentier côtier",
+          "type": "gameplay",
+          "source": "https://github.com/darknigthmare/Death-Stranding-2D/blob/9fda51584b9294b5541337d73546314a64d6b014/JOUER.html",
+          "sourceSha256": "5983bf008d9cd6250e8ca22ae1529ed2929eeb145546920d7a949e23557b2741",
+          "captureSha256": "24a0604b455fb12e20a4e509d79864454f4158265732d6441945086f881a8d3b",
+          "sourceDimensions": [
+            1600,
+            900
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "d427490174be0f6af7326e6290f717017f5100cffcef003508b52276feecee9e",
+          "captureMethod": "Nouvelle expédition dans La Ligne silencieuse, déplacement et scan du chenal de marée.",
+          "sourceRevision": "9fda51584b9294b5541337d73546314a64d6b014",
+          "sourceGitBlob": "e47e8bada67296441728cef0875da971266409d4"
+        },
+        {
+          "asset": "assets/screenshots/death-stranding-2d/02-ds-new.webp",
+          "label": "Ordre de départ · équilibre et appuis sous la charge",
+          "type": "interface",
+          "source": "https://github.com/darknigthmare/Death-Stranding-2D/blob/9fda51584b9294b5541337d73546314a64d6b014/JOUER.html",
+          "sourceSha256": "5983bf008d9cd6250e8ca22ae1529ed2929eeb145546920d7a949e23557b2741",
+          "captureSha256": "5079b7372f5a8bcaa4c43f37221f46f10e9ae7977b6739de0a612ccc237b22bc",
+          "sourceDimensions": [
+            1600,
+            900
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "3637c6d17e3d27191bc29e83224bb1ba7f43eb0468e3342a9f52022b5623f582",
+          "captureMethod": "Ouverture du premier briefing au lancement de la campagne.",
+          "sourceRevision": "9fda51584b9294b5541337d73546314a64d6b014",
+          "sourceGitBlob": "e47e8bada67296441728cef0875da971266409d4"
+        },
+        {
+          "asset": "assets/screenshots/death-stranding-2d/03-ds-contract.webp",
+          "label": "Côte effondrée · première halte au terminal BRIDGES",
+          "type": "interface",
+          "source": "https://github.com/darknigthmare/Death-Stranding-2D/blob/9fda51584b9294b5541337d73546314a64d6b014/JOUER.html",
+          "sourceSha256": "5983bf008d9cd6250e8ca22ae1529ed2929eeb145546920d7a949e23557b2741",
+          "captureSha256": "53567d7214b5be51416a19d3d6f27373997ed8232515aeeb3dfdcbb1077a4ff9",
+          "sourceDimensions": [
+            1600,
+            900
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "7a8236ca6360d4b6a13cedfa929f420b62863c422e295f1ab8414d180b0a5b32",
+          "captureMethod": "Premier terminal activé par le porteur au début du chapitre Précipitations.",
+          "sourceRevision": "9fda51584b9294b5541337d73546314a64d6b014",
+          "sourceGitBlob": "e47e8bada67296441728cef0875da971266409d4"
+        }
+      ],
       "id": "death-stranding-2d",
-      "label": "Échos de la Grève · combat en équipe",
-      "source": "https://raw.githubusercontent.com/darknigthmare/Death-Stranding-2D/main/docs/combat/production/20261127-team-gameplay/team-renders/two-teams-ready.webp",
-      "sourceSha256": "deac366e159fc848b4ddaccaf702eeca80518e26416411eec5d9b6fc8d3aa5d7",
       "asset": "assets/covers/death-stranding-2d.webp",
-      "sha256": "933dbf4ed235f79de847b6c6feb35291220135d5f8bc9a53df9fad762b61dd77"
+      "label": "La Ligne silencieuse · le relais au-delà du pont",
+      "source": "https://github.com/darknigthmare/Death-Stranding-2D/blob/9fda51584b9294b5541337d73546314a64d6b014/JOUER.html",
+      "sha256": "85a2dcaa91b030749c6c440c375587c242fbcbdbf807349bd2514ef080ca8a78",
+      "sourceSha256": "5983bf008d9cd6250e8ca22ae1529ed2929eeb145546920d7a949e23557b2741",
+      "captureSha256": "f65db237319d762c8c15313dbc491e4e57d8ffcfc48714f452a2fc75820210d8",
+      "nativeDimensions": [
+        1600,
+        900
+      ],
+      "captureMethod": "Écran titre original de la campagne 0.57. Le mode de duel possède sa propre fiche.",
+      "sourceRevision": "9fda51584b9294b5541337d73546314a64d6b014"
     },
     {
       "id": "dicebound-rpg",
@@ -824,6 +1179,88 @@
           "source": "https://raw.githubusercontent.com/darknigthmare/ImperiumMarch/b5f37f1bb5733ac7c7acd6730b657b25ea532a3d/assets/art/key-art.png",
           "sha256": "8b691dcb9cce0f1a5d27737f470f3aaf7aa8e81e027639a0deb452b420fa7277"
         }
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/imperium-march/01-im-passage.webp",
+          "label": "Vesper · le marcheur ouvre le couloir quarante-deux",
+          "type": "gameplay",
+          "source": "https://github.com/darknigthmare/ImperiumMarch/blob/7409b1eff7c4b7cae7db295ba2ef4443ebe83dfd/src/main.mjs",
+          "sourceSha256": "46ba8122df0d5bfbd0bb0ac1c3b0c0f49b0e9aececb3c2f1fa137f8596b2ef1f",
+          "captureSha256": "f984f2a88b4d21b43fa2248b173a1e8bebc67801f69ec1d120f5731719ec12f0",
+          "sourceDimensions": [
+            1600,
+            900
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "fa72e4106df930e12dad7c26723f93a9b691ef88e80022f4702207540e423029",
+          "captureMethod": "Version du dépôt, première mission de campagne, départ du convoi après déploiement du M-12.",
+          "sourceRevision": "7409b1eff7c4b7cae7db295ba2ef4443ebe83dfd",
+          "sourceGitBlob": "64bb0d524ac0f67b8227d21c9851cbe98892dabd"
+        },
+        {
+          "asset": "assets/screenshots/imperium-march/02-im-hangar.webp",
+          "label": "Pont 04 · le M-12 Vigie dans l’atelier des appuis",
+          "type": "interface",
+          "source": "https://github.com/darknigthmare/ImperiumMarch/blob/7409b1eff7c4b7cae7db295ba2ef4443ebe83dfd/src/main.mjs",
+          "sourceSha256": "46ba8122df0d5bfbd0bb0ac1c3b0c0f49b0e9aececb3c2f1fa137f8596b2ef1f",
+          "captureSha256": "8ad939153b5758055b8d0b2b39d8dfedbf0b248a5ec46c033cf2575e9ee6b589",
+          "sourceDimensions": [
+            1600,
+            900
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "ef04cbfe340052ab7c8d2e95e293c9776a8c0a80afb95acdb93a0a027dcef994",
+          "captureMethod": "Onglet Hangar du jeu local avec les sprites d’atelier de la version 0.16.0.",
+          "sourceRevision": "7409b1eff7c4b7cae7db295ba2ef4443ebe83dfd",
+          "sourceGitBlob": "64bb0d524ac0f67b8227d21c9851cbe98892dabd"
+        },
+        {
+          "asset": "assets/screenshots/imperium-march/03-im-orders.webp",
+          "label": "Route des mineurs · vingt-quatre caisses de filtres pour la relève",
+          "type": "interface",
+          "source": "https://github.com/darknigthmare/ImperiumMarch/blob/7409b1eff7c4b7cae7db295ba2ef4443ebe83dfd/src/main.mjs",
+          "sourceSha256": "46ba8122df0d5bfbd0bb0ac1c3b0c0f49b0e9aececb3c2f1fa137f8596b2ef1f",
+          "captureSha256": "0c7b5aa130aa742b71b8d88a80e9c5db5abf85d9971115ad958f161d4af35582",
+          "sourceDimensions": [
+            1600,
+            900
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "880ec5f0df7ee193b0c864c44eb6e1425ee568da70d0d0e93212eae1e8d3369b",
+          "captureMethod": "Première fiche de mission affichée avant de déployer le marcheur.",
+          "sourceRevision": "7409b1eff7c4b7cae7db295ba2ef4443ebe83dfd",
+          "sourceGitBlob": "64bb0d524ac0f67b8227d21c9851cbe98892dabd"
+        },
+        {
+          "asset": "assets/screenshots/imperium-march/04-im-start.webp",
+          "label": "Les ordres de Sera Vey · première affectation sur Vesper",
+          "type": "interface",
+          "source": "https://github.com/darknigthmare/ImperiumMarch/blob/7409b1eff7c4b7cae7db295ba2ef4443ebe83dfd/src/main.mjs",
+          "sourceSha256": "46ba8122df0d5bfbd0bb0ac1c3b0c0f49b0e9aececb3c2f1fa137f8596b2ef1f",
+          "captureSha256": "65e520fa6f362f7195732383520e172f8144a40d07aa93f40ff11c5e3efa9a0d",
+          "sourceDimensions": [
+            1600,
+            900
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "1cd971300fdc905afc8d0a014031af0217ff5c1f583c60851357b056d651cfe8",
+          "captureMethod": "Écran d’accueil de la campagne locale. Le menu indique 0.15.11 et le paquet 0.16.0.",
+          "sourceRevision": "7409b1eff7c4b7cae7db295ba2ef4443ebe83dfd",
+          "sourceGitBlob": "64bb0d524ac0f67b8227d21c9851cbe98892dabd"
+        }
       ]
     },
     {
@@ -902,6 +1339,108 @@
       "nativeDimensions": [
         1672,
         941
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/intravore/01-iv-arrimage.webp",
+          "label": "Alecto-9 · arrimage gravitationnel à la surface du titan",
+          "type": "gameplay",
+          "source": "https://intravore.vercel.app/game.js",
+          "sourceSha256": "07c7f9b8830ad3d738f7bbdb80c3c4dbff50be811b4be21b34b6e64136df83bd",
+          "captureSha256": "7719ba30ed01f1eb2d000a212b77eca4224bb2a22ac01ae9dda8b0f90c40422a",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "7e0426d909b4f3712700f2c9d8a8363ee4af090955baf5f3c3d876040ef95111",
+          "captureMethod": "Version 4.0.0, début du prologue, déplacement puis usage du grappin dans la partie locale.",
+          "sourceRevision": "bd4c57a22278fed0c6c6bd2828173d80da5bf191",
+          "sourceGitBlob": "ba275237dbad3b96e3a99bf9cd7b30ec0b1c41dc"
+        },
+        {
+          "asset": "assets/screenshots/intravore/02-iv-coeur.webp",
+          "label": "Cœur de marée · trois relais protègent l’organe",
+          "type": "gameplay",
+          "source": "https://intravore.vercel.app/game.js",
+          "sourceSha256": "07c7f9b8830ad3d738f7bbdb80c3c4dbff50be811b4be21b34b6e64136df83bd",
+          "captureSha256": "6c153675bc6c5102474727f26416c7a62a51ba92af91384607cd17cb3c42552b",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "cc090c689403fac3f3ae63ffea71e0ad2b34b34874556ab19aa3c79f868c443a",
+          "captureMethod": "Rendu WebGL du jeu en local, prologue. Accès direct à la phase intérieure avec la commande de test intégrée enterInterior.",
+          "sourceRevision": "bd4c57a22278fed0c6c6bd2828173d80da5bf191",
+          "sourceGitBlob": "ba275237dbad3b96e3a99bf9cd7b30ec0b1c41dc"
+        },
+        {
+          "asset": "assets/screenshots/intravore/03-iv-briefing.webp",
+          "label": "Le premier battement · contrat de la guilde Vault",
+          "type": "interface",
+          "source": "https://intravore.vercel.app/game.js",
+          "sourceSha256": "07c7f9b8830ad3d738f7bbdb80c3c4dbff50be811b4be21b34b6e64136df83bd",
+          "captureSha256": "fa4fdc97f7446e119bea16adfbb617f4b32df171a7aa9bf955f649d22975e18c",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "8894bf3204db1e5141eb4a1c445aa68b51fb45e789ea0fd428349b5a6e40efad",
+          "captureMethod": "Briefing de la mission Alecto-9 après le choix de difficulté.",
+          "sourceRevision": "bd4c57a22278fed0c6c6bd2828173d80da5bf191",
+          "sourceGitBlob": "ba275237dbad3b96e3a99bf9cd7b30ec0b1c41dc"
+        },
+        {
+          "asset": "assets/screenshots/intravore/04-iv-chasses.webp",
+          "label": "Frange d’Aster · les premières chasses de l’unité K-7",
+          "type": "interface",
+          "source": "https://intravore.vercel.app/game.js",
+          "sourceSha256": "07c7f9b8830ad3d738f7bbdb80c3c4dbff50be811b4be21b34b6e64136df83bd",
+          "captureSha256": "60a8d256b07a59e519a0f055cc772472e60cab52333f68ebab28c3faeebc5d8e",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "9fb95aeeed6031791a710141f3b30e4d83dd19a106460e9e463f69bcd076d31e",
+          "captureMethod": "Menu Campagne et chasses de la version 4.0.0.",
+          "sourceRevision": "bd4c57a22278fed0c6c6bd2828173d80da5bf191",
+          "sourceGitBlob": "ba275237dbad3b96e3a99bf9cd7b30ec0b1c41dc"
+        },
+        {
+          "asset": "assets/screenshots/intravore/05-iv-start.webp",
+          "label": "Titan Harvest · le cycle du Cantique Zéro",
+          "type": "interface",
+          "source": "https://intravore.vercel.app/game.js",
+          "sourceSha256": "07c7f9b8830ad3d738f7bbdb80c3c4dbff50be811b4be21b34b6e64136df83bd",
+          "captureSha256": "2b4f1b2c0e052d67bc1bb284aa9b0bac1969183416b36c8794ed7d7bb92cefdb",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "c0c66b269b1e0bdd3f03c00589ae4a5ae4f8e669b4fe72363e8f7d1bfcc768a5",
+          "captureMethod": "Menu de départ de la version 4.0.0. Les fichiers index.html et game.js sont identiques à la version publique.",
+          "sourceRevision": "bd4c57a22278fed0c6c6bd2828173d80da5bf191",
+          "sourceGitBlob": "ba275237dbad3b96e3a99bf9cd7b30ec0b1c41dc"
+        }
       ]
     },
     {
@@ -1002,6 +1541,98 @@
       "nativeDimensions": [
         1440,
         861
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/le-vide-doit-manger/01-lv-forme.webp",
+          "label": "Bouche de poche · dix-huit objets après la première métamorphose",
+          "type": "gameplay",
+          "source": "https://le-vide-doit-manger.vercel.app/game.js",
+          "sourceSha256": "87b9ebf88af5ef0242f499163fd6d1eff9cff53f9a6c68864ee12679488436ad",
+          "captureSha256": "de05b894dda1fb2dec17f53b65248647b4101ff5d4388ecb9cd6382c962df37e",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "8b09c2a30a33fbc8d76383aa9a9ca566d774b274b25162d5353ad8ce5a8e3904",
+          "captureMethod": "Partie jouée depuis la version Vercel. Fouille du grenier puis don des dix-huit trouvailles et consultation des mutations."
+        },
+        {
+          "asset": "assets/screenshots/le-vide-doit-manger/02-lv-trouvailles.webp",
+          "label": "Grenier condamné · les six premières trouvailles",
+          "type": "gameplay",
+          "source": "https://le-vide-doit-manger.vercel.app/game.js",
+          "sourceSha256": "87b9ebf88af5ef0242f499163fd6d1eff9cff53f9a6c68864ee12679488436ad",
+          "captureSha256": "bbfb634617f7526d5a64fa36bd0591e0c48c12f3246402929d5bd42c06082ba1",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "89663279d05b6f9a063b3770793229cc2f077d2b194dad122e998bc9590f6a9c",
+          "captureMethod": "Premières fouilles du grenier après le réveil de la Graine du Néant."
+        },
+        {
+          "asset": "assets/screenshots/le-vide-doit-manger/03-lv-boite.webp",
+          "label": "Trésor rare du grenier · la boîte à musique fêlée",
+          "type": "interface",
+          "source": "https://le-vide-doit-manger.vercel.app/game.js",
+          "sourceSha256": "87b9ebf88af5ef0242f499163fd6d1eff9cff53f9a6c68864ee12679488436ad",
+          "captureSha256": "33f863f0a90095d0f5f635488f0011100cc249083e2075bf9ee39bcf91b4d4e2",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "711c6201c8ede917d32dc6fe5d0353c8e0d9b1e11ffddf34f30cb43c8bb4d2f1",
+          "captureMethod": "Inspection dans l’inventaire avant le premier repas."
+        },
+        {
+          "asset": "assets/screenshots/le-vide-doit-manger/04-lv-rayons.webp",
+          "label": "Sujet VØ-01 · les premiers objets dans le Néant",
+          "type": "gameplay",
+          "source": "https://le-vide-doit-manger.vercel.app/game.js",
+          "sourceSha256": "87b9ebf88af5ef0242f499163fd6d1eff9cff53f9a6c68864ee12679488436ad",
+          "captureSha256": "8905643dd2a083fead05d523d48d1fd9b7d2200308ac6f418ee9ae7b876f32b0",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "92bd647a4844d2754b6bc3d8ea9b6e48f2922454058c53a6c8ea125827ac866d",
+          "captureMethod": "Radiographie activée et ouverture des archives après le premier repas."
+        },
+        {
+          "asset": "assets/screenshots/le-vide-doit-manger/05-lv-ruelle.webp",
+          "label": "Ruelle sans lumière · les archives du sujet s’étoffent",
+          "type": "gameplay",
+          "source": "https://le-vide-doit-manger.vercel.app/game.js",
+          "sourceSha256": "87b9ebf88af5ef0242f499163fd6d1eff9cff53f9a6c68864ee12679488436ad",
+          "captureSha256": "2a13fd375a6be2795cef66954b4537827cb5f8a64d089694204fd6035c64448e",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "9acbbe37957e4fa7da83197b41718a38ef619a0267c241de5e10d8d98687fad7",
+          "captureMethod": "Nouvelles fouilles dans la deuxième zone après la première métamorphose."
+        }
       ]
     },
     {
@@ -1244,6 +1875,78 @@
           "source": "https://raw.githubusercontent.com/darknigthmare/combine-administrator-simulator/a36a66434a05e46c2ac0d53475e1a167651ca4a8/assets/resonance/candidates/continuation_20261124_f/gunship_hl2_hover_left_f.png",
           "sha256": "b617c1b1127a7f959e053ad4cc24237cce55e563e8d047b499e55672c8b32573"
         }
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/resonance-boss-battle/01-selection.webp",
+          "label": "Les six combattants et les quatre opérations",
+          "source": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+          "sha256": "2ab6a6903fcca8b8f7d6f41d16ec45acadc6a143080a6e54c933eea47c24c037",
+          "originalDimensions": [
+            1366,
+            950
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Chromium avec Playwright, ressources de la version publique servies à l’identique. Choix du personnage et de l’opération dans le jeu.",
+          "masterSha256": "cc6fa8d04c4f2a20718557c20629e3093054a41299040912d5fcde406a86dbb1",
+          "sourceSha256": "43554e110c780b2e47109f4c30b9603d2ac1b943bb6e431577bec3966c94cf7f"
+        },
+        {
+          "asset": "assets/screenshots/resonance-boss-battle/02-strider.webp",
+          "label": "Gordon Freeman face au Strider de Cité 17",
+          "source": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+          "sha256": "9e7277d8b20b642068c3c64393bfdf4ed7941c64f1424bc3b0cab8f2f8cf2663",
+          "originalDimensions": [
+            1366,
+            950
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Chromium avec Playwright, ressources de la version publique servies à l’identique. Choix du personnage et de l’opération dans le jeu.",
+          "masterSha256": "a9dc90a4cc74303fbde71a62738c950376406795d137cba8d6ed0fd24b4b315f",
+          "sourceSha256": "43554e110c780b2e47109f4c30b9603d2ac1b943bb6e431577bec3966c94cf7f"
+        },
+        {
+          "asset": "assets/screenshots/resonance-boss-battle/03-dropship.webp",
+          "label": "Alyx Vance sous la nacelle du Dropship",
+          "source": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+          "sha256": "60abc2b3aac21c621808d9b6ca2f4a075dc6dd7be4f7ec3b81ed17c27874cf50",
+          "originalDimensions": [
+            1366,
+            950
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Chromium avec Playwright, ressources de la version publique servies à l’identique. Choix du personnage et de l’opération dans le jeu.",
+          "masterSha256": "31b059011dc05156c824c317141519c9c4f51f844ac9701ebf42a408a5880345",
+          "sourceSha256": "43554e110c780b2e47109f4c30b9603d2ac1b943bb6e431577bec3966c94cf7f"
+        },
+        {
+          "asset": "assets/screenshots/resonance-boss-battle/04-gunship.webp",
+          "label": "Barney Calhoun sur la route du Gunship",
+          "source": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+          "sha256": "921f79ffb004744a8b2c87d3063056e118833bbaef2108096156769c474f144e",
+          "originalDimensions": [
+            1366,
+            950
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Chromium avec Playwright, ressources de la version publique servies à l’identique. Choix du personnage et de l’opération dans le jeu.",
+          "masterSha256": "52a5ce47904f1910a0649e5f52c89c58f0993ffc903263c4577d2b4f1a5b2fa3",
+          "sourceSha256": "43554e110c780b2e47109f4c30b9603d2ac1b943bb6e431577bec3966c94cf7f"
+        },
+        {
+          "asset": "assets/screenshots/resonance-boss-battle/05-gargantua.webp",
+          "label": "Le Vortigaunt et Gargantua à Black Mesa",
+          "source": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+          "sha256": "43024cace5c435014f9ed0a781a90cc1867b9cf002fcd3fba063844fd1dad5db",
+          "originalDimensions": [
+            1366,
+            950
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Chromium avec Playwright, ressources de la version publique servies à l’identique. Choix du personnage et de l’opération dans le jeu.",
+          "masterSha256": "fe2b0f58193edd90848f47febb97c2b2fa4537d956aeeb914badb6ddfd3425e6",
+          "sourceSha256": "43554e110c780b2e47109f4c30b9603d2ac1b943bb6e431577bec3966c94cf7f"
+        }
       ]
     },
     {
@@ -1279,18 +1982,108 @@
       "sha256": "5be0d5a41982419fd87699564fc823eee17dbff33936294a1b9222aeb8e1c559"
     },
     {
-      "id": "sg2d-expedition",
       "asset": "assets/covers/sg2d-expedition.webp",
-      "label": "Porte des étoiles · décor du menu de SG2D: Legacy Command",
-      "source": "https://sg2d.vercel.app/index.pck",
-      "sha256": "3e0cd7845688d5f7f518fcb7bf53603517346ea2ca2e7e7bb49ad63f5a268336",
-      "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
-      "nativeDimensions": [
-        1672,
-        941
+      "label": "SG2D: Legacy Command · écran titre de la version 2.2.0",
+      "source": "https://sg2d.vercel.app/",
+      "sha256": "4a427a3646f5bccb2451737f22539e1852a32ee1fda5464244abca6a4cbad4a5",
+      "originalDimensions": [
+        1280,
+        720
       ],
-      "sourceMember": ".godot/imported/menu_legacy_command.png-457681539d30d741c6fce85a71eea73a.ctex",
-      "memberImageSha256": "fdc6e12c9cf2f86478a990d45700f23e9303146841f26c0a48ca85f90dc08900"
+      "capturedOn": "2026-12-15",
+      "captureMethod": "Chromium avec Playwright, export Web public de SG2D: Legacy Command 2.2.0 exécuté localement, sans modification du jeu.",
+      "masterSha256": "aebe4bdca07126354036f51f6202f26ea748c09e766bb47e83f9766164b25fb9",
+      "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+      "sourcePackage": "https://sg2d.vercel.app/index.pck",
+      "captureVersion": "2.2.0",
+      "id": "sg2d-expedition",
+      "type": "native-title-screen",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/sg2d-expedition/01-base.webp",
+          "label": "Base d’opérations · première visite des installations",
+          "source": "https://sg2d.vercel.app/",
+          "sha256": "c99496db3c7fe2c6ca9b4214cfa3a63721c06dcb60421de9f8ad03d8c12a95e4",
+          "originalDimensions": [
+            1280,
+            720
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Chromium avec Playwright, export Web public de SG2D: Legacy Command 2.2.0 exécuté localement, sans modification du jeu.",
+          "masterSha256": "56a4f120906108bb51657f2188b8a377b435fc2beac21250c9bb7c4ce6e433f6",
+          "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+          "sourcePackage": "https://sg2d.vercel.app/index.pck",
+          "captureVersion": "2.2.0"
+        },
+        {
+          "asset": "assets/screenshots/sg2d-expedition/02-ira.webp",
+          "label": "Ira et les réserves de matériel pour le terrain",
+          "source": "https://sg2d.vercel.app/",
+          "sha256": "0476ebb1c401d5ff09582b32762c5c906939f4b7a7ece67f0b7b984d666e058f",
+          "originalDimensions": [
+            1280,
+            720
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Godot 4.7.2, lecture directe du paquet Web public de SG2D: Legacy Command 2.2.0 sans modification du jeu.",
+          "masterSha256": "ba88b4048bf8a5a355cf8257c2dbd4bacc3114687d5d760d96f1f028eee04c41",
+          "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+          "sourcePackage": "https://sg2d.vercel.app/index.pck",
+          "captureVersion": "2.2.0"
+        },
+        {
+          "asset": "assets/screenshots/sg2d-expedition/03-archive.webp",
+          "label": "Archive silencieuse · choix de l’équipe, de la doctrine et du soutien",
+          "source": "https://sg2d.vercel.app/",
+          "sha256": "dc26f64ad89e79b35bf4b29523fe0e941413d2cbd1a61147942a826d6274f76a",
+          "originalDimensions": [
+            1280,
+            720
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Godot 4.7.2, lecture directe du paquet Web public de SG2D: Legacy Command 2.2.0 sans modification du jeu.",
+          "masterSha256": "fd3f56f5c14afd7a9f377e0b952100b43de902bd9a5d6ee22780248f8828fd86",
+          "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+          "sourcePackage": "https://sg2d.vercel.app/index.pck",
+          "captureVersion": "2.2.0"
+        },
+        {
+          "asset": "assets/screenshots/sg2d-expedition/04-vortex.webp",
+          "label": "Archive silencieuse · le passage vers l’autre monde est ouvert",
+          "source": "https://sg2d.vercel.app/",
+          "sha256": "f6b26a3fb9a37c48eff1e8ad15d0dde87d963dba8a17db6a8cc10951a9679bed",
+          "originalDimensions": [
+            1280,
+            720
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Godot 4.7.2, lecture directe du paquet Web public de SG2D: Legacy Command 2.2.0 sans modification du jeu.",
+          "masterSha256": "ee67a3e66e71ab899e6e7699a3569b20fd3bf434091a9742e9380d298b73a274",
+          "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+          "sourcePackage": "https://sg2d.vercel.app/index.pck",
+          "captureVersion": "2.2.0"
+        },
+        {
+          "asset": "assets/screenshots/sg2d-expedition/05-ruines.webp",
+          "label": "Archive silencieuse · les ruines de l’autre côté du vortex",
+          "source": "https://sg2d.vercel.app/",
+          "sha256": "d1984d30e8ccb1e3467a3bc19180f4fbd9700e55bd71a1f17682284b43d551b5",
+          "originalDimensions": [
+            1280,
+            720
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Godot 4.7.2, lecture directe du paquet Web public de SG2D: Legacy Command 2.2.0 sans modification du jeu.",
+          "masterSha256": "77ecb4eb3ef7948fcaf7fe0398e8c462c31e105ab313edd78708cc0eae7c62b2",
+          "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+          "sourcePackage": "https://sg2d.vercel.app/index.pck",
+          "captureVersion": "2.2.0"
+        }
+      ]
     },
     {
       "id": "shadow-codec-ops",
@@ -1494,19 +2287,21 @@
     {
       "id": "the-house-of-the-dead-25d",
       "asset": "assets/covers/the-house-of-the-dead-25d.webp",
-      "label": "Dossier Curien · la cour du manoir",
-      "source": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/figures/court_preview.jpg",
-      "sha256": "9a500cf5b361b255dcfeffee36fab5f24f1e54d1bdc1c6c16c5ca606c4242c6c",
+      "label": "Au seuil du manoir · écran titre de l’édition Arcade 2.5D",
+      "type": "runtime-capture",
+      "source": "https://the-house-of-the-dead-25d.vercel.app/",
+      "sourceSha256": "d2ef963d381662617673ea2620f2779f9cc581c12a068b78a3fcde782fd897cf",
+      "captureMethod": "Écran titre du jeu principal. Export Web Godot 4.7.1 du déploiement public lancé à l’identique sur serveur local. Chromium 1280 × 720.",
+      "captureSha256": "a0d189ab355c75540a7f4c7ce5ff5f4e374e12eeb3f636b06fd0d8a65fd016f3",
       "nativeDimensions": [
-        1080,
-        608
+        1280,
+        720
       ],
-      "sources": [
-        {
-          "source": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/figures/court_preview.jpg",
-          "sha256": "25a1932da7ffe752662775818ba2a56bbdbfdda3098c9642118e64f61f481736"
-        }
-      ]
+      "sha256": "3e7008774b4ebe7cec0536ebf2d9a1a43ca66ffedfcc4a3fdacddcdc243e9de2",
+      "sourceRevision": "d09741d5cd731762c28ee3f8383fee621d32c376",
+      "sourceGitBlob": "dbfcbc6cb13e1372eaafd9192a2b11c4258703da",
+      "evidence": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/d09741d5cd731762c28ee3f8383fee621d32c376/build/web/index.pck",
+      "packSha256": "9246e5bf8dce34952e000ccfaf0a9b1d6d25d6274270df003f4e86f726525271"
     },
     {
       "id": "the-tower-descent",
@@ -1617,7 +2412,99 @@
         1086,
         1448
       ],
-      "sha256": "9bbc2cf0ce232c2b9162e6b16b25a8e27c6618282054da2b644c652ab8bb0c06"
+      "sha256": "9bbc2cf0ce232c2b9162e6b16b25a8e27c6618282054da2b644c652ab8bb0c06",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/valkyrie-sweeper-dark-siege/01-ic-conflit2.webp",
+          "label": "La Convergence · deuxième vague aux portes de Haven",
+          "type": "gameplay",
+          "source": "https://infernal-city-five.vercel.app/game.v9.js",
+          "sourceSha256": "06efb346102939837871a355e3c69ad6329d387073b953730d4cbdc84df96fcc",
+          "captureSha256": "43182abbd9871552d591dfcad267446998361302306cbe33711f6b41b54a7e2d",
+          "sourceDimensions": [
+            1600,
+            900
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "51a764070461f7da1a0cd53c3b203f474fbb2b792a0da22ba4b2da550d85ad17",
+          "captureMethod": "Version Vercel servie en cache local, terrain de la Convergence, deuxième vague en difficulté Siège standard."
+        },
+        {
+          "asset": "assets/screenshots/valkyrie-sweeper-dark-siege/02-ic-menace.webp",
+          "label": "Niveau supérieur · trois améliorations pour la citadelle",
+          "type": "interface",
+          "source": "https://infernal-city-five.vercel.app/game.v9.js",
+          "sourceSha256": "06efb346102939837871a355e3c69ad6329d387073b953730d4cbdc84df96fcc",
+          "captureSha256": "83129cc792ab9c53ea02571c08782c461d6fe4a07bbeed443634850589716a11",
+          "sourceDimensions": [
+            1600,
+            900
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "c3c88d138b0d95e46cc1165afc592b7f467ec9528cf2b2e3781083a7276a8990",
+          "captureMethod": "Choix d’une amélioration pendant la deuxième vague."
+        },
+        {
+          "asset": "assets/screenshots/valkyrie-sweeper-dark-siege/03-ic-qg.webp",
+          "label": "Haven · les services du quartier général",
+          "type": "interface",
+          "source": "https://infernal-city-five.vercel.app/game.v9.js",
+          "sourceSha256": "06efb346102939837871a355e3c69ad6329d387073b953730d4cbdc84df96fcc",
+          "captureSha256": "52a5c859ec6cd2e0f28a232fd72aca21308944d22907c9983a46515f67957911",
+          "sourceDimensions": [
+            1600,
+            900
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "f87b466702c3c244005c4625c3ab9e53ebb7530d4d8ff5b40aa89701242afad3",
+          "captureMethod": "Ouverture du quartier général en phase de déploiement."
+        },
+        {
+          "asset": "assets/screenshots/valkyrie-sweeper-dark-siege/04-ic-briefing.webp",
+          "label": "Guerre des Quatre Portes · briefing de la campagne",
+          "type": "interface",
+          "source": "https://infernal-city-five.vercel.app/game.v9.js",
+          "sourceSha256": "06efb346102939837871a355e3c69ad6329d387073b953730d4cbdc84df96fcc",
+          "captureSha256": "6fe480471a3e4c24710aca8882a6197cd1530c2cf8600fcd93bca70d1e7ddaa0",
+          "sourceDimensions": [
+            1600,
+            900
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "4e60ddb1f2c0197617423249265f629b91b3d98d57f46d5a8e88fa082865a512",
+          "captureMethod": "Écran de briefing avant la première vague de la campagne."
+        },
+        {
+          "asset": "assets/screenshots/valkyrie-sweeper-dark-siege/05-ic-start.webp",
+          "label": "Infernal City · les remparts de Haven",
+          "type": "interface",
+          "source": "https://infernal-city-five.vercel.app/game.v9.js",
+          "sourceSha256": "06efb346102939837871a355e3c69ad6329d387073b953730d4cbdc84df96fcc",
+          "captureSha256": "5d51dba4827dbf2a71d6819a3c7c818e0063c26d7a09051d52fb872ec2666076",
+          "sourceDimensions": [
+            1600,
+            900
+          ],
+          "dimensions": [
+            1600,
+            900
+          ],
+          "sha256": "f70606bd34b9d977d879dac4dfe007166028d4759cce4e2295b46851c8311561",
+          "captureMethod": "Écran d’accueil de la version Vercel, avec l’avertissement du jeu."
+        }
+      ]
     },
     {
       "id": "vesper-rite-les-dettes-de-la-maison-creuse",
@@ -1703,17 +2590,113 @@
     {
       "id": "yautja-la-longue-chasse",
       "asset": "assets/covers/yautja-la-longue-chasse.webp",
-      "label": "The PIT · Jungle Hunter",
-      "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/main/public/game/assets/v23/pit/fighters/jungle-hunter-key-art.webp",
-      "sha256": "412bb04a748efccea8e06f95f19b305b8bef3c45eda0ea07ae514994b05c9f92",
+      "label": "Avant la première chasse · menu de la campagne sur Yautja Prime",
+      "type": "runtime-capture",
+      "source": "https://yautja-la-longue-chasse.vercel.app/",
+      "sourceSha256": "1c62315e63545c8ed47505b2c03c2572ee76d3f0b6794d4e2c9d29cdfc1504fa",
+      "captureMethod": "Écran d’accueil de la version 1.6.1 (bcde34cf) depuis le déploiement public, onglet Campagne sélectionné. Chromium 1440 × 810.",
+      "captureSha256": "d942784314a1fbd28e9b60765248bd357ff3856e31a70a72f96cf37a94d03ee8",
       "nativeDimensions": [
-        2731,
-        1536
+        1440,
+        810
       ],
-      "sources": [
+      "sha256": "1fe8d77145cbe86d815eb5e5c349b41e3321de471f3c01f8326cae3e7a25a6ee",
+      "scenes": [
         {
-          "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/main/public/game/assets/v23/pit/fighters/jungle-hunter-key-art.webp",
-          "sha256": "b16541a2244902606b690b71faad0dc2f992f645345e5cea69376804a011d200"
+          "label": "Création d’une chronique · tenue du chasseur",
+          "type": "interface",
+          "source": "https://yautja-la-longue-chasse.vercel.app/",
+          "sourceSha256": "1c62315e63545c8ed47505b2c03c2572ee76d3f0b6794d4e2c9d29cdfc1504fa",
+          "captureSha256": "6c54573760a5496e62e8cc23147588633c39a30e874bf681ab4ebc2ff4b99328",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "asset": "assets/screenshots/yautja-la-longue-chasse/01-choix.webp",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "sha256": "0b49968f800be5018777b299bab901e00dd911c3340450a9b8958d16eaa56db0",
+          "captureMethod": "La Longue Chasse 1.6.1 (bcde34cf). Chromium en session locale du déploiement public. Campagne, nouvelle partie, début du prologue."
+        },
+        {
+          "label": "La nurserie · les passerelles de la grande racine",
+          "type": "gameplay",
+          "source": "https://yautja-la-longue-chasse.vercel.app/",
+          "sourceSha256": "1c62315e63545c8ed47505b2c03c2572ee76d3f0b6794d4e2c9d29cdfc1504fa",
+          "captureSha256": "08fa15baa9c5effe3c1c26e46a622e6a3c195b92514c779590ff7c9be0bcaeb7",
+          "dimensions": [
+            1440,
+            810
+          ],
+          "asset": "assets/screenshots/yautja-la-longue-chasse/02-nurserie.webp",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "sha256": "12726e0bd8f7cb2b9acce507277f2f419f17a214bbafddbb9bd1f4448a5fe1c3",
+          "captureMethod": "La Longue Chasse 1.6.1 (bcde34cf). Chromium en session locale du déploiement public. Campagne, nouvelle partie, début du prologue."
+        },
+        {
+          "label": "La Cité des Premiers Trophées · au pied des remparts",
+          "type": "gameplay",
+          "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/f00e975bdc37bf5fed9d46e31cf89b72468f0200/docs/qa/v113-homeworld/life-causeway-relay-native-grounded.png",
+          "sourceSha256": "88e232d08b4ccc75d4f599309bf96dc82d8426561637bbb5b855e9ed3d1eda92",
+          "captureSha256": "88e232d08b4ccc75d4f599309bf96dc82d8426561637bbb5b855e9ed3d1eda92",
+          "dimensions": [
+            1440,
+            1050
+          ],
+          "sourceRevision": "f00e975bdc37bf5fed9d46e31cf89b72468f0200",
+          "sourceGitBlob": "248de06fc397ac0687c67ac641a0ebc821b0decd",
+          "asset": "assets/screenshots/yautja-la-longue-chasse/03-cite.webp",
+          "sourceDimensions": [
+            1440,
+            1050
+          ],
+          "sha256": "785db3049990f2ab50c1c410f8e632e5e9bbe37066aa905223e5d0248ffcfc75",
+          "captureMethod": "Image de référence du jeu vérifiée dans le dépôt public du projet, convertie en WebP sans recadrage."
+        },
+        {
+          "label": "Mine abandonnée · vue de référence du secteur de glace",
+          "type": "gameplay",
+          "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/f00e975bdc37bf5fed9d46e31cf89b72468f0200/docs/qa/v112-rendu-reference/ice-cryostalker-pass1.png",
+          "sourceSha256": "4ec51ed778fec933da49e99f8fb17512f79abab5e10f9e804be127a5f49bbbfe",
+          "captureSha256": "4ec51ed778fec933da49e99f8fb17512f79abab5e10f9e804be127a5f49bbbfe",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sourceRevision": "f00e975bdc37bf5fed9d46e31cf89b72468f0200",
+          "sourceGitBlob": "e06e105bb415e89ddef278c12b9b8caffc054392",
+          "asset": "assets/screenshots/yautja-la-longue-chasse/04-ice-cryostalker.webp",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "sha256": "8112b72325696f21bdd2e1dcb0cd0fcf39030e89857d1dcf37422ad0dab25fa7",
+          "captureMethod": "Image de référence du jeu vérifiée dans le dépôt public du projet, convertie en WebP sans recadrage."
+        },
+        {
+          "label": "Mine vitrifiée · vue de référence du désert",
+          "type": "gameplay",
+          "source": "https://raw.githubusercontent.com/darknigthmare/yautja-la-longue-chasse/f00e975bdc37bf5fed9d46e31cf89b72468f0200/docs/qa/v112-rendu-reference/desert-sandmaw-pass1.png",
+          "sourceSha256": "fee45529f8e056c8517d4e86ce1964f89cd714c66a3f2acce4055116e258972b",
+          "captureSha256": "fee45529f8e056c8517d4e86ce1964f89cd714c66a3f2acce4055116e258972b",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sourceRevision": "f00e975bdc37bf5fed9d46e31cf89b72468f0200",
+          "sourceGitBlob": "b7269f4d2dc9e1c31b29063de2af5074ed9b4aec",
+          "asset": "assets/screenshots/yautja-la-longue-chasse/05-desert-sandmaw.webp",
+          "sourceDimensions": [
+            1280,
+            720
+          ],
+          "sha256": "8ab8fcc160b78910a83c5c3f297fe7dbdab8acec401b9e3b2b906b5d1f6f17ce",
+          "captureMethod": "Image de référence du jeu vérifiée dans le dépôt public du projet, convertie en WebP sans recadrage."
         }
       ]
     },
@@ -2072,6 +3055,414 @@
         810
       ],
       "sha256": "31efbf0e8f2d73520b2eae2aa4fa15e86faab31dae990d2499ccb7095eed0b06"
+    },
+    {
+      "id": "kaiju-rupture",
+      "asset": "assets/covers/kaiju-rupture.webp",
+      "label": "Kaiju dans les rues · vue de jeu",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/kaiju-rupture/04.png",
+      "sourceSha256": "646034c67c24112242a5b9f57eca3265d4564a5e0b2e149947d441ab029d7fba",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "1121cec4efaae11a8b0f2e38ea98bc072cc646311145123c6d3ff7284c4d5b74",
+      "sourceAsset": "assets/screenshots/kaiju-rupture/04.png"
+    },
+    {
+      "id": "jurassic-arsenal",
+      "asset": "assets/covers/jurassic-arsenal.webp",
+      "label": "Choix du dinosaure · Jurassic Arsenal",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/jurassic-arsenal/03.png",
+      "sourceSha256": "1620f13ed473a4021d46fe7c839794703baeefe8d5e72735db11203c3df1e6bf",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "2aa694f3bebf1f32b88ee46c22af3fcd1f3cfbe6b43b176ac628ec401891f855",
+      "sourceAsset": "assets/screenshots/jurassic-arsenal/03.png"
+    },
+    {
+      "id": "genomescan-bioarena",
+      "asset": "assets/covers/genomescan-bioarena.webp",
+      "label": "BioArena · rencontre de deux créatures",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/genomescan-bioarena/03.png",
+      "sourceSha256": "4a95ee40e42a26f375e88742cf0b34418c21e851526bd7950fecb992159a8246",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "6c0f56564f3012438c3052bd70634b68831e4cf78749d01b7f288da2cce47115",
+      "sourceAsset": "assets/screenshots/genomescan-bioarena/03.png"
+    },
+    {
+      "id": "chroma-forge",
+      "asset": "assets/covers/chroma-forge.webp",
+      "label": "Chroma Forge · atelier des pigments",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/chroma-forge/03.png",
+      "sourceSha256": "4fab9b4f61a91fefa063284c19d42d69890fdc06f68f18b24aef8c414ce4c447",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "9fe86b13e3e7f3f54a451a76f4e194ee68f137758bc463282f616d822c22d781",
+      "sourceAsset": "assets/screenshots/chroma-forge/03.png"
+    },
+    {
+      "id": "miyabi-rhythm",
+      "asset": "assets/covers/miyabi-rhythm.webp",
+      "label": "Miyabi Rhythm · les pistes du dojo",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/miyabi-rhythm/03.png",
+      "sourceSha256": "7b75d2a69d88eef23b708e132da6344e03e88927bc050e5558806953da7567d7",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "02855717aeec57c120cb40183d6fe0e1da8e3c3e247178b6e35035666dcad43a",
+      "sourceAsset": "assets/screenshots/miyabi-rhythm/03.png"
+    },
+    {
+      "id": "port-de-pluie-baie-vivante",
+      "asset": "assets/covers/port-de-pluie-baie-vivante.webp",
+      "label": "Port de Pluie · la jetée des brumes",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/port-de-pluie-baie-vivante/05.png",
+      "sourceSha256": "a7d96b163e0254940c8eeec71c3916c079a939312355ea9b57f31357daa8caa4",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "4cce219988de8421284b9c9285fda9caeb77e05258a42611a55163e931267d51",
+      "sourceAsset": "assets/screenshots/port-de-pluie-baie-vivante/05.png"
+    },
+    {
+      "id": "octo-arsenal",
+      "asset": "assets/covers/octo-arsenal.webp",
+      "label": "Octo Arsenal · affrontement dans l’arène",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/octo-arsenal/04.png",
+      "sourceSha256": "119d0344908fdee4a996b2334bd5d04c46ce720b450ba929f76c5f64de9b965c",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "d0068e9491a40eb119e9b1539d60deebf95649731e32806ae5752d4bf499d4e5",
+      "sourceAsset": "assets/screenshots/octo-arsenal/04.png"
+    },
+    {
+      "id": "breach-blitz-spinoff",
+      "asset": "assets/covers/breach-blitz-spinoff.webp",
+      "label": "Breach Blitz · suis la radio",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/breach-blitz-spinoff/01.png",
+      "sourceSha256": "ff1a572cc4476416ca1bcc5a94ff2bb8e6b5218cf2ea6e934e9777fca7070dc4",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "0af155454e65e6b44aa78001c35757b2d017330c23ef3a55ba85a63f5e7ecd46",
+      "sourceAsset": "assets/screenshots/breach-blitz-spinoff/01.png"
+    },
+    {
+      "id": "echelle-cosmique-evolution-totale",
+      "asset": "assets/covers/echelle-cosmique-evolution-totale.webp",
+      "label": "Échelle cosmique · dans les profondeurs",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/echelle-cosmique-evolution-totale/04.png",
+      "sourceSha256": "7681c541f1f10c4965c361a5c7a0221017154e27dc6a404605a13198de7b7506",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "a63d1fcb459eba440796c3c4d647c21c8040c119d120e46484cdd735cd1620d6",
+      "sourceAsset": "assets/screenshots/echelle-cosmique-evolution-totale/04.png"
+    },
+    {
+      "id": "echobound",
+      "asset": "assets/covers/echobound.webp",
+      "label": "ECHObound · choix de l’écho",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/echobound/02.png",
+      "sourceSha256": "9efc082074dec30d9133c9a8b1e0ab003b3891d358e6972467b5dd390163584c",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "8d58da7abe6cfe95a91268fb6b2030849353a4f8df8b0c93113b5816b2d9af50",
+      "sourceAsset": "assets/screenshots/echobound/02.png"
+    },
+    {
+      "id": "veilbound-les-visages-du-monde-brise",
+      "asset": "assets/covers/veilbound-les-visages-du-monde-brise.webp",
+      "label": "Veilbound · l’écran titre et le masque",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/veilbound-les-visages-du-monde-brise/01.png",
+      "sourceSha256": "69f46efd059b0eec4029f9793eff920003634feb00510c735a803bceda943f69",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "9ae94cd82b9e464e812abcee33ed2d7ced9c659f43ba6ca72089af37827ebcea",
+      "sourceAsset": "assets/screenshots/veilbound-les-visages-du-monde-brise/01.png"
+    },
+    {
+      "id": "fractal-chaos-recursive-rift",
+      "asset": "assets/covers/fractal-chaos-recursive-rift.webp",
+      "label": "Fractal Chaos · tracé dans le laboratoire",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/fractal-chaos-recursive-rift/04.webp",
+      "sourceSha256": "fbf9337b6a309cb3d5e9c6954a3366d2bf78969457f92e835bda0860f14954d8",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "6d93e63fc953788a2f07709ef96d29243c2691ec12522fde20c21f0c16f2af47",
+      "sourceAsset": "assets/screenshots/fractal-chaos-recursive-rift/04.webp"
+    },
+    {
+      "id": "l-envers-du-salut",
+      "asset": "assets/covers/l-envers-du-salut.webp",
+      "label": "L’Envers du Salut · dans le vestibule",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/l-envers-du-salut/05.webp",
+      "sourceSha256": "7a94e78f2f9dd5c3e26d8c0893e85b7c3ceb02a415f791e90d217dbd7bd74efd",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "83e940089313b627f2a9610a8e8e1b64ca32485c92911f7b3fdf07b0e7d5f9e8",
+      "sourceAsset": "assets/screenshots/l-envers-du-salut/05.webp"
+    },
+    {
+      "id": "dead-feed",
+      "asset": "assets/covers/dead-feed.webp",
+      "label": "Dead Feed · les quatre directs",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/dead-feed/04.webp",
+      "sourceSha256": "ea86beb6676bc69629a58c8854df08a8712876a4f65f8ba81ce51580c0a9c239",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "131d3245ac10c936ebdf4855140278ad1a5354bc3001f9bcf5a1e657d1583109",
+      "sourceAsset": "assets/screenshots/dead-feed/04.webp"
+    },
+    {
+      "id": "harmonic-terraform",
+      "asset": "assets/covers/harmonic-terraform.webp",
+      "label": "Harmonic Terraform · bilan du morceau de démonstration",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/harmonic-terraform/01.webp",
+      "sourceSha256": "2ae96eda10a3868946e2411ee01131221fe59ded381c030cf95b83c3edbbe539",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "332bfd405c710106b3b63edafe0e15781b6bca83c817b82a4d34f7b189fcf437",
+      "sourceAsset": "assets/screenshots/harmonic-terraform/01.webp"
+    },
+    {
+      "id": "gamevault-room-3d",
+      "asset": "assets/covers/gamevault-room-3d.webp",
+      "label": "GameVault Room · la collection de boîtiers",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/gamevault-room-3d/01.webp",
+      "sourceSha256": "7ae50cc2a34b8adb5bfd5e6cc5fc17ae70437f783161ce23c609a1c1c33ba37b",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "fc0ff72f76515e47fe9a9e4fbd60aad22b4c42571b4aabd8664b28eef9134713",
+      "sourceAsset": "assets/screenshots/gamevault-room-3d/01.webp"
+    },
+    {
+      "id": "arcade-null-high-score-protocol",
+      "asset": "assets/covers/arcade-null-high-score-protocol.webp",
+      "label": "Arcade Null · à la recherche de la sortie",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/arcade-null-high-score-protocol/04.webp",
+      "sourceSha256": "ae099931713d35ed93aeb6321a1ea677c098c675ff064e4024d39887cfd813b0",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "e333d0617d8c8bfcb072d041119198cda2e4ec063d8138ca9e84671b90dc5147",
+      "sourceAsset": "assets/screenshots/arcade-null-high-score-protocol/04.webp"
+    },
+    {
+      "id": "planck-antimatter-dominion",
+      "asset": "assets/covers/planck-antimatter-dominion.webp",
+      "label": "Planck · les neuf secteurs",
+      "source": "https://raw.githubusercontent.com/darknigthmare/launcher-applications/2bf21cceacd61df0657af91b6242d40275cd3246/assets/screenshots/planck-antimatter-dominion/05.webp",
+      "sourceSha256": "b38a3cb4ba31b47ebade471ce40974cd23886213c58753e9380230f6ae5a3dc2",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "sha256": "967a7d7597c9a7978ab130851864f90b3bad6d0ffbb06a70593277432f360da6",
+      "sourceAsset": "assets/screenshots/planck-antimatter-dominion/05.webp"
+    },
+    {
+      "id": "malaise-party",
+      "asset": "assets/covers/malaise-party.webp",
+      "label": "Le Studio des Absents · écran titre de la version 2.0.0",
+      "source": "https://malaise-party.vercel.app/",
+      "sha256": "51645ca6313451427800b34a50dbc2957115bb545d2ace765ff208e9491e9df7",
+      "capturedOn": "2026-12-15",
+      "captureMethod": "Chromium, interface du jeu v2.0.0, fichiers de production chargés depuis un cache HTTP local sans modification.",
+      "masterSha256": "d2bfa0866c54a23e9b2eeb580daa299adf689616d5da2104464cddbd5c307abc",
+      "nativeDimensions": [
+        2048,
+        1152
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/malaise-party/casting-v2.webp",
+          "label": "Le casting de la saison · quatre candidats et leurs rôles",
+          "source": "https://malaise-party.vercel.app/",
+          "sha256": "6c4e32daf810820f2556348bc8e8c0994799fbc1e42218964ee86feefd1d06ad",
+          "originalDimensions": [
+            1440,
+            900
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Chromium, interface du jeu v2.0.0, fichiers de production chargés depuis un cache HTTP local sans modification.",
+          "masterSha256": "175f9350882e5c2b2ae3c91deb796bf2f0ab354f59f4a7635bb3c0eb5dfd095b"
+        },
+        {
+          "asset": "assets/screenshots/malaise-party/regles-v2.webp",
+          "label": "Bande maîtresse 00 · les règles du Studio des Absents",
+          "source": "https://malaise-party.vercel.app/",
+          "sha256": "0de36e291276eb5befc51a867db517791ff32b9725ba549ab4cb055208dd7163",
+          "originalDimensions": [
+            1440,
+            900
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Chromium, interface du jeu v2.0.0, fichiers de production chargés depuis un cache HTTP local sans modification.",
+          "masterSha256": "611406a4446bf1fcec5548b918ad1bd376c1256aa32cca663cbc46b717d0f395"
+        },
+        {
+          "asset": "assets/screenshots/malaise-party/plateau-v2.webp",
+          "label": "Première manche · le plateau et les candidats en direct",
+          "source": "https://malaise-party.vercel.app/",
+          "sha256": "ab536eaf0068e0b78d9327cf4cd3783397018cb3bfe251bdb54455af85d6b5ae",
+          "originalDimensions": [
+            1440,
+            900
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Chromium, interface du jeu v2.0.0, fichiers de production chargés depuis un cache HTTP local sans modification.",
+          "masterSha256": "a22278f70a63a5ea36c9ea08558010c2222b942d41df3e7c1017ab7749ed0836"
+        },
+        {
+          "asset": "assets/screenshots/malaise-party/de-v2.webp",
+          "label": "La loge vide · premier lancer de la Survivante",
+          "source": "https://malaise-party.vercel.app/",
+          "sha256": "1f069f3e946f8d513636c1c35642782669d23f393bcf60006612ee7c2f344948",
+          "originalDimensions": [
+            1440,
+            900
+          ],
+          "capturedOn": "2026-12-15",
+          "captureMethod": "Chromium, interface du jeu v2.0.0, fichiers de production chargés depuis un cache HTTP local sans modification.",
+          "masterSha256": "9fc4e673c82406055a89f2236c1e013dd8a50addd9f57f64c2ae3ef229b480b0"
+        }
+      ]
+    },
+    {
+      "scenes": [
+        {
+          "asset": "assets/screenshots/voie-13-peage-de-nuit/01-v13-sas.webp",
+          "label": "Belombre · le premier fourgon s’immobilise dans le sas",
+          "type": "gameplay",
+          "source": "https://voie-13-peage-de-nuit.vercel.app/game.js",
+          "sourceSha256": "33388f3ff61cffe4327cf99bdcb51f1ac650c0edd6b39b5741779a03cc06cc6c",
+          "captureSha256": "393c9464efb6f9c26dcd0c59f31e94e1a618d05c29027a2ee7950f0716889439",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "6aa0f700334546c3780b16303e2c624ef5301e3a9468c63822c9823b8756fd37",
+          "captureMethod": "Version Vercel. Début du premier service et progression avec la boucle de simulation native jusqu’à l’arrivée du premier véhicule."
+        },
+        {
+          "asset": "assets/screenshots/voie-13-peage-de-nuit/02-v13-dossier.webp",
+          "label": "Dossier de passage · permis et ticket de transit",
+          "type": "interface",
+          "source": "https://voie-13-peage-de-nuit.vercel.app/game.js",
+          "sourceSha256": "33388f3ff61cffe4327cf99bdcb51f1ac650c0edd6b39b5741779a03cc06cc6c",
+          "captureSha256": "d4e0bd7a6a4255d6dfe04d70c1e7e75fd7bab4830b60e76620cd54bcd68b1646",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "8537a3bb684b04d6e59ac0f7b12048cb515a9ebe65d50675b85d5c361758542a",
+          "captureMethod": "Ouverture des documents du premier contrôle du service de nuit."
+        },
+        {
+          "asset": "assets/screenshots/voie-13-peage-de-nuit/03-v13-camera.webp",
+          "label": "Angle mort · la caméra arrière du poste",
+          "type": "gameplay",
+          "source": "https://voie-13-peage-de-nuit.vercel.app/game.js",
+          "sourceSha256": "33388f3ff61cffe4327cf99bdcb51f1ac650c0edd6b39b5741779a03cc06cc6c",
+          "captureSha256": "4a901746a1b20b26c1d657b777ab9fb2ed84214c9ea272ea7eeae637fb948a48",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "9c95cafa1166f57c6da5e4629b6ffd024eb723cd65427455f2ea3a44ab11b208",
+          "captureMethod": "Caméra arrière allumée après consultation des documents du fourgon."
+        },
+        {
+          "asset": "assets/screenshots/voie-13-peage-de-nuit/04-v13-preuves.webp",
+          "label": "Carnet de preuves · recouper les faits avant le verdict",
+          "type": "interface",
+          "source": "https://voie-13-peage-de-nuit.vercel.app/game.js",
+          "sourceSha256": "33388f3ff61cffe4327cf99bdcb51f1ac650c0edd6b39b5741779a03cc06cc6c",
+          "captureSha256": "8581859aa9f01430dc896322952f50dac59bbe61900897a9c3c2914584ce06fb",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "ec01c52cd909a4ff452c02293a3d4e40e29db68127277069ea2c293914161597",
+          "captureMethod": "Consultation des deux indices consignés depuis le poste de contrôle."
+        },
+        {
+          "asset": "assets/screenshots/voie-13-peage-de-nuit/05-v13-briefing.webp",
+          "label": "Service 01 · les consignes du superviseur",
+          "type": "interface",
+          "source": "https://voie-13-peage-de-nuit.vercel.app/game.js",
+          "sourceSha256": "33388f3ff61cffe4327cf99bdcb51f1ac650c0edd6b39b5741779a03cc06cc6c",
+          "captureSha256": "d852fb19f17744e39f168089566f763c4f913d8b579fa13282c339ef37c2d3fb",
+          "sourceDimensions": [
+            1440,
+            810
+          ],
+          "dimensions": [
+            1440,
+            810
+          ],
+          "sha256": "bd6e4b52e9a3fccb06cfc1a404edcc72dc9fbb2463395deca8199c88c33aaef2",
+          "captureMethod": "Briefing Les erreurs ordinaires, avant l’ouverture de la voie."
+        }
+      ],
+      "id": "voie-13-peage-de-nuit",
+      "asset": "assets/covers/voie-13-peage-de-nuit.webp",
+      "label": "Voie 13 · prise de poste sous la pluie à Belombre",
+      "source": "https://voie-13-peage-de-nuit.vercel.app/game.js",
+      "sha256": "2a789d72bb7f2cb7f960aaa6dd75cf9fc2e623ddf93c29ec271c81e7a80c7ee4",
+      "sourceSha256": "33388f3ff61cffe4327cf99bdcb51f1ac650c0edd6b39b5741779a03cc06cc6c",
+      "captureSha256": "5ed8cbfb1580c63ec48e8b7133682585bbd716cdd01bdd390fc08bf9f2c2c3ef",
+      "nativeDimensions": [
+        1440,
+        810
+      ],
+      "captureMethod": "Vue en jeu depuis la cabine au début du premier service, sur la version Vercel."
     }
   ]
 }

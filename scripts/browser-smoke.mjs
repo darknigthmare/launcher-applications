@@ -70,6 +70,22 @@ try {
  await verify(`(async()=>{const c=await caches.open(${JSON.stringify(expectedShellCache)});return !!(await c.match('/assets/app-gallery.json')) && !!(await c.match('/assets/recent-games.js'));})()`,'Updated PWA shell caches current catalogue and gallery');
  await verify("apps.length === starterApps.length && apps.length >= 158",'Complete catalogue renders');
  await verify("apps.filter(a=>a.category==='Jeux').length===apps.length-13",'Game count matches catalogue');
+ const archives = JSON.parse(await readFile(resolve(root, 'assets/app-gallery-admin.json'), 'utf8'));
+ const archivedFiles = [...archives.retired.map(item => item.asset), ...Object.values(archives.previousPresentations),
+   ...Object.values(archives.previousPreviews), ...Object.values(archives.previousScreenshots).flat()];
+ await verify(`(() => {
+   const archived = new Set(${JSON.stringify(archivedFiles)}.map(path => new URL(path,document.baseURI).href));
+   return apps.every(a => mediaTargets(a).every(t => !archived.has(t.url)));
+ })()`, "No archived image appears in any public gallery");
+ await verify("apps.filter(a=>a.category==='Jeux'&&a.link).every(a=>mediaTargets(a).length>1 || (a.mediaPendingReview && conceptTitle(a)))", "Each available game has a gallery or an explicit placeholder pending the first captures");
+ await verify("[...document.querySelectorAll('.availability-button')].every(el=>el.scrollWidth<=el.clientWidth)", "Availability counts stay inside their controls");
+ await verify("!document.getElementById('devArchives').getClientRects().length", "Archive navigation is hidden outside edit mode");
+ for (const id of ['the-interview', 'tempo-bounty-hunter']) {
+   await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
+   await verify("apps.find(a=>a.id===selectedId).releaseState==='published' || (details.querySelector('button.primary-button')?.disabled && !details.querySelector('a.primary-button'))", "Upcoming games have no unverified play link: " + id);
+ }
+ await browser.evaluate("selectApp('malaise-party')");
+ await verify("details.querySelector('a.primary-button')?.href==='https://malaise-party.vercel.app/' && details.querySelector('a.primary-button').textContent==='Jouer'", "Malaise Party opens without the obsolete SSO link");
  const linkedIds=['diva-pulse','derniere-ligne-zero-repli','fallout-marseille-mistral','parallaxe-protocole-9','massilia-cyberpunk','ragtime-rumble','imperium-march','angel-of-the-dead'];
  for(const id of linkedIds){
   await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
@@ -168,12 +184,14 @@ try {
  await verify("document.activeElement.id === 'closeViewer' && getComputedStyle(viewerImage).objectFit === 'contain' && mediaViewer.scrollWidth <= mediaViewer.clientWidth && !viewerSource.hidden && viewerSource.href === nativeCovers.get(selectedId).source", 'Mobile image viewer shows the selected native cover at its own ratio with its credited source');
  await browser.call('Input.dispatchKeyEvent', {type:'keyDown',key:'ArrowRight',windowsVirtualKeyCode:39});
  await browser.call('Input.dispatchKeyEvent', {type:'keyUp',key:'ArrowRight',windowsVirtualKeyCode:39});
- await verify("viewer.index === 1 && viewerImage.alt.includes(viewer.items[1].label) && viewerSource.hidden && !viewerSource.hasAttribute('href')", 'Arrow key changes the image, caption and source together');
+ await verify("viewer.index === 1 && viewerImage.alt.includes(viewer.items[1].label) && !viewerSource.hidden && viewerSource.href === viewer.items[1].source && viewerImage.src === viewer.items[1].url", 'Arrow key changes the image, caption and source together');
  await browser.call('Input.dispatchKeyEvent', {type:'keyDown',key:'Escape',windowsVirtualKeyCode:27});
  await browser.call('Input.dispatchKeyEvent', {type:'keyUp',key:'Escape',windowsVirtualKeyCode:27});
  await browser.waitFor("!mediaViewer.open && document.activeElement.matches('[data-enlarge-media]')");
  await verify("mediaViewById.get(selectedId) === 1", 'Escape returns focus to the detail and keeps the viewed image selected');
- await browser.evaluate("selectApp('deadline-outbreak')");
+ await browser.evaluate("selectApp('deadline-outbreak');details.querySelector('[data-enlarge-media]').click();showViewerImage(1)");
+ await verify("!viewer.items[1].source && viewerSource.hidden && !viewerSource.hasAttribute('href')", "The viewer removes the previous source when the new image has none");
+ await browser.evaluate("mediaViewer.close()");
  await browser.call('Page.navigate',{url:await browser.evaluate("ficheUrl('the-tower-descent')")});
  await browser.waitFor("nativeCoversLoaded && selectedId === 'the-tower-descent' && details.querySelector('h2')?.textContent === 'The Tower Descent'");
  await verify("mediaTargets(apps.find(a=>a.id===selectedId)).filter(t=>t.source).length >= 4", 'Permalink on mobile opens the correct game and its three sourced scenes');
@@ -221,6 +239,15 @@ try {
  })()`);
  assert.ok(documents[0]?.includes('id="appGrid"') && documents[1]?.includes('id="choices"'), 'Le lecteur et le catalogue ont des documents hors ligne distincts');
  results.push('Le cache conserve séparément le lecteur de combat et l’accueil du launcher');
+ await browser.call('Page.navigate', {url:await browser.evaluate("new URL('/dev.html',location.origin).href")});
+ await browser.waitFor("document.querySelector('.frame img')?.naturalWidth > 0");
+ await verify(`images.length === ${archivedFiles.length} && document.documentElement.scrollWidth <= innerWidth`, "Dev indexes every archived file and fits on mobile");
+ await browser.evaluate("query.value='echos de la greve'; query.dispatchEvent(new Event('input')); type.value='Couverture'; type.dispatchEvent(new Event('change')); document.querySelector('.frame').click()");
+ await browser.waitFor("viewer.open && document.querySelector('#full').naturalWidth > 0");
+ await verify("document.querySelector('#title').textContent === 'Death Stranding 2D' && document.querySelector('#original').href.includes('/archives/1.21/')", "Dev finds the old Death Stranding cover without accents and opens its original");
+ await browser.evaluate("viewer.close(); document.querySelector('#reset').click(); document.querySelector('.frame').click()");
+ await browser.call('Input.dispatchKeyEvent', {type:'keyDown',key:'ArrowRight',windowsVirtualKeyCode:39});
+ await verify("index === 1 && document.querySelector('#card').href.includes('fiche='+filtered[1].id)", "Dev updates the link to the current game on keyboard navigation");
  const report={testedAt:new Date().toISOString(),target:process.env.LAUNCHER_TEST_URL||'local static source',expectedShellCache,passed:results.length,results};
  await writeFile(resolve(root,'.reports/browser-smoke.json'),JSON.stringify(report,null,2)+'\n');
  console.log(JSON.stringify(report,null,2));

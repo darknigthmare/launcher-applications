@@ -1,0 +1,99 @@
+{
+  "id": "resonance-boss-battle",
+  "source": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+  "captureDate": "2026-12-15",
+  "captureType": "native-browser-gameplay",
+  "notGeneratedArt": true,
+  "method": "Chromium avec Playwright, ressources de la version publique servies à l’identique. Choix du personnage et de l’opération dans le jeu.",
+  "sourceFiles": {
+    "https://combine-administrator-simulator.vercel.app/assets/BossBattleScreen-BIsjbaEq.css": "9027216169730f61b3e7f2098b2950adeeb58dcb7254f05ed3a6aa26a6ab99a8",
+    "https://combine-administrator-simulator.vercel.app/assets/BossBattleScreen-CxWcH9De.js": "9dcc168ea3b5befff6b0c4fbd91adba7dba5dfc99ec2cd1b88bf5810df8f418f",
+    "https://combine-administrator-simulator.vercel.app/assets/game-data-CKy-I3Be.js": "5e94b93f864bb66775bae7eb5270cbd577a1fca00654181c6e5e31ad14aa5799",
+    "https://combine-administrator-simulator.vercel.app/assets/game-data-D5hmRb32.js": "733a6e79763e6326be584681288c2a316307534af0fabdbc86a9d9a5afc548dc",
+    "https://combine-administrator-simulator.vercel.app/assets/game-systems-3XMvv3Lk.js": "f132cfcd8eeade1783a366c66b2c3eb6110724a3c0530fef477ec9dc9b5e346a",
+    "https://combine-administrator-simulator.vercel.app/assets/game-systems-8VzuoS2u.js": "f33ed434b6e95798386b01def9cb2460ac200c6c4a7d39187f057f54d83b2690",
+    "https://combine-administrator-simulator.vercel.app/assets/game-systems-ZLV73_Su.js": "89ad85717fcedbac2ef9c82b93a45ca61dbe9ed4c6395390250207296b769b24",
+    "https://combine-administrator-simulator.vercel.app/assets/icons-vendor-c6f5Xzi2.js": "d14850f0c35f94e6d8a6dc1b1b48742604cc7f7efa61c9bf22aad94709f337a1",
+    "https://combine-administrator-simulator.vercel.app/assets/index-DPCqeFgR.css": "82686fd60619aa2a690cca5561e5e180a4034449967ee17ee06e578d46e3515f",
+    "https://combine-administrator-simulator.vercel.app/assets/index-gGjWhHB2.js": "f1363a592d828afb3488c48ca7dc34755ab40f9e3133689162fffc26f5e49517",
+    "https://combine-administrator-simulator.vercel.app/assets/react-vendor-BDNQ8433.js": "66ece5a7fc2c327e48321d2cdfef3b6c9155ae7c56cbcef29ec0ccbf5d1f36ee",
+    "https://combine-administrator-simulator.vercel.app/assets/react-vendor-C5nHJSG0.js": "16c293d5dace8bbca7fa20c88645c7850d5f11d68e424b39114957eba3d13e0e",
+    "https://combine-administrator-simulator.vercel.app/assets/rolldown-runtime-D9-fqq9M.js": "a2b9cf4b963756dc2cae1ebdd1c0e51ef5780dd5bf64a55b90e21679c2b2434f",
+    "https://combine-administrator-simulator.vercel.app/assets/stage_black_mesa_testchamber_master-CNzR2Cr5.png": "2043431d54840038b51bcc2f0f08e16fcd0907c6b7ef9e772e1d6db6f5d2982b",
+    "https://combine-administrator-simulator.vercel.app/assets/stage_city17_station_master-PwkIjSsH.png": "cf8098ad5ff20a9fde880a449b1c6d2c16bc930cb95ae7560a95ea24f69ab970",
+    "https://combine-administrator-simulator.vercel.app/favicon.png": "2b9262237fe3f792e4d4ca383b4f28f64e70a438c2b7b79b368e7e66f4791b3e",
+    "https://combine-administrator-simulator.vercel.app/index.html": "43554e110c780b2e47109f4c30b9603d2ac1b943bb6e431577bec3966c94cf7f"
+  },
+  "scenes": [
+    {
+      "asset": "assets/screenshots/resonance-boss-battle/01-selection.webp",
+      "label": "Les six combattants et les quatre opérations",
+      "source": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+      "sha256": "2ab6a6903fcca8b8f7d6f41d16ec45acadc6a143080a6e54c933eea47c24c037",
+      "originalDimensions": [
+        1366,
+        950
+      ],
+      "capturedOn": "2026-12-15",
+      "captureMethod": "Chromium avec Playwright, ressources de la version publique servies à l’identique. Choix du personnage et de l’opération dans le jeu.",
+      "masterSha256": "cc6fa8d04c4f2a20718557c20629e3093054a41299040912d5fcde406a86dbb1",
+      "sourceSha256": "43554e110c780b2e47109f4c30b9603d2ac1b943bb6e431577bec3966c94cf7f"
+    },
+    {
+      "asset": "assets/screenshots/resonance-boss-battle/02-strider.webp",
+      "label": "Gordon Freeman face au Strider de Cité 17",
+      "source": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+      "sha256": "9e7277d8b20b642068c3c64393bfdf4ed7941c64f1424bc3b0cab8f2f8cf2663",
+      "originalDimensions": [
+        1366,
+        950
+      ],
+      "capturedOn": "2026-12-15",
+      "captureMethod": "Chromium avec Playwright, ressources de la version publique servies à l’identique. Choix du personnage et de l’opération dans le jeu.",
+      "masterSha256": "a9dc90a4cc74303fbde71a62738c950376406795d137cba8d6ed0fd24b4b315f",
+      "sourceSha256": "43554e110c780b2e47109f4c30b9603d2ac1b943bb6e431577bec3966c94cf7f"
+    },
+    {
+      "asset": "assets/screenshots/resonance-boss-battle/03-dropship.webp",
+      "label": "Alyx Vance sous la nacelle du Dropship",
+      "source": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+      "sha256": "60abc2b3aac21c621808d9b6ca2f4a075dc6dd7be4f7ec3b81ed17c27874cf50",
+      "originalDimensions": [
+        1366,
+        950
+      ],
+      "capturedOn": "2026-12-15",
+      "captureMethod": "Chromium avec Playwright, ressources de la version publique servies à l’identique. Choix du personnage et de l’opération dans le jeu.",
+      "masterSha256": "31b059011dc05156c824c317141519c9c4f51f844ac9701ebf42a408a5880345",
+      "sourceSha256": "43554e110c780b2e47109f4c30b9603d2ac1b943bb6e431577bec3966c94cf7f"
+    },
+    {
+      "asset": "assets/screenshots/resonance-boss-battle/04-gunship.webp",
+      "label": "Barney Calhoun sur la route du Gunship",
+      "source": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+      "sha256": "921f79ffb004744a8b2c87d3063056e118833bbaef2108096156769c474f144e",
+      "originalDimensions": [
+        1366,
+        950
+      ],
+      "capturedOn": "2026-12-15",
+      "captureMethod": "Chromium avec Playwright, ressources de la version publique servies à l’identique. Choix du personnage et de l’opération dans le jeu.",
+      "masterSha256": "52a5ce47904f1910a0649e5f52c89c58f0993ffc903263c4577d2b4f1a5b2fa3",
+      "sourceSha256": "43554e110c780b2e47109f4c30b9603d2ac1b943bb6e431577bec3966c94cf7f"
+    },
+    {
+      "asset": "assets/screenshots/resonance-boss-battle/05-gargantua.webp",
+      "label": "Le Vortigaunt et Gargantua à Black Mesa",
+      "source": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+      "sha256": "43024cace5c435014f9ed0a781a90cc1867b9cf002fcd3fba063844fd1dad5db",
+      "originalDimensions": [
+        1366,
+        950
+      ],
+      "capturedOn": "2026-12-15",
+      "captureMethod": "Chromium avec Playwright, ressources de la version publique servies à l’identique. Choix du personnage et de l’opération dans le jeu.",
+      "masterSha256": "fe2b0f58193edd90848f47febb97c2b2fa4537d956aeeb914badb6ddfd3425e6",
+      "sourceSha256": "43554e110c780b2e47109f4c30b9603d2ac1b943bb6e431577bec3966c94cf7f"
+    }
+  ]
+}

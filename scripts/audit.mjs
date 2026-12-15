@@ -467,7 +467,9 @@ const trackedWaveIds = new Set([
   "jawa-the-duskmen",
   "mecha-overdrive",
   "spermatozoid-kart-omega",
-  "riff-rush"
+  "riff-rush",
+  "tempo-bounty-hunter",
+  "the-interview"
 ]);
 for (const id of trackedWaveIds) {
   const app = apps.find((entry) => entry?.id === id);
@@ -834,13 +836,50 @@ assert(createHash("sha256").update(await readFile(path.join(root, portableGears.
 
 const archiveDocument = JSON.parse(await readFile(path.join(root, "assets", "app-gallery-admin.json"), "utf8"));
 const archiveMap = archiveDocument.previousPresentations || {};
+const retiredGallery = new Set();
+const retiredPaths = new Set();
+const devPage = await readFile(path.join(root, "dev.html"), "utf8");
+assert(html.includes('id="devArchives" href="dev.html"') && devPage.includes("app-gallery-admin.json"),
+  "les archives sont accessibles depuis le mode édition");
+new vm.Script(devPage.match(/<script>([\s\S]*?)<\/script>/)[1], {filename: "dev.html"});
+for (const item of archiveDocument.retired) {
+  const {id, asset, label, kind, sha256} = item;
+  assert(ids.has(id) && archiveDocument.titles[id] && label && ["Illustration", "Couverture", "Aperçu", "Capture"].includes(kind),
+    "archive identifiée et légendée pour " + id);
+  assert(/^assets\/[a-zA-Z0-9_./-]+\.(png|jpe?g|webp)$/.test(asset) && !asset.includes("..") &&
+    !retiredPaths.has(asset), "chemin d’archive unique et local " + asset);
+  retiredPaths.add(asset);
+  const bytes = await readFile(path.join(root, asset));
+  assert(createHash("sha256").update(bytes).digest("hex") === sha256, "archive intacte " + asset);
+  const entry = galleryMap[id];
+  const native = covers.find(c => c.id === id);
+  assert(!entry.images.includes(asset) && native?.asset !== asset && !(native?.scenes || []).some(s => s.asset === asset),
+    "visuel retiré des galeries courantes " + asset);
+  if (asset.startsWith("assets/screenshots/")) {
+    assert(asset.startsWith("assets/screenshots/" + id + "/"), "capture archivée sous la fiche d’origine " + id);
+    retiredGallery.add(asset);
+  }
+  if (kind === "Aperçu") assert(entry.hidePreview && apps.find(app => app.id === id).image === asset,
+    "ancien aperçu masqué sur la fiche " + id);
+}
+
 const fidelityMatrix = JSON.parse(await readFile(path.join(root, "docs", "MEDIA_FIDELITY_MATRIX_2026-11-01.json"), "utf8"));
 assert(fidelityMatrix.summary?.entries === apps.length, "matrice de fidélité renseignée pour toutes les fiches");
 const fidelityItems = new Map((fidelityMatrix.entries || []).map((item) => [item.id, item]));
 assert(fidelityItems.size === apps.length, "une seule fiche de revue média par application");
 assert(fidelityMatrix.summary?.p0 === fidelityMatrix.entries.filter(item => item.priority === "P0").length,
   "le total prioritaire compte toutes les fiches P0");
-assert(fidelityItems.get("malaise-party")?.accessPolicy === "vercel-sso", "Malaise Party est identifié comme protégé par Vercel SSO");
+const coverage = JSON.parse(await readFile(path.join(root, "docs/link-proof/catalogue-coverage-2026-12-15.json"), "utf8"));
+const malaise = apps.find(app => app.id === "malaise-party");
+assert(!malaise.accessPolicy && !fidelityItems.get(malaise.id).accessPolicy &&
+  malaise.link === coverage.malaiseParty.publicHttp.finalUrl && coverage.malaiseParty.entryModule.status === 200,
+  "Malaise Party utilise sa production publique vérifiée");
+for (const addition of coverage.additions) {
+  const app = apps.find(item => item.id === addition.id);
+  assert(app && addition.source.startsWith(app.sourceRepository + "/blob/") &&
+    (app.releaseState === "published" || (!app.link && app.mediaPendingReview)),
+    "nouvelle fiche reliée à sa source et sans faux lancement pour " + addition.id);
+}
 const verifiedGalleries = [...fidelityItems.values()].filter((item) => item.screenshotCaptureProof);
 const verifiedHistoricGalleries = verifiedGalleries.filter((item) => !recoveredApps.some((app) => app.id === item.id));
 const verifiedScreenshots = verifiedGalleries.reduce((sum, item) => sum + item.screenshotCount, 0);
@@ -1042,7 +1081,12 @@ for (const app of apps) {
   const gallery = Array.isArray(entry) ? entry : entry?.images;
   assert(!entry?.previousPresentation, `le catalogue public ne dévoile pas les archives pour ${app.id}`);
   const previousPresentation = String(archiveMap[app.id] || "").replaceAll("\\", "/");
-  assert(Array.isArray(gallery) && (app.mediaPendingReview ? gallery.length === 0 : gallery.length >= 5),
+  const archived = [...retiredGallery].filter(asset => asset.startsWith("assets/screenshots/" + app.id + "/"));
+  const supplemental = covers.find(c => c.id === app.id)?.scenes || [];
+  assert(archived.length === (fidelityItems.get(app.id)?.archivedGalleryCount || 0),
+    "inventaire des vues retirées de " + app.id);
+  assert(Array.isArray(gallery) && (app.mediaPendingReview ? gallery.length === 0 :
+    gallery.length + archived.length >= 5 && gallery.length + supplemental.length > 0),
     `galerie conforme au statut de preuve pour ${app.id}`);
 
   if (appsWithoutPreviousPresentation.has(app.id)) {
@@ -1504,12 +1548,17 @@ assert(images.size === establishedApps.length + recoveredWithNativeMedia.length,
   "aperçus historiques plus vraies captures natives de jeux retrouvés");
 assert(presentations.size === establishedApps.length + recoveredWithNativeMedia.length,
   "présentations historiques plus titres de jeu source-native");
-assert(galleryPaths.size === 700 + recoveredWithNativeMedia.length * 5,
+assert(new Set([...galleryPaths, ...retiredGallery]).size === 700 + recoveredWithNativeMedia.length * 5,
   "700 captures historiques plus cinq images vérifiées par nouveau jeu illustré");
 assert(
   Object.keys(galleryMap).filter((id) => id !== "notes").length === apps.length,
   "une galerie exactement par application"
 );
+assert(retiredGallery.size === fidelityMatrix.summary.archivedGalleryCount &&
+  galleryPaths.size + covers.reduce((sum, item) => sum + (item.scenes || []).length, 0) === fidelityMatrix.summary.visibleGalleryCount,
+  "les totaux séparent les captures archivées des vues encore affichées");
+assert(new Set([...retiredPaths, ...previousPresentationPaths, ...previousScreenshots, ...previousPreviews]).size ===
+  fidelityMatrix.summary.devArchiveCount, "le total des archives Dev correspond aux fichiers distincts");
 assert(html.includes('fetch("assets/app-gallery-admin.json"'), "le manifeste historique est demandé séparément");
 assert(html.includes("if (!adminMode) return;"), "les archives ne sont chargées qu'en mode édition");
 assert(html.includes("adminMode && app.previousPresentation"), "la galerie publique masque les anciennes illustrations");
@@ -1567,7 +1616,7 @@ for (const game of upcomingConfig?.games || []) {
 }
 assert(
   configuredUpcomingIds.size === trackedWaveIds.size && [...trackedWaveIds].every((id) => configuredUpcomingIds.has(id)),
-  "la configuration upcoming couvre exactement les six jeux suivis"
+  "la configuration upcoming couvre exactement les huit jeux suivis"
 );
 assert(await exists("scripts/sync-upcoming-games.mjs"), "le script de synchronisation upcoming existe");
 assert(await exists(".github/workflows/sync-upcoming-games.yml"), "le workflow de synchronisation upcoming existe");
@@ -1615,8 +1664,8 @@ for (const asset of appShell) {
 assert(appShell.includes("/assets/openai-art-manifest.json"), "le manifeste OpenAI fait partie du shell hors ligne");
 assert(appShell.includes("/assets/illustration-manifest.json"), "la revue des nouvelles illustrations fait partie du shell hors ligne");
 assert(appShellBytes <= 5 * 1024 * 1024, "le préchargement APP_SHELL reste inférieur à 5 Mo");
-assert(serviceWorker.includes('const CACHE_NAME = "launcher-shell-v38"'), "le cache applicatif v1.21 utilise launcher-shell-v38");
-assert(serviceWorker.includes('const RUNTIME_CACHE = "launcher-media-runtime-v6"'), "le cache média renouvelé utilise launcher-media-runtime-v6");
+assert(serviceWorker.includes('const CACHE_NAME = "launcher-shell-v39"'), "le cache applicatif v1.22 utilise launcher-shell-v39");
+assert(serviceWorker.includes('const RUNTIME_CACHE = "launcher-media-runtime-v7"'), "le cache média renouvelé utilise launcher-media-runtime-v7");
 assert(serviceWorker.includes("const MAX_RUNTIME_ENTRIES = 120"), "le cache média différé est borné");
 const mediaRuleMatch = serviceWorker.match(/if\s*\((\/(?:\\.|[^/\n])+\/[a-z]*)\.test\(url\.pathname\)\)/);
 let mediaRule = null;
@@ -1636,7 +1685,7 @@ assert(serviceWorker.includes("!response.redirected"), "les redirections ne sont
 assert(serviceWorker.includes('response.type === "basic"'), "seules les réponses same-origin sont mises en cache");
 assert(serviceWorker.includes('isCacheableResponse(response, "text/html")'), "le fallback de navigation reste un document HTML");
 assert(serviceWorker.match(/event\.waitUntil\(updatePromise\)/g)?.length === 2, "les écritures différées prolongent les événements fetch");
-const mediaFiles = [...previewFiles, ...presentationFiles, ...previousPresentationPaths, ...galleryPaths];
+const mediaFiles = [...previewFiles, ...presentationFiles, ...previousPresentationPaths, ...galleryPaths, ...retiredGallery];
 assert(mediaFiles.length === 1092 + recoveredWithNativeMedia.length * 7,
   "les 1 092 médias historiques restent intacts, avec sept vrais médias par jeu retrouvé illustré");
 assert(new Set(mediaFiles).size === mediaFiles.length, "le compte total des médias ne contient aucun doublon");

@@ -1,0 +1,118 @@
+{
+  "id": "sg2d-expedition",
+  "version": "2.2.0",
+  "source": "https://sg2d.vercel.app/",
+  "captureDate": "2026-12-15",
+  "captureType": "native-public-package-gameplay",
+  "notGeneratedArt": true,
+  "sourceFiles": {
+    "https://sg2d.vercel.app/index.html": "33e52d443f0836f40eecedf1d71c3bcaba4a1853809218f10cc907f2618445d9",
+    "https://sg2d.vercel.app/index.js": "68586d6daafc93c6e697b3fb258976874aa7459b8931165ebb1dc3c9614cc42c",
+    "https://sg2d.vercel.app/index.pck": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+    "https://sg2d.vercel.app/index.wasm": "35116f68540ac41acf7d71ea457added91b5e960a9cca3e2acc72918eaf01277"
+  },
+  "cover": {
+    "asset": "assets/covers/sg2d-expedition.webp",
+    "label": "SG2D: Legacy Command · écran titre de la version 2.2.0",
+    "source": "https://sg2d.vercel.app/",
+    "sha256": "4a427a3646f5bccb2451737f22539e1852a32ee1fda5464244abca6a4cbad4a5",
+    "originalDimensions": [
+      1280,
+      720
+    ],
+    "capturedOn": "2026-12-15",
+    "captureMethod": "Chromium avec Playwright, export Web public de SG2D: Legacy Command 2.2.0 exécuté localement, sans modification du jeu.",
+    "masterSha256": "aebe4bdca07126354036f51f6202f26ea748c09e766bb47e83f9766164b25fb9",
+    "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+    "sourcePackage": "https://sg2d.vercel.app/index.pck",
+    "captureVersion": "2.2.0",
+    "id": "sg2d-expedition",
+    "type": "native-title-screen",
+    "nativeDimensions": [
+      1280,
+      720
+    ]
+  },
+  "scenes": [
+    {
+      "asset": "assets/screenshots/sg2d-expedition/01-base.webp",
+      "label": "Base d’opérations · première visite des installations",
+      "source": "https://sg2d.vercel.app/",
+      "sha256": "c99496db3c7fe2c6ca9b4214cfa3a63721c06dcb60421de9f8ad03d8c12a95e4",
+      "originalDimensions": [
+        1280,
+        720
+      ],
+      "capturedOn": "2026-12-15",
+      "captureMethod": "Chromium avec Playwright, export Web public de SG2D: Legacy Command 2.2.0 exécuté localement, sans modification du jeu.",
+      "masterSha256": "56a4f120906108bb51657f2188b8a377b435fc2beac21250c9bb7c4ce6e433f6",
+      "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+      "sourcePackage": "https://sg2d.vercel.app/index.pck",
+      "captureVersion": "2.2.0"
+    },
+    {
+      "asset": "assets/screenshots/sg2d-expedition/02-ira.webp",
+      "label": "Ira et les réserves de matériel pour le terrain",
+      "source": "https://sg2d.vercel.app/",
+      "sha256": "0476ebb1c401d5ff09582b32762c5c906939f4b7a7ece67f0b7b984d666e058f",
+      "originalDimensions": [
+        1280,
+        720
+      ],
+      "capturedOn": "2026-12-15",
+      "captureMethod": "Godot 4.7.2, lecture directe du paquet Web public de SG2D: Legacy Command 2.2.0 sans modification du jeu.",
+      "masterSha256": "ba88b4048bf8a5a355cf8257c2dbd4bacc3114687d5d760d96f1f028eee04c41",
+      "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+      "sourcePackage": "https://sg2d.vercel.app/index.pck",
+      "captureVersion": "2.2.0"
+    },
+    {
+      "asset": "assets/screenshots/sg2d-expedition/03-archive.webp",
+      "label": "Archive silencieuse · choix de l’équipe, de la doctrine et du soutien",
+      "source": "https://sg2d.vercel.app/",
+      "sha256": "dc26f64ad89e79b35bf4b29523fe0e941413d2cbd1a61147942a826d6274f76a",
+      "originalDimensions": [
+        1280,
+        720
+      ],
+      "capturedOn": "2026-12-15",
+      "captureMethod": "Godot 4.7.2, lecture directe du paquet Web public de SG2D: Legacy Command 2.2.0 sans modification du jeu.",
+      "masterSha256": "fd3f56f5c14afd7a9f377e0b952100b43de902bd9a5d6ee22780248f8828fd86",
+      "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+      "sourcePackage": "https://sg2d.vercel.app/index.pck",
+      "captureVersion": "2.2.0"
+    },
+    {
+      "asset": "assets/screenshots/sg2d-expedition/04-vortex.webp",
+      "label": "Archive silencieuse · le passage vers l’autre monde est ouvert",
+      "source": "https://sg2d.vercel.app/",
+      "sha256": "f6b26a3fb9a37c48eff1e8ad15d0dde87d963dba8a17db6a8cc10951a9679bed",
+      "originalDimensions": [
+        1280,
+        720
+      ],
+      "capturedOn": "2026-12-15",
+      "captureMethod": "Godot 4.7.2, lecture directe du paquet Web public de SG2D: Legacy Command 2.2.0 sans modification du jeu.",
+      "masterSha256": "ee67a3e66e71ab899e6e7699a3569b20fd3bf434091a9742e9380d298b73a274",
+      "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+      "sourcePackage": "https://sg2d.vercel.app/index.pck",
+      "captureVersion": "2.2.0"
+    },
+    {
+      "asset": "assets/screenshots/sg2d-expedition/05-ruines.webp",
+      "label": "Archive silencieuse · les ruines de l’autre côté du vortex",
+      "source": "https://sg2d.vercel.app/",
+      "sha256": "d1984d30e8ccb1e3467a3bc19180f4fbd9700e55bd71a1f17682284b43d551b5",
+      "originalDimensions": [
+        1280,
+        720
+      ],
+      "capturedOn": "2026-12-15",
+      "captureMethod": "Godot 4.7.2, lecture directe du paquet Web public de SG2D: Legacy Command 2.2.0 sans modification du jeu.",
+      "masterSha256": "77ecb4eb3ef7948fcaf7fe0398e8c462c31e105ab313edd78708cc0eae7c62b2",
+      "sourceSha256": "e475cd4b0f6a3096a59d32edc55488d250fa9d79c45bd520c9f75969de972101",
+      "sourcePackage": "https://sg2d.vercel.app/index.pck",
+      "captureVersion": "2.2.0"
+    }
+  ]
+}

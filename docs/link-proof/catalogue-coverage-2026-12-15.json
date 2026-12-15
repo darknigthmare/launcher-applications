@@ -1,0 +1,1529 @@
+{
+  "checkedAt": "2026-12-15T08:44:03.125695+00:00",
+  "scope": "Contrôle des 177 fiches avant révision. Les contrôles HTTP attestent l’accès aux pages et les signatures des fichiers. Ils ne valident pas chaque mode de jeu.",
+  "inventory": {
+    "repositoriesOwned": 183,
+    "vercelProjectsDistinct": 178,
+    "catalogueCards": 177,
+    "games": 164,
+    "webLinks": 171,
+    "publicWebResponses": 170,
+    "restrictedWebResponses": 1,
+    "primaryFiles": 5,
+    "secondaryLinks": 5,
+    "upcomingWithoutLink": 1
+  },
+  "additions": [
+    {
+      "id": "tempo-bounty-hunter",
+      "name": "TempoBountyHunter",
+      "source": "https://github.com/darknigthmare/TempoBountyHunter/blob/348e99a345396500b6f9bb3f944dd784c83299d5/README.md",
+      "state": "upcoming",
+      "evidence": "La conception du 13 décembre 2026 décrit le jeu NoName. Aucune version jouable vérifiée."
+    },
+    {
+      "id": "the-interview",
+      "name": "The Interview",
+      "source": "https://github.com/darknigthmare/TheInterview/blob/ad861d1d00ec1261404c22c322a2b053bda41728/docs/BIBLE_JEU.md",
+      "state": "upcoming",
+      "evidence": "La bible du 13 décembre 2026 distingue les intentions de conception des fichiers de la branche historique. Aucune version jouable vérifiée."
+    }
+  ],
+  "malaiseParty": {
+    "previousUrl": "https://malaise-party-darknigthmares-projects.vercel.app",
+    "previousDestination": "https://vercel.com/login",
+    "project": "malaise-party",
+    "deployment": "dpl_48yQT8j13Skf8TbjASTMYvNgpCRF",
+    "target": "production",
+    "readyState": "READY",
+    "publicHttp": {
+      "url": "https://malaise-party.vercel.app/",
+      "status": 200,
+      "finalUrl": "https://malaise-party.vercel.app/",
+      "sha256": "fbf1b3c8839c1eb9551ddad7b4f4b0a554f68f9c3beb26fef6272eb35f8ad6cc",
+      "bytes": 1544,
+      "title": "MALAISE PARTY — Le Studio des Absents"
+    },
+    "entryModule": {
+      "url": "https://malaise-party.vercel.app/src/main.js",
+      "status": 200,
+      "finalUrl": "https://malaise-party.vercel.app/src/main.js",
+      "sha256": "fee64d4c09467e3f69fec5ce8acdcd724f84734a549a3dd1b0b2f5339bccf8e3",
+      "bytes": 25120,
+      "title": null
+    }
+  },
+  "webBefore": [
+    {
+      "id": "adhd-rpg",
+      "url": "https://adhd-rpg.vercel.app",
+      "name": "NeuroQuest",
+      "status": 200,
+      "final": "https://adhd-rpg.vercel.app",
+      "title": "NeuroQuest - Organiser sa journée comme une aventure"
+    },
+    {
+      "id": "multiverse-breach",
+      "url": "https://multiverse-breach.vercel.app",
+      "name": "Brèche Multiverselle",
+      "status": 200,
+      "final": "https://multiverse-breach.vercel.app",
+      "title": "Multiverse Breach - Retro Smash Crossover"
+    },
+    {
+      "id": "cainos",
+      "url": "https://cainos.vercel.app",
+      "name": "C&A Mainframe Terminal",
+      "status": 200,
+      "final": "https://cainos.vercel.app",
+      "title": "C&A Mainframe Console - OS v0.98"
+    },
+    {
+      "id": "la-petite-fiole",
+      "url": "https://la-petite-fiole.vercel.app",
+      "name": "La Petite Fiole",
+      "status": 200,
+      "final": "https://la-petite-fiole.vercel.app",
+      "title": "La Petite Fiole"
+    },
+    {
+      "id": "manga-finder",
+      "url": "https://manga-finder-orcin.vercel.app",
+      "name": "MangaFinder",
+      "status": 200,
+      "final": "https://manga-finder-orcin.vercel.app",
+      "title": "MangaFinder // Recherche & Lecture de Manga par Contexte"
+    },
+    {
+      "id": "media-gatherer",
+      "url": "https://media-gatherer.vercel.app",
+      "name": "MediaGatherer",
+      "status": 200,
+      "final": "https://media-gatherer.vercel.app",
+      "title": "MediaGatherer - Recherche de médias publics"
+    },
+    {
+      "id": "budgetia",
+      "url": "https://budgetia.vercel.app",
+      "name": "Budgetia",
+      "status": 200,
+      "final": "https://budgetia.vercel.app",
+      "title": "Budgetia - Gestion de Dépenses & Objectifs d'Épargne"
+    },
+    {
+      "id": "can-i-eat-it",
+      "url": "https://can-i-eat-it-five.vercel.app",
+      "name": "Can I Eat It",
+      "status": 200,
+      "final": "https://can-i-eat-it-five.vercel.app",
+      "title": "Can I Eat It"
+    },
+    {
+      "id": "xenomorph-tamagotchi",
+      "url": "https://xenomorph-tamagotchi.vercel.app",
+      "name": "MU/TH/UR 6000",
+      "status": 200,
+      "final": "https://xenomorph-tamagotchi.vercel.app",
+      "title": "MU/TH/UR 6000 - Weyland-Yutani Special Projects Terminal"
+    },
+    {
+      "id": "shadow-codec-ops",
+      "url": "https://shadow-codec-ops.vercel.app",
+      "name": "Shadow Codec Ops",
+      "status": 200,
+      "final": "https://shadow-codec-ops.vercel.app",
+      "title": "Shadow Codec Ops"
+    },
+    {
+      "id": "jigsaw-mastermind",
+      "url": "https://jigsaw-mastermind.vercel.app",
+      "name": "Jigsaw Mastermind",
+      "status": 200,
+      "final": "https://jigsaw-mastermind.vercel.app",
+      "title": "modest-goodall"
+    },
+    {
+      "id": "apertire-enrichment-os",
+      "url": "https://apertire-enrichment-os.vercel.app",
+      "name": "Aperture Enrichment OS",
+      "status": 200,
+      "final": "https://apertire-enrichment-os.vercel.app",
+      "title": "APERTURE ENRICHMENT OPERATING SYSTEM"
+    },
+    {
+      "id": "umbrella-hive-manager",
+      "url": "https://umbrella-hive-manager.vercel.app",
+      "name": "Red Queen Hive OS",
+      "status": 200,
+      "final": "https://umbrella-hive-manager.vercel.app",
+      "title": "UMBRELLA CORP. - Red Queen Hive OS"
+    },
+    {
+      "id": "hellbound-hotel-manager",
+      "url": "https://hellbound-hotel-manager.vercel.app",
+      "name": "Hellbound Hotel Manager",
+      "status": 200,
+      "final": "https://hellbound-hotel-manager.vercel.app",
+      "title": "Hellbound Hotel Manager - Local Safehouse Operations"
+    },
+    {
+      "id": "combine-administrator-simulator",
+      "url": "https://combine-administrator-simulator.vercel.app",
+      "name": "Combine Administrator Simulator",
+      "status": 200,
+      "final": "https://combine-administrator-simulator.vercel.app",
+      "title": "Combine Administrator Simulator"
+    },
+    {
+      "id": "sg2d-expedition",
+      "url": "https://sg2d.vercel.app",
+      "name": "SG2D Expedition",
+      "status": 200,
+      "final": "https://sg2d.vercel.app",
+      "title": "SG2D: Legacy Command"
+    },
+    {
+      "id": "spinframe",
+      "url": "https://spinframe-three.vercel.app",
+      "name": "SpinFrame",
+      "status": 200,
+      "final": "https://spinframe-three.vercel.app",
+      "title": "SpinFrame 1.0 — dessine, tourne, anime"
+    },
+    {
+      "id": "vortex-command",
+      "url": "https://vortex-command.vercel.app",
+      "name": "Vortex Command",
+      "status": 200,
+      "final": "https://vortex-command.vercel.app",
+      "title": "Vortex Command — Protocole Léviathan"
+    },
+    {
+      "id": "ragtime-rumble",
+      "url": "https://ragtime-rumble.vercel.app/",
+      "name": "Ragtime Rumble — Édition originale",
+      "status": 200,
+      "final": "https://ragtime-rumble.vercel.app/",
+      "title": "Ragtime Rumble — Boss Rush Rythmique"
+    },
+    {
+      "id": "fossil-frontier",
+      "url": "https://fossil-frontier.vercel.app",
+      "name": "Fossil Frontier",
+      "status": 200,
+      "final": "https://fossil-frontier.vercel.app",
+      "title": "Fossil Frontier 3.0 — Expéditions paléontologiques"
+    },
+    {
+      "id": "kaiju-rupture",
+      "url": "https://kaiju-rupture.vercel.app",
+      "name": "KAIJU // RUPTURE",
+      "status": 200,
+      "final": "https://kaiju-rupture.vercel.app/KAIJU-RUPTURE-standalone.html",
+      "title": "KAIJU // RUPTURE"
+    },
+    {
+      "id": "jurassic-arsenal",
+      "url": "https://jurassic-arsenal.vercel.app",
+      "name": "Jurassic Arsenal",
+      "status": 200,
+      "final": "https://jurassic-arsenal.vercel.app",
+      "title": "Jurassic Arsenal — Protocole Extinction"
+    },
+    {
+      "id": "genomescan-bioarena",
+      "url": "https://genescan-bioarena.vercel.app",
+      "name": "GenomeScan: BioArena",
+      "status": 200,
+      "final": "https://genescan-bioarena.vercel.app",
+      "title": "GenomeScan: BioArena"
+    },
+    {
+      "id": "triarche-ciel-rouge",
+      "url": "https://triarche-ciel-rouge.vercel.app",
+      "name": "TRIARCHE : Ciel Rouge",
+      "status": 200,
+      "final": "https://triarche-ciel-rouge.vercel.app",
+      "title": "TRIARCHE : Ciel Rouge — Édition 2.20"
+    },
+    {
+      "id": "hive-ascension",
+      "url": "https://hive-ascension.vercel.app",
+      "name": "Hive Ascension",
+      "status": 200,
+      "final": "https://hive-ascension.vercel.app",
+      "title": "Hive Ascension — Cycle persistant"
+    },
+    {
+      "id": "snail-dette-immortelle",
+      "url": "https://snail-la-dette-immortelle.vercel.app",
+      "name": "S.N.A.I.L. - La Dette Immortelle",
+      "status": 200,
+      "final": "https://snail-la-dette-immortelle.vercel.app",
+      "title": "S.N.A.I.L. — La Dette Immortelle"
+    },
+    {
+      "id": "chroma-forge",
+      "url": "https://chroma-forge-chi.vercel.app",
+      "name": "Chroma Forge",
+      "status": 200,
+      "final": "https://chroma-forge-chi.vercel.app",
+      "title": "Chroma Forge — Atelier de couleurs"
+    },
+    {
+      "id": "yautja-la-longue-chasse",
+      "url": "https://yautja-la-longue-chasse.vercel.app",
+      "name": "Yautja : La Longue Chasse",
+      "status": 200,
+      "final": "https://yautja-la-longue-chasse.vercel.app",
+      "title": "Yautja : La Longue Chasse · v1.6.1"
+    },
+    {
+      "id": "yomi-no-kage",
+      "url": "https://fait-un-jeux-pixel-qui-alterne.vercel.app",
+      "name": "Yomi no Kage - L'Ombre du Shogun",
+      "status": 200,
+      "final": "https://fait-un-jeux-pixel-qui-alterne.vercel.app",
+      "title": "Yomi no Kage — L'Ombre du Shogun"
+    },
+    {
+      "id": "iron-tempest",
+      "url": "https://iron-tempest.vercel.app",
+      "name": "Iron Tempest",
+      "status": 200,
+      "final": "https://iron-tempest.vercel.app",
+      "title": "Iron Tempest — Chasse aux Titans"
+    },
+    {
+      "id": "xion-operator-node",
+      "url": "https://xion-operator-node.vercel.app",
+      "name": "XION // Operator Node",
+      "status": 200,
+      "final": "https://xion-operator-node.vercel.app",
+      "title": "XION // Operator Node"
+    },
+    {
+      "id": "another-day-z",
+      "url": "https://another-day-z.vercel.app",
+      "name": "AnotherDay'Z",
+      "status": 200,
+      "final": "https://another-day-z.vercel.app",
+      "title": "AnotherDay'Z"
+    },
+    {
+      "id": "hive-ascension-cycle",
+      "url": "https://eager-curie.vercel.app",
+      "name": "HIVE ASCENSION : Cycle Évolutif",
+      "status": 200,
+      "final": "https://eager-curie.vercel.app",
+      "title": "HIVE ASCENSION — Campagne de la Ruche"
+    },
+    {
+      "id": "miyabi-rhythm",
+      "url": "https://miyabi-rhythm.vercel.app",
+      "name": "Miyabi Rhythm",
+      "status": 200,
+      "final": "https://miyabi-rhythm.vercel.app",
+      "title": "Miyabi Rhythm | 雅リズム - Traditional Japanese Rhythm Game"
+    },
+    {
+      "id": "kc-holographics",
+      "url": "https://yugioh-25d-holograms.vercel.app",
+      "name": "Yu-Gi-Oh! 2.5D Duel Simulator",
+      "status": 200,
+      "final": "https://yugioh-25d-holograms.vercel.app",
+      "title": "Yu-Gi-Oh! 2.5D Hologram Duel Simulator"
+    },
+    {
+      "id": "catrpg-neuf-royaumes",
+      "url": "https://catrpg-neuf-royaumes.vercel.app",
+      "name": "CatRPG — Les Neuf Royaumes",
+      "status": 200,
+      "final": "https://catrpg-neuf-royaumes.vercel.app",
+      "title": "CatRPG — Les Neuf Royaumes"
+    },
+    {
+      "id": "cells-at-work-immune-alert",
+      "url": "https://cells-at-work-immune-alert.vercel.app",
+      "name": "Cellules au travail — Alerte Immunitaire",
+      "status": 200,
+      "final": "https://cells-at-work-immune-alert.vercel.app",
+      "title": "Cellules au travail — Alerte Immunitaire"
+    },
+    {
+      "id": "port-de-pluie-baie-vivante",
+      "url": "https://port-de-pluie-baie-vivante.vercel.app",
+      "name": "Port de Pluie — La Baie vivante",
+      "status": 200,
+      "final": "https://port-de-pluie-baie-vivante.vercel.app",
+      "title": "Port de Pluie — La Baie vivante"
+    },
+    {
+      "id": "octo-arsenal",
+      "url": "https://octo-arsenal.vercel.app",
+      "name": "OCTO//ARSENAL",
+      "status": 200,
+      "final": "https://octo-arsenal.vercel.app",
+      "title": "OCTO//ARSENAL"
+    },
+    {
+      "id": "breach-blitz-spinoff",
+      "url": "https://breach-blitz-spinoff.vercel.app",
+      "name": "BREACH BLITZ",
+      "status": 200,
+      "final": "https://breach-blitz-spinoff.vercel.app",
+      "title": "Breach Blitz — Multiverse Breach Spin-off"
+    },
+    {
+      "id": "echelle-cosmique-evolution-totale",
+      "url": "https://echelle-cosmique-evolution-totale.vercel.app",
+      "name": "Échelle Cosmique — Évolution Totale",
+      "status": 200,
+      "final": "https://echelle-cosmique-evolution-totale.vercel.app",
+      "title": "Échelle Cosmique — Évolution Totale"
+    },
+    {
+      "id": "hellsync-choirbreach",
+      "url": "https://hellsync-choirbreach.vercel.app",
+      "name": "HELLSYNC: CHOIRBREACH",
+      "status": 200,
+      "final": "https://hellsync-choirbreach.vercel.app",
+      "title": "HELLSYNC: CHOIRBREACH"
+    },
+    {
+      "id": "yautja-hive-warriors",
+      "url": "https://yautja-hive-warriors.vercel.app",
+      "name": "PREDATOR: HIVE WARRIORS",
+      "status": 200,
+      "final": "https://yautja-hive-warriors.vercel.app",
+      "title": "HIVE WARRIORS — La chasse commence"
+    },
+    {
+      "id": "yautja-apex-hunt",
+      "url": "https://yautja-apex-hunt.vercel.app",
+      "name": "Yautja: Apex Hunt",
+      "status": 200,
+      "final": "https://yautja-apex-hunt.vercel.app",
+      "title": "Yautja: Apex Hunt — Chasse 3D fan-made"
+    },
+    {
+      "id": "valkyrie-sweeper-dark-siege",
+      "url": "https://infernal-city-five.vercel.app",
+      "name": "Valkyrie Sweeper: Dark Siege",
+      "status": 200,
+      "final": "https://infernal-city-five.vercel.app",
+      "title": "Infernal City: Valkyrie Sweeper"
+    },
+    {
+      "id": "dead-ground",
+      "url": "https://dead-ground.vercel.app",
+      "name": "Dead Ground: Satellite Survival",
+      "status": 200,
+      "final": "https://dead-ground.vercel.app",
+      "title": "Dead Ground: Satellite Survival"
+    },
+    {
+      "id": "aziz-la-lumiere-dort",
+      "url": "https://aziz-la-lumiere-dort.vercel.app",
+      "name": "AZIZ — LA LUMIÈRE DORT",
+      "status": 200,
+      "final": "https://aziz-la-lumiere-dort.vercel.app",
+      "title": "AZIZ — LA LUMIÈRE DORT v1.2.0"
+    },
+    {
+      "id": "scp-foundation-site-director",
+      "url": "https://scp-foundation-site-director.vercel.app",
+      "name": "SCP Foundation: Site Director — Deep Protocol",
+      "status": 200,
+      "final": "https://scp-foundation-site-director.vercel.app",
+      "title": "SCP Foundation: Site Director"
+    },
+    {
+      "id": "soma-massilia",
+      "url": "https://soma-massilia.vercel.app",
+      "name": "SOMA//MASSILIA — La Chair sous Licence",
+      "status": 200,
+      "final": "https://soma-massilia.vercel.app",
+      "title": "SOMA//MASSILIA — La Chair sous Licence"
+    },
+    {
+      "id": "avp-hunt-hive-tcg",
+      "url": "https://avp-hunt-hive-tcg.vercel.app",
+      "name": "AVP: HUNT // HIVE TCG",
+      "status": 200,
+      "final": "https://avp-hunt-hive-tcg.vercel.app",
+      "title": "AVP: HUNT // HIVE TCG"
+    },
+    {
+      "id": "echobound",
+      "url": "https://echobound.vercel.app",
+      "name": "ECHObound — Édition Codex Professionnelle",
+      "status": 200,
+      "final": "https://echobound.vercel.app",
+      "title": "ECHObound — La Cité des Échos"
+    },
+    {
+      "id": "deadwall-last-enclosure",
+      "url": "https://deadwall-last-enclosure.vercel.app",
+      "name": "DEADWALL — La Dernière Enceinte",
+      "status": 200,
+      "final": "https://deadwall-last-enclosure.vercel.app",
+      "title": "DEADWALL — La Dernière Enceinte"
+    },
+    {
+      "id": "echo-rift",
+      "url": "https://echo-rift-opal.vercel.app",
+      "name": "ECHO RIFT",
+      "status": 200,
+      "final": "https://echo-rift-opal.vercel.app",
+      "title": "ECHO RIFT — Blind test vidéoludique"
+    },
+    {
+      "id": "ombre-geek",
+      "url": "https://ombre-geek.vercel.app",
+      "name": "OMBRE//GEEK",
+      "status": 200,
+      "final": "https://ombre-geek.vercel.app",
+      "title": "OMBRE//GEEK — Blind Test de Silhouettes"
+    },
+    {
+      "id": "son-of-a-legacy-forge",
+      "url": "https://son-of-a-legacy-forge.vercel.app",
+      "name": "SON OF A…! — Legacy Forge",
+      "status": 200,
+      "final": "https://son-of-a-legacy-forge.vercel.app",
+      "title": "SON OF A…! — Legacy Forge"
+    },
+    {
+      "id": "veilbound-les-visages-du-monde-brise",
+      "url": "https://veilbound-les-visages-du-monde-bris.vercel.app",
+      "name": "VEILBOUND — Les Visages du Monde Brisé",
+      "status": 200,
+      "final": "https://veilbound-les-visages-du-monde-bris.vercel.app",
+      "title": "VEILBOUND — Les Visages du Monde Brisé"
+    },
+    {
+      "id": "jingle-duel",
+      "url": "https://jingle-duel.vercel.app",
+      "name": "Jingle Duel",
+      "status": 200,
+      "final": "https://jingle-duel.vercel.app",
+      "title": "Jingle Duel"
+    },
+    {
+      "id": "black-case-inventory-protocol",
+      "url": "https://black-case-inventory-protocol.vercel.app",
+      "name": "BLACK CASE — Inventory Protocol",
+      "status": 200,
+      "final": "https://black-case-inventory-protocol.vercel.app",
+      "title": "BLACK CASE — Inventory Protocol"
+    },
+    {
+      "id": "vitrineverse",
+      "url": "https://vitrineverse.vercel.app",
+      "name": "VITRINE//VERSE",
+      "status": 200,
+      "final": "https://vitrineverse.vercel.app",
+      "title": "VITRINE//VERSE — Vitrine geek 2D"
+    },
+    {
+      "id": "pip-le-tresor-des-huit-pattes",
+      "url": "https://pip-le-tresor-des-huit-pattes.vercel.app",
+      "name": "PIP : Le Trésor des Huit Pattes",
+      "status": 200,
+      "final": "https://pip-le-tresor-des-huit-pattes.vercel.app",
+      "title": "PIP : Le Trésor des Huit Pattes"
+    },
+    {
+      "id": "elyra-grand-pas",
+      "url": "https://elyra-grand-pas.vercel.app",
+      "name": "Élyra — Chroniques du Grand Pas",
+      "status": 200,
+      "final": "https://elyra-grand-pas.vercel.app",
+      "title": "Élyra — Chroniques du Grand Pas"
+    },
+    {
+      "id": "le-seuil-noir-protocole-orphee",
+      "url": "https://le-seuil-noir-protocole-orphee.vercel.app",
+      "name": "Le Seuil Noir : Protocole Orphée",
+      "status": 200,
+      "final": "https://le-seuil-noir-protocole-orphee.vercel.app",
+      "title": "Le Seuil Noir : Protocole Orphée"
+    },
+    {
+      "id": "le-registre-creux-les-epreuves-du-solde",
+      "url": "https://le-registre-creux-les-epreuves-du-s.vercel.app",
+      "name": "LE REGISTRE CREUX — Les Épreuves du Solde",
+      "status": 200,
+      "final": "https://le-registre-creux-les-epreuves-du-s.vercel.app",
+      "title": "LE REGISTRE CREUX — Les Épreuves du Solde"
+    },
+    {
+      "id": "echo-drive",
+      "url": "https://echo-drive.vercel.app",
+      "name": "ECHO//DRIVE",
+      "status": 200,
+      "final": "https://echo-drive.vercel.app",
+      "title": "ECHO//DRIVE — Every Track Becomes a World"
+    },
+    {
+      "id": "derriere-le-tain",
+      "url": "https://derriere-le-tain.vercel.app",
+      "name": "DERRIÈRE LE TAIN",
+      "status": 200,
+      "final": "https://derriere-le-tain.vercel.app",
+      "title": "Derrière le Tain"
+    },
+    {
+      "id": "dustline-last-convoy",
+      "url": "https://dustline-last-convoy.vercel.app",
+      "name": "DUSTLINE: LAST CONVOY",
+      "status": 200,
+      "final": "https://dustline-last-convoy.vercel.app",
+      "title": "DUSTLINE: LAST CONVOY"
+    },
+    {
+      "id": "fractal-chaos-recursive-rift",
+      "url": "https://fractal-chaos-recursive-rift.vercel.app",
+      "name": "FRACTAL CHAOS — Recursive Rift",
+      "status": 200,
+      "final": "https://fractal-chaos-recursive-rift.vercel.app",
+      "title": "Fractal Chaos — Recursive Rift"
+    },
+    {
+      "id": "chord-of-dread",
+      "url": "https://chord-of-dread.vercel.app",
+      "name": "CHORD OF DREAD",
+      "status": 200,
+      "final": "https://chord-of-dread.vercel.app",
+      "title": "CHORD OF DREAD — Survival Horror Rythmique"
+    },
+    {
+      "id": "croq-collect-le-tresor-au-fond-du-paquet",
+      "url": "https://croq-collect-le-tresor-au-fond-du-p.vercel.app",
+      "name": "CROQ’COLLECT — Le trésor au fond du paquet",
+      "status": 200,
+      "final": "https://croq-collect-le-tresor-au-fond-du-p.vercel.app",
+      "title": "Croq'Collect — Le trésor au fond du paquet"
+    },
+    {
+      "id": "echo-forest",
+      "url": "https://echo-forest-three.vercel.app",
+      "name": "Echo Forest",
+      "status": 200,
+      "final": "https://echo-forest-three.vercel.app",
+      "title": "Echo Forest — Archives de la forêt"
+    },
+    {
+      "id": "l-envers-service-de-nuit",
+      "url": "https://l-envers-service-de-nuit.vercel.app",
+      "name": "L’ENVERS — Service de nuit",
+      "status": 200,
+      "final": "https://l-envers-service-de-nuit.vercel.app",
+      "title": "L’Envers — Service de nuit"
+    },
+    {
+      "id": "carrion-walk-la-faim-des-rues",
+      "url": "https://carrion-walk-la-faim-des-rues.vercel.app",
+      "name": "CARRION WALK — La Faim des Rues",
+      "status": 200,
+      "final": "https://carrion-walk-la-faim-des-rues.vercel.app",
+      "title": "CARRION WALK — La Faim des Rues"
+    },
+    {
+      "id": "feather-beat-parade-nuptiale",
+      "url": "https://feather-beat-parade-nuptiale.vercel.app",
+      "name": "FEATHER BEAT — Parade nuptiale",
+      "status": 200,
+      "final": "https://feather-beat-parade-nuptiale.vercel.app",
+      "title": "Feather Beat — Parade nuptiale"
+    },
+    {
+      "id": "l-envers-du-salut",
+      "url": "https://l-envers-du-salut.vercel.app",
+      "name": "L’Envers du Salut",
+      "status": 200,
+      "final": "https://l-envers-du-salut.vercel.app",
+      "title": "L’Envers du Salut"
+    },
+    {
+      "id": "chrono-recoil",
+      "url": "https://chrono-recoil.vercel.app",
+      "name": "Chrono Recoil",
+      "status": 200,
+      "final": "https://chrono-recoil.vercel.app",
+      "title": "Chrono Recoil"
+    },
+    {
+      "id": "dicebound-rpg",
+      "url": "https://dicebound-rpg.vercel.app",
+      "name": "Dicebound RPG",
+      "status": 200,
+      "final": "https://dicebound-rpg.vercel.app",
+      "title": "Dicebound RPG — La Tour des Possibles"
+    },
+    {
+      "id": "fractal-chaos-studio",
+      "url": "https://fractal-chaos-studio.vercel.app",
+      "name": "Fractal Chaos Studio",
+      "status": 200,
+      "final": "https://fractal-chaos-studio.vercel.app",
+      "title": "Fractal Chaos Studio"
+    },
+    {
+      "id": "echo-weave",
+      "url": "https://echo-weave-green.vercel.app",
+      "name": "ECHO//WEAVE 2.0",
+      "status": 200,
+      "final": "https://echo-weave-green.vercel.app",
+      "title": "ECHO//WEAVE — The Song Remembers You"
+    },
+    {
+      "id": "eclipse-frontline-afterfall",
+      "url": "https://eclipse-frontline-afterfall.vercel.app",
+      "name": "Eclipse Frontline: Afterfall",
+      "status": 200,
+      "final": "https://eclipse-frontline-afterfall.vercel.app",
+      "title": "Eclipse Frontline: Afterfall"
+    },
+    {
+      "id": "le-rocher-qui-te-connait",
+      "url": "https://le-rocher-qui-te-connait.vercel.app",
+      "name": "Le Rocher qui te connaît",
+      "status": 200,
+      "final": "https://le-rocher-qui-te-connait.vercel.app",
+      "title": "Le Rocher qui te connaît"
+    },
+    {
+      "id": "lazarus-assembly",
+      "url": "https://lazarus-assembly.vercel.app",
+      "name": "LAZARUS // ASSEMBLY",
+      "status": 200,
+      "final": "https://lazarus-assembly.vercel.app",
+      "title": "LAZARUS // ASSEMBLY"
+    },
+    {
+      "id": "encrevivante-le-livre-qui-vous-regarde",
+      "url": "https://encrevivante-le-livre-qui-vous-rega.vercel.app",
+      "name": "ENCREVIVANTE — Le Livre qui vous regarde",
+      "status": 200,
+      "final": "https://encrevivante-le-livre-qui-vous-rega.vercel.app",
+      "title": "ENCREVIVANTE — Le Livre qui vous regarde"
+    },
+    {
+      "id": "emu-simulator-la-longue-marche",
+      "url": "https://emu-simulator-la-longue-marche.vercel.app",
+      "name": "Ému Simulator — La Longue Marche",
+      "status": 200,
+      "final": "https://emu-simulator-la-longue-marche.vercel.app",
+      "title": "Ému Simulator — La Longue Marche"
+    },
+    {
+      "id": "steel-stride-walker-front",
+      "url": "https://steel-stride-walker-front.vercel.app",
+      "name": "STEEL STRIDE: Walker Front",
+      "status": 200,
+      "final": "https://steel-stride-walker-front.vercel.app",
+      "title": "STEEL STRIDE: Walker Front"
+    },
+    {
+      "id": "hearts-and-horns-maid-bar",
+      "url": "https://hearts-and-horns-maid-bar.vercel.app",
+      "name": "Hearts & Horns — Le Maid-Bar de Minuit",
+      "status": 200,
+      "final": "https://hearts-and-horns-maid-bar.vercel.app",
+      "title": "Hearts & Horns — Le Maid-Bar de Minuit"
+    },
+    {
+      "id": "world-hive-wars",
+      "url": "https://world-hive-wars.vercel.app",
+      "name": "WORLD HIVE WARS",
+      "status": 200,
+      "final": "https://world-hive-wars.vercel.app",
+      "title": "WORLD HIVE WARS — Alien : Frontière coloniale"
+    },
+    {
+      "id": "tiffany-pixelverse-omniverse",
+      "url": "https://tiffany-pixelverse-omniverse.vercel.app",
+      "name": "Tiffany : Les Portes du Pixelverse — Édition Omniverse",
+      "status": 200,
+      "final": "https://tiffany-pixelverse-omniverse.vercel.app",
+      "title": "Tiffany : Les Portes du Pixelverse — Édition Omniverse"
+    },
+    {
+      "id": "dead-feed",
+      "url": "https://dead-feed.vercel.app",
+      "name": "DEAD FEED — Le flux vous regarde",
+      "status": 200,
+      "final": "https://dead-feed.vercel.app",
+      "title": "DEAD FEED — Le flux vous regarde"
+    },
+    {
+      "id": "xeno-trace",
+      "url": "https://xeno-trace.vercel.app",
+      "name": "XENO//TRACE — Hive Signal",
+      "status": 200,
+      "final": "https://xeno-trace.vercel.app",
+      "title": "XENO//TRACE — Hive Signal"
+    },
+    {
+      "id": "digirift-go",
+      "url": "https://digirift-go.vercel.app",
+      "name": "DIGIRIFT GO",
+      "status": 200,
+      "final": "https://digirift-go.vercel.app",
+      "title": "DIGIRIFT GO"
+    },
+    {
+      "id": "duel-spirits-worldbound",
+      "url": "https://duel-spirits-worldbound.vercel.app",
+      "name": "Duel Spirits: Worldbound",
+      "status": 200,
+      "final": "https://duel-spirits-worldbound.vercel.app",
+      "title": "Duel Spirits: Worldbound"
+    },
+    {
+      "id": "le-vide-doit-manger",
+      "url": "https://le-vide-doit-manger.vercel.app",
+      "name": "Le Vide doit manger",
+      "status": 200,
+      "final": "https://le-vide-doit-manger.vercel.app",
+      "title": "Le Vide doit manger"
+    },
+    {
+      "id": "la-riviere-des-absents",
+      "url": "https://la-riviere-des-absents.vercel.app",
+      "name": "La Rivière des Absents",
+      "status": 200,
+      "final": "https://la-riviere-des-absents.vercel.app",
+      "title": "La Rivière des Absents"
+    },
+    {
+      "id": "voie-13-peage-de-nuit",
+      "url": "https://voie-13-peage-de-nuit.vercel.app",
+      "name": "VOIE 13 — Péage de nuit",
+      "status": 200,
+      "final": "https://voie-13-peage-de-nuit.vercel.app",
+      "title": "VOIE 13 — Péage de nuit"
+    },
+    {
+      "id": "vesper-rite-les-dettes-de-la-maison-creuse",
+      "url": "https://vesper-rite-les-dettes-de-la-maison.vercel.app",
+      "name": "VESPER//RITE — Les Dettes de la Maison-Creuse",
+      "status": 200,
+      "final": "https://vesper-rite-les-dettes-de-la-maison.vercel.app",
+      "title": "VESPER//RITE — Les Dettes de la Maison-Creuse"
+    },
+    {
+      "id": "tetracrypt-the-well",
+      "url": "https://tetracrypt-the-well.vercel.app",
+      "name": "TETRACRYPT: THE WELL",
+      "status": 200,
+      "final": "https://tetracrypt-the-well.vercel.app",
+      "title": "TETRACRYPT: THE WELL"
+    },
+    {
+      "id": "suture-noire-les-heritiers-du-gouffre",
+      "url": "https://suture-noire-les-heritiers-du-gouff.vercel.app",
+      "name": "SUTURE NOIRE — Les Héritiers du Gouffre",
+      "status": 200,
+      "final": "https://suture-noire-les-heritiers-du-gouff.vercel.app",
+      "title": "Suture Noire — Les Héritiers du Gouffre"
+    },
+    {
+      "id": "spiralis-prototype",
+      "url": "https://spiralis-prototype.vercel.app",
+      "name": "SPIRALIS — Prototype Codex",
+      "status": 200,
+      "final": "https://spiralis-prototype.vercel.app",
+      "title": "SPIRALIS — Prototype Codex"
+    },
+    {
+      "id": "souvenirs-retrouves",
+      "url": "https://souvenirs-retrouves.vercel.app",
+      "name": "Souvenirs Retrouvés",
+      "status": 200,
+      "final": "https://souvenirs-retrouves.vercel.app",
+      "title": "Souvenirs Retrouvés"
+    },
+    {
+      "id": "soleil-mort",
+      "url": "https://soleil-mort.vercel.app",
+      "name": "SOLEIL MORT",
+      "status": 200,
+      "final": "https://soleil-mort.vercel.app",
+      "title": "SOLEIL MORT — 1, 2, 3 Soleil"
+    },
+    {
+      "id": "snake-no-signal",
+      "url": "https://snake-no-signal.vercel.app",
+      "name": "SNAKE // NO SIGNAL",
+      "status": 200,
+      "final": "https://snake-no-signal.vercel.app",
+      "title": "SNAKE // NO SIGNAL"
+    },
+    {
+      "id": "rift-titan-protocol",
+      "url": "https://rift-titan-protocol.vercel.app",
+      "name": "RIFT//TITAN: PROTOCOL",
+      "status": 200,
+      "final": "https://rift-titan-protocol.vercel.app",
+      "title": "RIFT//TITAN: PROTOCOL"
+    },
+    {
+      "id": "retro-room-prototype",
+      "url": "https://retro-room-prototype.vercel.app",
+      "name": "RETRO//ROOM — Prototype Codex 0.1",
+      "status": 200,
+      "final": "https://retro-room-prototype.vercel.app",
+      "title": "RETRO//ROOM — Prototype Codex"
+    },
+    {
+      "id": "pulse-rail",
+      "url": "https://pulse-rail-khaki.vercel.app",
+      "name": "PULSE//RAIL",
+      "status": 200,
+      "final": "https://pulse-rail-khaki.vercel.app",
+      "title": "PULSE//RAIL"
+    },
+    {
+      "id": "nocturne-dead-frequency",
+      "url": "https://nocturne-dead-frequency.vercel.app",
+      "name": "NOCTURNE: Dead Frequency",
+      "status": 200,
+      "final": "https://nocturne-dead-frequency.vercel.app",
+      "title": "NOCTURNE: Dead Frequency"
+    },
+    {
+      "id": "neon-rift-racers",
+      "url": "https://neon-rift-racers.vercel.app",
+      "name": "Neon Rift Racers",
+      "status": 200,
+      "final": "https://neon-rift-racers.vercel.app",
+      "title": "Neon Rift Racers"
+    },
+    {
+      "id": "neon-descent",
+      "url": "https://neon-descent-lake.vercel.app",
+      "name": "NEON DESCENT: 03:33",
+      "status": 200,
+      "final": "https://neon-descent-lake.vercel.app",
+      "title": "NEON DESCENT: 03:33"
+    },
+    {
+      "id": "mr-bean-total-chaos-collection",
+      "url": "https://mr-bean-total-chaos-collection.vercel.app",
+      "name": "Mr Bean — Total Chaos Collection",
+      "status": 200,
+      "final": "https://mr-bean-total-chaos-collection.vercel.app",
+      "title": "Mr Bean — Total Chaos Collection"
+    },
+    {
+      "id": "moustique-the-video-game",
+      "url": "https://moustique-the-video-game.vercel.app",
+      "name": "MOUSTIQUE: THE VIDEO GAME",
+      "status": 200,
+      "final": "https://moustique-the-video-game.vercel.app",
+      "title": "MOUSTIQUE — ANCRAGES ET PROFONDEUR · 4.14.1-R11"
+    },
+    {
+      "id": "moonlit-maid-cafe-simulator",
+      "url": "https://moonlit-maid-cafe-simulator.vercel.app",
+      "name": "Moonlit Maid Café Simulator",
+      "status": 200,
+      "final": "https://moonlit-maid-cafe-simulator.vercel.app",
+      "title": "Moonlit Maid Café Simulator"
+    },
+    {
+      "id": "meme-battle-internet-legends",
+      "url": "https://meme-battle-internet-legends.vercel.app",
+      "name": "MEME BATTLE — Internet Legends",
+      "status": 200,
+      "final": "https://meme-battle-internet-legends.vercel.app",
+      "title": "MEME BATTLE — Internet Legends"
+    },
+    {
+      "id": "manga-break-le-dernier-brouillon",
+      "url": "https://manga-break-le-dernier-brouillon.vercel.app",
+      "name": "MANGA//BREAK — Le Dernier Brouillon",
+      "status": 200,
+      "final": "https://manga-break-le-dernier-brouillon.vercel.app",
+      "title": "MANGA//BREAK — Le Dernier Brouillon"
+    },
+    {
+      "id": "kidz-tv-after-hours",
+      "url": "https://kidz-tv-after-hours.vercel.app",
+      "name": "KIDZ-TV: AFTER HOURS — v2.1.0",
+      "status": 200,
+      "final": "https://kidz-tv-after-hours.vercel.app",
+      "title": "KIDZ-TV: AFTER HOURS"
+    },
+    {
+      "id": "harmonic-terraform",
+      "url": "https://harmonic-terraform.vercel.app",
+      "name": "HARMONIC TERRAFORM",
+      "status": 200,
+      "final": "https://harmonic-terraform.vercel.app",
+      "title": "HARMONIC TERRAFORM"
+    },
+    {
+      "id": "gamevault-room-3d",
+      "url": "https://gamevault-room-3d.vercel.app",
+      "name": "GameVault Room 3D",
+      "status": 200,
+      "final": "https://gamevault-room-3d.vercel.app",
+      "title": "GameVault Room 3D"
+    },
+    {
+      "id": "black-gospel-the-ninth-cadaver",
+      "url": "https://black-gospel-the-ninth-cadaver.vercel.app",
+      "name": "BLACK GOSPEL: THE NINTH CADAVER",
+      "status": 200,
+      "final": "https://black-gospel-the-ninth-cadaver.vercel.app",
+      "title": "BLACK GOSPEL: THE NINTH CADAVER"
+    },
+    {
+      "id": "bounce-arena-prototype-fan-jouable",
+      "url": "https://bounce-arena-prototype-fan-jouable.vercel.app",
+      "name": "Bounce Arena — édition fan complète",
+      "status": 200,
+      "final": "https://bounce-arena-prototype-fan-jouable.vercel.app",
+      "title": "Bounce Arena — Édition fan originale"
+    },
+    {
+      "id": "black-signal-bastion-zero",
+      "url": "https://black-signal-bastion-zero.vercel.app",
+      "name": "BLACK SIGNAL: BASTION ZERO",
+      "status": 200,
+      "final": "https://black-signal-bastion-zero.vercel.app",
+      "title": "BLACK SIGNAL: BASTION ZERO"
+    },
+    {
+      "id": "astral-dominion",
+      "url": "https://astral-dominion.vercel.app",
+      "name": "ASTRAL DOMINION",
+      "status": 200,
+      "final": "https://astral-dominion.vercel.app",
+      "title": "ASTRAL DOMINION — Stratégie orbitale et planétaire"
+    },
+    {
+      "id": "arcade-null-high-score-protocol",
+      "url": "https://arcade-null-high-score-protocol.vercel.app",
+      "name": "ARCADE NULL — High Score Protocol",
+      "status": 200,
+      "final": "https://arcade-null-high-score-protocol.vercel.app",
+      "title": "ARCADE NULL — High Score Protocol"
+    },
+    {
+      "id": "good-morning-hollowbrook",
+      "url": "https://good-morning-hollowbrook.vercel.app",
+      "name": "HOLLOWBROOK — LE DERNIER ÉPISODE",
+      "status": 200,
+      "final": "https://good-morning-hollowbrook.vercel.app",
+      "title": "HOLLOWBROOK — Le matin de 07:32"
+    },
+    {
+      "id": "petits-poissons-red-tide",
+      "url": "https://petits-poissons-red-tide.vercel.app",
+      "name": "Petits Poissons: RED TIDE",
+      "status": 200,
+      "final": "https://petits-poissons-red-tide.vercel.app",
+      "title": "Petits Poissons: Red Tide"
+    },
+    {
+      "id": "brigade-premier-degre",
+      "url": "https://brigade-premier-degre.vercel.app",
+      "name": "Brigade Premier Degre",
+      "status": 200,
+      "final": "https://brigade-premier-degre.vercel.app",
+      "title": "Brigade Premier Degré — L’Affaire de la Seconde Perdue"
+    },
+    {
+      "id": "umbra-les-heures-noires",
+      "url": "https://umbra-les-heures-noires.vercel.app",
+      "name": "UMBRA — Les Heures Noires",
+      "status": 200,
+      "final": "https://umbra-les-heures-noires.vercel.app",
+      "title": "UMBRA — Les Heures Noires"
+    },
+    {
+      "id": "nocturne-signal",
+      "url": "https://nocturne-signal.vercel.app",
+      "name": "NOCTURNE SIGNAL",
+      "status": 200,
+      "final": "https://nocturne-signal.vercel.app",
+      "title": "NOCTURNE SIGNAL — Survival rhythm horror"
+    },
+    {
+      "id": "terra-testudo-les-mondes-dos",
+      "url": "https://terra-testudo-les-mondes-dos.vercel.app",
+      "name": "Terra Testudo — Les Mondes-Dos",
+      "status": 200,
+      "final": "https://terra-testudo-les-mondes-dos.vercel.app",
+      "title": "Terra Testudo — Les Mondes-Dos"
+    },
+    {
+      "id": "strike-command-desert-thunder",
+      "url": "https://strike-command-desert-thunder.vercel.app",
+      "name": "Strike Command: Desert Thunder 2.5D — Version 3.0",
+      "status": 200,
+      "final": "https://strike-command-desert-thunder.vercel.app",
+      "title": "STRIKE COMMAND: DESERT THUNDER 2.5D"
+    },
+    {
+      "id": "intravore",
+      "url": "https://intravore.vercel.app",
+      "name": "INTRAVORE // LEVIATHAN DESCENT",
+      "status": 200,
+      "final": "https://intravore.vercel.app",
+      "title": "INTRAVAULT // Titan Harvest — Codex Edition"
+    },
+    {
+      "id": "nexus-of-torment",
+      "url": "https://nexus-of-torment.vercel.app",
+      "name": "NEXUS OF TORMENT — Liturgie nerveuse",
+      "status": 200,
+      "final": "https://nexus-of-torment.vercel.app",
+      "title": "NEXUS OF TORMENT"
+    },
+    {
+      "id": "jawa-the-duskmen",
+      "url": "https://jawa-the-duskmen.vercel.app",
+      "name": "JAWA: THE DUSKMEN",
+      "status": 200,
+      "final": "https://jawa-the-duskmen.vercel.app",
+      "title": "JAWA: THE DUSKMEN"
+    },
+    {
+      "id": "mecha-overdrive",
+      "url": "https://mecha-overdrive.vercel.app",
+      "name": "MECHA OVERDRIVE — Circuit Zero",
+      "status": 200,
+      "final": "https://mecha-overdrive.vercel.app",
+      "title": "MECHA OVERDRIVE — Circuit Zero"
+    },
+    {
+      "id": "spermatozoid-kart-omega",
+      "url": "https://sperm-rush-genesis-grand-prix.vercel.app",
+      "name": "SPERM RUSH: Genesis Grand Prix",
+      "status": 200,
+      "final": "https://sperm-rush-genesis-grand-prix.vercel.app",
+      "title": "SPERM RUSH: Genesis Grand Prix"
+    },
+    {
+      "id": "riff-rush",
+      "url": "https://riff-rush-nu.vercel.app",
+      "name": "RIFF//RUSH — Les Routes du Fracas",
+      "status": 200,
+      "final": "https://riff-rush-nu.vercel.app",
+      "title": "RIFF//RUSH — Les Routes du Fracas"
+    },
+    {
+      "id": "backrooms-liminal-escape",
+      "url": "https://backrooms-liminal-escape.vercel.app",
+      "name": "Backrooms — Liminal Escape",
+      "status": 200,
+      "final": "https://backrooms-liminal-escape.vercel.app",
+      "title": "Backrooms — Liminal Escape"
+    },
+    {
+      "id": "malaise-party",
+      "url": "https://malaise-party-darknigthmares-projects.vercel.app",
+      "name": "MALAISE PARTY — Le Studio des Absents",
+      "status": 200,
+      "final": "https://vercel.com/login",
+      "title": "",
+      "sso": true
+    },
+    {
+      "id": "neon-clash-arena-protocol",
+      "url": "https://neon-clash-arena-protocol.vercel.app",
+      "name": "NEON//CLASH: ARENA PROTOCOL",
+      "status": 200,
+      "final": "https://neon-clash-arena-protocol.vercel.app",
+      "title": "NEON//CLASH: ARENA PROTOCOL"
+    },
+    {
+      "id": "planck-antimatter-dominion",
+      "url": "https://planck-antimatter-dominion.vercel.app",
+      "name": "PLANCK: ANTIMATTER DOMINION",
+      "status": 200,
+      "final": "https://planck-antimatter-dominion.vercel.app",
+      "title": "PLANCK: ANTIMATTER DOMINION"
+    },
+    {
+      "id": "the-house-of-the-dead-25d",
+      "url": "https://the-house-of-the-dead-25d.vercel.app",
+      "name": "The House of the Dead 2.5D",
+      "status": 200,
+      "final": "https://the-house-of-the-dead-25d.vercel.app",
+      "title": "The House of the Dead 2.5D"
+    },
+    {
+      "id": "gearstorm-boss-circuit",
+      "url": "https://gearstorm-boss-circuit.vercel.app",
+      "name": "GEARSTORM Boss Circuit",
+      "status": 200,
+      "final": "https://gearstorm-boss-circuit.vercel.app",
+      "title": "GEARSTORM: Boss Circuit v2.11.0"
+    },
+    {
+      "id": "aliens-tantalus-frontier",
+      "url": "https://aliens-tantalus-frontier.vercel.app",
+      "name": "ALIENS: TANTALUS FRONTIER",
+      "status": 200,
+      "final": "https://aliens-tantalus-frontier.vercel.app",
+      "title": "ALIENS: TANTALUS FRONTIER"
+    },
+    {
+      "id": "mass-effect-relay-chronicles",
+      "url": "https://masseffectrelaychronicles.vercel.app/",
+      "name": "MASS EFFECT — RELAY CHRONICLES",
+      "status": 200,
+      "final": "https://masseffectrelaychronicles.vercel.app/",
+      "title": "Mass Effect — Relay Chronicles"
+    },
+    {
+      "id": "resident-evil-bow-protocol",
+      "url": "https://resident-evil-bow-protocol.vercel.app/",
+      "name": "RESIDENT EVIL — B.O.W. PROTOCOL",
+      "status": 200,
+      "final": "https://resident-evil-bow-protocol.vercel.app/",
+      "title": "Resident Evil — B.O.W. Protocol"
+    },
+    {
+      "id": "digital-circus-encore",
+      "url": "https://digital-circus-encore.vercel.app/",
+      "name": "DIGITAL CIRCUS — ENCORE",
+      "status": 200,
+      "final": "https://digital-circus-encore.vercel.app/",
+      "title": "Digital Circus — Encore"
+    },
+    {
+      "id": "yugioh-25d-holograms",
+      "url": "https://yugioh-25d-holograms.vercel.app/",
+      "name": "YU-GI-OH! — HOLOGRAM DUEL 2.5D",
+      "status": 200,
+      "final": "https://yugioh-25d-holograms.vercel.app/",
+      "title": "Yu-Gi-Oh! 2.5D Hologram Duel Simulator"
+    },
+    {
+      "id": "riftcasters-3d",
+      "url": "https://riftcasters-3d.vercel.app/",
+      "name": "RIFTCASTERS 3D — CONVERGENCE",
+      "status": 200,
+      "final": "https://riftcasters-3d.vercel.app/",
+      "title": "RIFTCASTERS — Arena de failles 3D"
+    },
+    {
+      "id": "riftcasters-chaos-anglers",
+      "url": "https://riftcasters-chaos-anglers.vercel.app/",
+      "name": "RIFTCASTERS 3D — MODERN SKIES",
+      "status": 200,
+      "final": "https://riftcasters-chaos-anglers.vercel.app/",
+      "title": "RIFTCASTERS 3D — Modern Skies"
+    },
+    {
+      "id": "reclaimed-after-dark",
+      "url": "https://reclaimed-after-dark.vercel.app/",
+      "name": "RECLAIMED — AFTER DARK",
+      "status": 200,
+      "final": "https://reclaimed-after-dark.vercel.app/",
+      "title": "RECLAIMED: AFTER DARK"
+    },
+    {
+      "id": "deadline-outbreak",
+      "url": "https://deadline-outbreak.vercel.app/",
+      "name": "DEADLINE — OUTBREAK",
+      "status": 200,
+      "final": "https://deadline-outbreak.vercel.app/",
+      "title": "DEADLINE: Outbreak"
+    },
+    {
+      "id": "ragtime-rumble-complete-tour",
+      "url": "https://ragtime-rumble-complete-tour.vercel.app/",
+      "name": "RAGTIME RUMBLE — COMPLETE TOUR",
+      "status": 200,
+      "final": "https://ragtime-rumble-complete-tour.vercel.app/",
+      "title": "Ragtime Rumble — Complete Tour Edition"
+    },
+    {
+      "id": "silent-hill-halo-of-flesh",
+      "url": "https://silent-hill-halo-of-flesh-darknigthmares-projects.vercel.app/",
+      "name": "SILENT HILL — HALO OF FLESH",
+      "status": 200,
+      "final": "https://silent-hill-halo-of-flesh-darknigthmares-projects.vercel.app/",
+      "title": "SILENT HILL: HALO OF FLESH"
+    },
+    {
+      "id": "diva-pulse",
+      "url": "https://diva-pulse.vercel.app/",
+      "name": "DIVA PULSE — Studio de rythme",
+      "status": 200,
+      "final": "https://diva-pulse.vercel.app/",
+      "title": "DIVA PULSE — Prises fiables &amp; brouillons protégés V37"
+    },
+    {
+      "id": "derniere-ligne-zero-repli",
+      "url": "https://derniere-ligne-zero-repli.vercel.app/",
+      "name": "DERNIÈRE LIGNE — ZÉRO REPLI",
+      "status": 200,
+      "final": "https://derniere-ligne-zero-repli.vercel.app/",
+      "title": "Dernière Ligne — Poste stabilisé 0.44.2"
+    },
+    {
+      "id": "fallout-marseille-mistral",
+      "url": "https://fallout-marseille-mistral.vercel.app/",
+      "name": "FALLOUT MARSEILLE — MISTRAL",
+      "status": 200,
+      "final": "https://fallout-marseille-mistral.vercel.app/",
+      "title": "Fallout : Mistral — v0.50 · Les routes retrouvées"
+    },
+    {
+      "id": "parallaxe-protocole-9",
+      "url": "https://parallaxe-protocole-9.vercel.app/",
+      "name": "PARALLAXE — PROTOCOLE 9",
+      "status": 200,
+      "final": "https://parallaxe-protocole-9.vercel.app/",
+      "title": "PARALLAXE — Protocole 9"
+    },
+    {
+      "id": "massilia-cyberpunk",
+      "url": "https://massilia-cyberpunk.vercel.app/",
+      "name": "MASSILIA CYBERPUNK — MARSEILLE AUGMENTÉE",
+      "status": 200,
+      "final": "https://massilia-cyberpunk.vercel.app/",
+      "title": "SOMA//MASSILIA 0.78 — Marseille augmentée"
+    },
+    {
+      "id": "dont-look-when-they-say-soleil",
+      "url": "https://jeux-restaures-aout-2026.vercel.app/#soleil",
+      "name": "DON’T LOOK WHEN THEY SAY « SOLEIL »",
+      "status": 200,
+      "final": "https://jeux-restaures-aout-2026.vercel.app/#soleil",
+      "title": "Jeux restaurés · 2–5 août 2026"
+    },
+    {
+      "id": "maid-cafe-simulator-deluxe",
+      "url": "https://jeux-restaures-aout-2026.vercel.app/#maid-cafe",
+      "name": "Maid Café Simulator Deluxe",
+      "status": 200,
+      "final": "https://jeux-restaures-aout-2026.vercel.app/#maid-cafe",
+      "title": "Jeux restaurés · 2–5 août 2026"
+    },
+    {
+      "id": "avp-blood-arena",
+      "url": "https://avp-blood-arena.vercel.app/",
+      "name": "AVP BLOOD ARENA — RELANCE TECHNIQUE",
+      "status": 200,
+      "final": "https://avp-blood-arena.vercel.app/",
+      "title": "AVP Blood Arena — Relance technique"
+    },
+    {
+      "id": "imperium-march",
+      "url": "https://imperium-march.vercel.app/",
+      "name": "ORDRE DE CENDRE — ImperiumMarch",
+      "status": 200,
+      "final": "https://imperium-march.vercel.app/",
+      "title": "ORDRE DE CENDRE — ImperiumMarch"
+    },
+    {
+      "id": "angel-of-the-dead",
+      "url": "https://angel-of-the-dead.vercel.app/",
+      "name": "Angel of the Dead",
+      "status": 200,
+      "final": "https://angel-of-the-dead.vercel.app/",
+      "title": "Angel of the Dead"
+    },
+    {
+      "id": "gear-of-wars-combats",
+      "url": "https://launcher-applications.vercel.app/jouer/combat.html?jeu=gears",
+      "name": "Gears of War Combats",
+      "status": 200,
+      "final": "https://launcher-applications.vercel.app/jouer/combat.html?jeu=gears",
+      "title": "Jeux de combat · Launcher"
+    },
+    {
+      "id": "halo-combats",
+      "url": "https://launcher-applications.vercel.app/jouer/combat.html?jeu=halo",
+      "name": "Halo Combats",
+      "status": 200,
+      "final": "https://launcher-applications.vercel.app/jouer/combat.html?jeu=halo",
+      "title": "Jeux de combat · Launcher"
+    },
+    {
+      "id": "the-tower-descent",
+      "url": "https://darknigthmare.github.io/The-Descents/",
+      "name": "The Tower Descent",
+      "status": 200,
+      "final": "https://darknigthmare.github.io/The-Descents/",
+      "title": "The Tower Descent"
+    },
+    {
+      "id": "aliens-survivor",
+      "url": "https://aliens-survivor-nine.vercel.app/",
+      "name": "Aliens: Survivor",
+      "status": 200,
+      "final": "https://aliens-survivor-nine.vercel.app/",
+      "title": "Aliens: Survivor"
+    },
+    {
+      "id": "infernal-versus",
+      "url": "https://hellbound-hotel-manager.vercel.app/combat.html",
+      "name": "Hellbound — Infernal Versus",
+      "status": 200,
+      "final": "https://hellbound-hotel-manager.vercel.app/combat.html",
+      "title": "Hellbound — Infernal Versus"
+    },
+    {
+      "id": "cqc-versus-legacy",
+      "url": "https://shadow-codec-ops.vercel.app/cqc/index.html",
+      "name": "CQC Versus Legacy",
+      "status": 200,
+      "final": "https://shadow-codec-ops.vercel.app/cqc/index.html",
+      "title": "CQC VERSUS"
+    },
+    {
+      "id": "matrix-protocole-de-combat",
+      "url": "https://xion-operator-node.vercel.app/matrix-combat",
+      "name": "Matrix — Protocole de combat",
+      "status": 200,
+      "final": "https://xion-operator-node.vercel.app/matrix-combat",
+      "title": "Matrix — Protocole de combat | Xion"
+    },
+    {
+      "id": "arenes-immunitaires",
+      "url": "https://cells-at-work-immune-alert.vercel.app/fight",
+      "name": "Cells at Work! — Arènes immunitaires",
+      "status": 200,
+      "final": "https://cells-at-work-immune-alert.vercel.app/fight",
+      "title": "Arènes immunitaires — Cells at Work! Combat 2D"
+    },
+    {
+      "id": "resonance-boss-battle",
+      "url": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+      "name": "Half-Life Resonance — Boss Battle",
+      "status": 200,
+      "final": "https://combine-administrator-simulator.vercel.app/?module=resonance-boss-battle",
+      "title": "Combine Administrator Simulator"
+    },
+    {
+      "id": "the-pit",
+      "url": "https://yautja-la-longue-chasse.vercel.app",
+      "name": "The PIT",
+      "status": 200,
+      "final": "https://yautja-la-longue-chasse.vercel.app",
+      "title": "Yautja : La Longue Chasse · v1.6.1"
+    },
+    {
+      "id": "armax-relay-clash",
+      "url": "https://masseffectrelaychronicles.vercel.app/",
+      "name": "Armax Relay Clash — Les Dettes de Nacre",
+      "status": 200,
+      "final": "https://masseffectrelaychronicles.vercel.app/",
+      "title": "Mass Effect — Relay Chronicles"
+    }
+  ],
+  "otherLinks": [
+    {
+      "id": "gear-of-wars-combats",
+      "url": "https://launcher-applications.vercel.app/assets/downloads/gears-combats-prototype.zip",
+      "kind": "downloadUrl",
+      "status": 206,
+      "domain": "launcher-applications.vercel.app",
+      "mime": "application/zip",
+      "signature": "504b0304",
+      "size": "bytes 0-256/7519578"
+    },
+    {
+      "id": "halo-combats",
+      "url": "https://github.com/darknigthmare/halo-combats-/raw/1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9/releases/v1/HALO_COMBATS_V1_COMPLET.zip",
+      "kind": "downloadUrl",
+      "status": 206,
+      "domain": "raw.githubusercontent.com",
+      "mime": "application/zip",
+      "signature": "504b0304",
+      "size": "bytes 0-256/8660616"
+    },
+    {
+      "id": "the-tower-descent",
+      "url": "https://github.com/darknigthmare/The-Descents/releases/download/nacre-6/The-Tower-Descent-Nacre-6-Windows-x64.zip",
+      "kind": "downloadUrl",
+      "status": 206,
+      "domain": "release-assets.githubusercontent.com",
+      "mime": "application/octet-stream",
+      "signature": "504b0304",
+      "size": "bytes 0-256/78223126"
+    },
+    {
+      "id": "the-eyes",
+      "url": "https://github.com/darknigthmare/THE_EYES/releases/download/v0.5.0/THE_EYES_v0.5.0_Windows_x64.zip",
+      "kind": "link",
+      "status": 206,
+      "domain": "release-assets.githubusercontent.com",
+      "mime": "application/octet-stream",
+      "signature": "504b0304",
+      "size": "bytes 0-256/39166963"
+    },
+    {
+      "id": "aliens-survivor",
+      "url": "https://github.com/darknigthmare/Aliens-Survivor/archive/refs/heads/main.zip",
+      "kind": "downloadUrl",
+      "status": 200,
+      "domain": "codeload.github.com",
+      "mime": "application/zip",
+      "signature": "504b0304",
+      "size": null
+    },
+    {
+      "id": "death-stranding-2d",
+      "url": "https://launcher-applications.vercel.app/assets/downloads/death-stranding-2d.zip",
+      "kind": "link",
+      "status": 206,
+      "domain": "launcher-applications.vercel.app",
+      "mime": "application/zip",
+      "signature": "504b0304",
+      "size": "bytes 0-256/4147507"
+    },
+    {
+      "id": "xeno-trials",
+      "url": "https://launcher-applications.vercel.app/assets/downloads/xeno-trials.zip",
+      "kind": "link",
+      "status": 206,
+      "domain": "launcher-applications.vercel.app",
+      "mime": "application/zip",
+      "signature": "504b0304",
+      "size": "bytes 0-256/3763571"
+    },
+    {
+      "id": "dossier-curien",
+      "url": "https://raw.githubusercontent.com/darknigthmare/the-house-of-the-dead-25d/d09741d5cd731762c28ee3f8383fee621d32c376/docs/dossier_curien/Dossier_Curien.pck",
+      "kind": "link",
+      "status": 206,
+      "domain": "raw.githubusercontent.com",
+      "mime": "application/octet-stream",
+      "signature": "47445043",
+      "size": "bytes 0-256/4464104"
+    },
+    {
+      "id": "dossier-curien",
+      "url": "https://launcher-applications.vercel.app/jouer/anthologie-curien.html",
+      "kind": "downloadUrl",
+      "status": 206,
+      "domain": "launcher-applications.vercel.app",
+      "mime": "text/html; charset=utf-8",
+      "signature": "3c21646f",
+      "size": "bytes 0-256/5278"
+    },
+    {
+      "id": "echos-de-la-greve",
+      "url": "https://launcher-applications.vercel.app/assets/downloads/echos-de-la-greve.zip",
+      "kind": "link",
+      "status": 206,
+      "domain": "launcher-applications.vercel.app",
+      "mime": "application/zip",
+      "signature": "504b0304",
+      "size": "bytes 0-256/666819"
+    }
+  ]
+}

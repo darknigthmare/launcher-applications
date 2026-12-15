@@ -360,15 +360,16 @@
       min-height: 38px;
       border: 1px solid var(--line);
       border-radius: 8px;
-      padding: 7px 9px;
+      padding: 7px 5px;
       color: var(--muted);
       background: rgba(255, 255, 255, 0.045);
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 6px;
-      font-size: 0.8rem;
+      gap: 3px;
+      flex-wrap: wrap;
+      font-size: 0.75rem;
       text-align: left;
     }
 
@@ -380,9 +381,9 @@
     }
 
     .availability-count {
-      min-width: 23px;
+      min-width: 18px;
       border-radius: 999px;
-      padding: 2px 6px;
+      padding: 2px 3px;
       background: rgba(255, 255, 255, 0.09);
       color: var(--text);
       text-align: center;
@@ -635,6 +636,31 @@
       background: linear-gradient(135deg, var(--accent), #232a31 52%, #101214);
     }
 
+    .concept-title {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-content: center;
+      text-align: center;
+      color: #b7faeb;
+      font: 800 1.15rem/1.1 ui-monospace, monospace;
+      letter-spacing: .13em;
+      background: repeating-linear-gradient(115deg, transparent 0 16px, #62ecc514 17px 18px),
+        linear-gradient(120deg, #164442, #091c28 60%, #214944);
+    }
+    .concept-title.interview {
+      color: #ffe4cd;
+      background: repeating-linear-gradient(transparent 0 3px, #0002 3px 4px),
+        radial-gradient(ellipse at 60% 48%, #62392a, #170f0e 85%);
+    }
+    .concept-title.interview::before {
+      content: "● REC";
+      position: absolute;
+      bottom: 14px;
+      left: 18px;
+      font: 600 12px monospace;
+      color: #ff977e;
+    }
     .app-image > img {
       position: absolute;
       inset: 0;
@@ -1054,6 +1080,7 @@
       font-size: 0.85rem;
     }
 
+    #devArchives { text-decoration: none; text-align: center; }
     .admin-only {
       display: none;
     }
@@ -1393,6 +1420,7 @@
           Ajouter une appli
         </button>
         <button class="ghost-button" id="adminButton" type="button" aria-pressed="false">Mode édition</button>
+        <a class="ghost-button admin-only" id="devArchives" href="dev.html">Archives visuelles · Dev</a>
         <button class="ghost-button admin-only" id="resetButton" type="button">Restaurer le catalogue</button>
       </div>
       </details>
@@ -1591,9 +1619,9 @@
         id: "adhd-rpg",
         name: "NeuroQuest",
         category: "Applications",
-        description: "Un RPG d'organisation qui transforme les taches, routines et moments de focus en progression lisible.",
-        pitch: "NeuroQuest donne une forme ludique aux journees difficiles sans perdre le cote utile.",
-        tags: ["RPG", "Productivite", "Focus", "Prototype"],
+        description: "Transforme tes tâches en quêtes, organise tes routines et prévois des temps de repos. Au fil de la journée, retrouve tes progrès et les récompenses que tu as choisies.",
+        pitch: "Quelle petite quête te ferait du bien aujourd’hui ?",
+        tags: ["RPG", "Productivité", "Concentration", "Organisation"],
         icon: "NQ",
         link: "https://adhd-rpg.vercel.app",
         status: "Vercel",
@@ -1618,11 +1646,11 @@
       },
       {
         id: "cainos",
-        name: "C&A Mainframe Terminal",
+        name: "C&A Mainframe Console",
         category: "Simulation",
-        description: "Le terminal C&A dissimule sa salle de contrôle, ses archives et les arènes de Circus Combat — Encore. Calibre la console, explore les dossiers du Cirque, puis choisis ton combattant, son costume et le décor du prochain duel.",
-        pitch: "Calibre le terminal, franchis la console et découvre ce que le Cirque a programmé.",
-        tags: ["Terminal", "Lore", "Simulation", "Horreur"],
+        description: "Une fois la console C&A calibrée, fouille les courriels et les journaux du système. Relance la simulation pour guider Pomni vers la sortie ou prendre les commandes du service chez Spudsy’s. L’icône Circus Combat ouvre aussi la scène d’Encore.",
+        pitch: "Dans les archives de C&A, même les épisodes du Cirque sont des programmes que tu peux relancer.",
+        tags: ["Terminal", "Archives", "Simulation", "Digital Circus"],
         icon: "CA",
         link: "https://cainos.vercel.app",
         status: "Vercel",
@@ -1649,8 +1677,8 @@
         id: "manga-finder",
         name: "MangaFinder",
         category: "Applications",
-        description: "Un moteur de recherche contextuel pour trouver des mangas a partir d'une ambiance, d'une scene ou d'une envie precise.",
-        pitch: "Decris l'histoire que tu cherches, laisse les sources faire le tri.",
+        description: "Décris la scène ou l’ambiance dont tu te souviens. MangaFinder regroupe les résultats de plusieurs catalogues et te permet de garder les titres qui t’intéressent dans ta bibliothèque.",
+        pitch: "Tu as oublié le titre, mais tu te souviens d’une scène ?",
         tags: ["Manga", "Recherche", "Catalogue", "Outil"],
         icon: "MF",
         link: "https://manga-finder-orcin.vercel.app",
@@ -1677,8 +1705,8 @@
         id: "budgetia",
         name: "Budgetia",
         category: "Applications",
-        description: "Un tableau de bord financier local pour suivre depenses, projets, objectifs et enveloppes d'epargne.",
-        pitch: "Un budget lisible, des projets visibles, et moins de brouillard entre les chiffres.",
+        description: "Suis tes dépenses et répartis ton épargne entre tes projets. Le tableau de bord local indique où tu en es pour chaque enveloppe.",
+        pitch: "Combien reste-t-il à mettre de côté pour ton prochain projet ?",
         tags: ["Budget", "Finance", "Objectifs", "Outil"],
         icon: "BU",
         link: "https://budgetia.vercel.app",
@@ -1691,9 +1719,9 @@
         id: "can-i-eat-it",
         name: "Can I Eat It",
         category: "Applications",
-        description: "Un assistant de menu qui lit une photo, traduit les plats et croise le resultat avec allergies, regimes et contraintes alimentaires.",
-        pitch: "Scanne un menu, choisis un profil, et repere vite ce qui est sur, douteux ou bloque.",
-        tags: ["OCR", "Menu", "Sante", "Voyage"],
+        description: "Photographie le menu pour lire les plats traduits et repérer les ingrédients qui posent problème selon ton profil. En cas d’allergie, confirme toujours la composition et les risques de contact croisé auprès du restaurant.",
+        pitch: "Repère les plats à vérifier avant de passer commande.",
+        tags: ["OCR", "Menu", "Allergies", "Traduction", "Voyage"],
         icon: "CE",
         link: "https://can-i-eat-it-five.vercel.app",
         status: "Vercel",
@@ -1705,9 +1733,9 @@
         id: "xenomorph-tamagotchi",
         name: "MU/TH/UR 6000",
         category: "Simulation",
-        description: "Un mainframe Weyland-Yutani pour administrer un site, gerer un specimen et piloter les protocoles de recherche.",
-        pitch: "Une console corporate complete ou chaque experience augmente autant les donnees que le risque.",
-        tags: ["Sci-fi", "Mainframe", "Gestion", "Horreur"],
+        description: "Choisis ton affectation chez Weyland-Yutani, de LV-426 à la station Sevastopol. Depuis le terminal MU/TH/UR, répartis les moyens de la colonie entre les expéditions, la recherche et la surveillance du spécimen.",
+        pitch: "La Compagnie veut ses résultats. La colonie voudrait garder le spécimen sous contrôle.",
+        tags: ["Alien", "Weyland-Yutani", "Terminal", "Gestion", "Horreur"],
         icon: "M6",
         link: "https://xenomorph-tamagotchi.vercel.app",
         status: "Vercel",
@@ -1722,7 +1750,7 @@
         playStyle: "Infiltration tactique en 2D",
         description: "Les fréquences Codec relient des opérations furtives et des archives tactiques à travers plusieurs époques. Observe les patrouilles, exploite leurs angles morts et accomplis les missions de MG1, MGS1 et Ground Zeroes en t'appuyant sur tes contacts radio.",
         pitch: "La fréquence est ouverte. Infiltre le secteur, récupère le renseignement et évacue.",
-        tags: ["Tactique", "Codec", "Infiltration", "Retro"],
+        tags: ["Tactique", "Codec", "Infiltration", "Rétro"],
         icon: "SC",
         link: "https://shadow-codec-ops.vercel.app",
         status: "Vercel",
@@ -1736,8 +1764,8 @@
         category: "Jeux",
         playStyle: "Enquête et énigmes en vue subjective",
         description: "Dans la Station de contrôle, retrouve le badge du sas, remets le relais en service et consulte les archives pour ouvrir le poste d’évacuation. Le Théâtre propose d’autres enquêtes. Dans les salles de l’imprimerie des Passages, les cassettes et les indices changent le sens de tes décisions.",
-        pitch: "Rétablis la station en vue subjective ou entre dans les salles d’enquête du Théâtre.",
-        tags: ["Puzzle", "Strategie", "Sombre", "Jeu"],
+        pitch: "Le badge ouvre le sas. Les cassettes du Théâtre pourraient bien changer ton verdict.",
+        tags: ["Énigmes", "Enquête", "Horreur", "Saw"],
         icon: "JM",
         link: "https://jigsaw-mastermind.vercel.app",
         status: "Vercel",
@@ -1749,7 +1777,7 @@
         id: "apertire-enrichment-os",
         name: "Aperture Enrichment OS",
         category: "Simulation",
-        description: "Le laboratoire d'enrichissement attend ses prochains essais. Consulte la console scientifique et suis les procédures au milieu d'une installation aussi clinique qu'inquiétante.",
+        description: "Depuis le noyau central d’Aperture Science, modifie la géométrie des chambres et lance une simulation. Suis les essais des cobayes et des androïdes en gardant un œil sur les diagnostics du réacteur.",
         pitch: "La console attend ton prochain ordre. Le laboratoire, lui, reste étrangement calme.",
         tags: ["Laboratoire", "Sci-fi", "Simulation", "Interface"],
         icon: "AE",
@@ -1763,8 +1791,8 @@
         id: "umbrella-hive-manager",
         name: "Red Queen Hive OS",
         category: "Simulation",
-        description: "Une console Red Queen pour surveiller la Ruche, ses sites, ses capteurs biologiques et ses protocoles de securite.",
-        pitch: "Un centre de controle corporate froid, verrouille, et pas tout a fait rassurant.",
+        description: "Choisis la ville sous laquelle Umbrella a dissimulé la Ruche. Sur le plan de la Reine Rouge, surveille les secteurs et répartis ton budget entre les laboratoires et le confinement. Une fuite mettrait en danger la ville entière.",
+        pitch: "En surface, la ville s’éveille. Sous ses rues, la Reine Rouge attend tes ordres.",
         tags: ["Umbrella", "Red Queen", "Horreur", "Gestion"],
         icon: "UH",
         link: "https://umbrella-hive-manager.vercel.app",
@@ -1780,7 +1808,7 @@
         playStyle: "Gestion hôtelière",
         description: "Les portes de ton hôtel infernal s'ouvrent sur des clients, des contrats douteux et des chambres impossibles. Organise les séjours et maintiens l'établissement en activité malgré les dangers de chaque nouvel arrivant.",
         pitch: "Accueille les clients, tiens les comptes et survis au prochain séjour.",
-        tags: ["Gestion", "Horreur", "Hotel", "Jeu"],
+        tags: ["Gestion", "Horreur", "Hôtel", "Hazbin Hotel"],
         icon: "HH",
         link: "https://hellbound-hotel-manager.vercel.app",
         status: "Vercel",
@@ -1792,9 +1820,9 @@
         id: "combine-administrator-simulator",
         name: "Combine Administrator Simulator",
         category: "Simulation",
-        description: "Une console d'administration dystopique pour prendre des decisions froides dans un monde sous controle.",
-        pitch: "Un tableau de bord autoritaire ou chaque bouton a l'air officiel et moralement suspect.",
-        tags: ["Dystopie", "Administration", "Simulation", "Decision"],
+        description: "La Citadelle exige ses quotas. Chaque matin, tu disposes d’un nombre limité d’ordres pour répartir les rations, maintenir la production et contenir les incursions de Xen. Pendant ce temps, le réseau Lambda s’organise dans ta cité.",
+        pitch: "La Citadelle lira ton rapport. Les habitants, eux, compteront les rations.",
+        tags: ["Half-Life", "Administration", "Simulation", "Décisions"],
         icon: "CA",
         link: "https://combine-administrator-simulator.vercel.app",
         status: "Vercel",
@@ -1804,12 +1832,12 @@
       },
       {
         id: "sg2d-expedition",
-        name: "SG2D Expedition",
+        name: "SG2D: Legacy Command",
         category: "Jeux",
         playStyle: "Expédition tactique en 2,5D",
-        description: "Au centre de commandement, compose ton équipe et l’adresse de la porte des étoiles. De l’autre côté, donne les ordres aux spécialistes, défends la balise et trouve le pupitre qui rouvrira le chemin du retour. À la base, les blessés et la fatigue pèsent sur le prochain départ.",
+        description: "Au centre de commandement, prépare tes spécialistes et compose une adresse de sept, huit ou neuf symboles. Sur place, défends la balise et trouve le chemin du retour. À l’infirmerie, la fatigue de ton équipe peut retarder le prochain départ.",
         pitch: "Compose une adresse, traverse la porte et ramène tes spécialistes à la base.",
-        tags: ["Sci-fi", "Exploration", "Tactique", "2.5D"],
+        tags: ["Science-fiction", "Exploration", "Tactique", "2,5D", "SG2D Expedition"],
         icon: "SG",
         link: "https://sg2d.vercel.app",
         status: "Vercel",
@@ -1821,8 +1849,8 @@
         id: "spinframe",
         name: "SpinFrame",
         category: "Création",
-        description: "Un studio creatif ou le mouvement d'une table tournante transforme les gestes en dessins et animations.",
-        pitch: "Choisis un outil, pose le crayon, puis laisse la rotation construire une oeuvre impossible a tracer autrement.",
+        description: "Garde la pointe du crayon immobile sur le disque en rotation pour tracer un cercle. Déplace-la lentement pour dessiner une spirale, puis superpose les traits et anime ta rosace.",
+        pitch: "La table tourne. Un petit mouvement du poignet suffit à changer tout le motif.",
         tags: ["Dessin", "Animation", "Rythme", "Création"],
         icon: "SF",
         link: "https://spinframe-three.vercel.app",
@@ -1836,7 +1864,7 @@
         name: "Vortex Command",
         category: "Jeux",
         playStyle: "Stratégie en temps réel et défense urbaine",
-        description: "Protocole Léviathan : six districts doivent évacuer pendant qu'une créature géante apprend de tes ripostes. Dirige les unités, protège les convois, sécurise les dépôts, choisis une doctrine et finance la recherche. Huit familles de kaijus et un théâtre destructible transforment chaque ordre en conséquence.",
+        description: "Le protocole Léviathan est lancé. Les habitants de six districts doivent fuir un kaiju qui apprend de tes ripostes. Répartis tes unités entre les convois et les dépôts, finance la recherche et adapte tes plans à mesure que les rues disparaissent.",
         pitch: "La ville s'effondre. Choisis ta doctrine et garde une route d'évacuation ouverte.",
         tags: ["RTS", "Kaiju", "Stratégie", "Défense"],
         icon: "VC",
@@ -1971,8 +1999,8 @@
         id: "chroma-forge",
         name: "Chroma Forge",
         category: "Création",
-        description: "Un atelier de fusion, collection et maitrise des couleurs avec defis, commandes et palettes personnelles.",
-        pitch: "Melange les pigments, reproduis des nuances et forge ta propre collection chromatique.",
+        description: "Une commande arrive à l’atelier avec un échantillon de couleur. Retrouve la nuance en dosant tes pigments, conserve la recette et compose tes propres palettes.",
+        pitch: "Une pointe de bleu de plus, et ta commande est prête.",
         tags: ["Couleur", "Création", "Atelier", "Collection"],
         icon: "CF",
         link: "https://chroma-forge-chi.vercel.app",
@@ -1987,7 +2015,7 @@
         name: "Yautja : La Longue Chasse",
         category: "Jeux",
         playStyle: "Action et chasse en 2D",
-        description: "À bord du vaisseau, équipe ton Yautja avant de partir à la poursuite de ses contrats. Traverse les territoires de chasse, mène les fronts de clans et explore les parcours de Preserve Hunt et Homeworld entre commandement, sabotage et traque.",
+        description: "À bord du vaisseau, choisis un contrat et prépare ton chasseur pour la planète où la traque aura lieu. Dans les Marches de Cendre, les biomasques des chasseurs disparus conservent leurs derniers instants. Retrouve leurs traces pour compléter la Chronique du clan.",
         pitch: "Prépare la chasse, traverse le territoire et rapporte un trophée digne de ton clan.",
         tags: ["Action 2D", "Chasse", "Sci-fi", "Trophées"],
         icon: "YC",
@@ -2031,9 +2059,9 @@
         id: "xion-operator-node",
         name: "XION // Operator Node",
         category: "Simulation",
-        description: "Un noeud operateur pour surveiller un vaisseau, son equipage, ses missions et un reseau de resistance enfoui.",
-        pitch: "Lis le signal fantome, prepare l'equipe et garde Mnemosyne hors de portee.",
-        tags: ["Terminal", "Sci-fi", "Équipage", "Simulation"],
+        description: "Un signal résiduel vient de surgir en D-09. À bord de l’Aletheia, veille sur l’équipage et repère les lignes de sortie. Dans le Voile, évite les Arbitres et rejoins le téléphone avant que les Machines ne localisent le vaisseau.",
+        pitch: "Le vaisseau doit rester invisible jusqu’au retour du dernier opératif.",
+        tags: ["Matrix", "Infiltration", "Équipage", "Simulation"],
         icon: "XN",
         link: "https://xion-operator-node.vercel.app",
         status: "Vercel",
@@ -2058,7 +2086,7 @@
       },
       {
         id: "hive-ascension-cycle",
-        name: "HIVE ASCENSION : Cycle Évolutif",
+        name: "HIVE ASCENSION — Campagne de la Ruche",
         category: "Jeux",
         playStyle: "Infiltration et stratégie de ruche",
         description: "Le confinement ORPHEUS ne répond plus sur la station MNEMOSYNE. Change de vision pour t’y infiltrer, grandis de l’Ovomorphe à la Reine, puis étends la ruche grâce aux ordres de phéromones. La campagne suit la conquête de la station en cinq actes.",
@@ -2076,8 +2104,8 @@
         name: "Miyabi Rhythm",
         category: "Jeux",
         playStyle: "Jeu de rythme instrumental",
-        description: "Un jeu de rythme japonais jouable au koto, taiko, shamisen, biwa ou kokyu, avec morceaux traditionnels, import de charts et éditeur intégré.",
-        pitch: "Choisis ton instrument, suis les pistes musicales et transforme le dojo au rythme de ta performance.",
+        description: "Au dojo, travaille une mélodie au koto ou marque le tempo au taiko. Passe du répertoire traditionnel à tes propres morceaux, ajuste les notes dans l’éditeur de partitions et décroche les sceaux Hanko.",
+        pitch: "Un passage te résiste ? Reprends-le au dojo avant de jouer le morceau en entier.",
         tags: ["Rythme", "Japon", "Instruments", "Éditeur"],
         icon: "MR",
         link: "https://miyabi-rhythm.vercel.app",
@@ -2088,13 +2116,14 @@
       },
       {
         id: "kc-holographics",
-        name: "Yu-Gi-Oh! 2.5D Duel Simulator",
+        name: "Yu-Gi-Oh! 2.5D — Parcours solo",
         category: "Jeux",
-        playStyle: "Duel de cartes à collectionner",
-        description: "Choisis ton deck et engage un duel dans l'arène holographique. Invoque tes monstres, organise tes cartes et adapte ta stratégie aux adversaires et aux règles du duel choisi.",
-        pitch: "Prépare ton deck, invoque tes monstres et prends l'avantage dans l'arène holographique.",
-        tags: ["Cartes", "Duel", "Hologrammes", "Stratégie"],
+        playStyle: "Défis de cartes en solo",
+        description: "L’arène de KaibaCorp te réserve douze défis en solo. Prépare ton deck, apprends à enchaîner les invocations et reviens sur les épreuves pour remporter les médailles qui te manquent.",
+        pitch: "Douze défis t’attendent sur le plateau holographique de KaibaCorp.",
+        tags: ["Cartes", "Défis", "Hologrammes", "Entraînement", "Solo"],
         icon: "KC",
+        launchInstructions: "Dans le simulateur de duel, choisis « Ouvrir le parcours » sur l’écran d’accueil.",
         link: "https://yugioh-25d-holograms.vercel.app",
         status: "Vercel",
         accent: "#20d9e9",
@@ -2153,7 +2182,7 @@
         playStyle: "Roguelite de tir en arène",
         description: "Un poulpe expérimental affronte les vagues qui envahissent les profondeurs. Manie ses huit armes, choisis ses mutations et ouvre-toi un passage jusqu'aux boss abyssaux.",
         pitch: "Huit bras. Huit armes. Aucune discrétion.",
-        tags: ["Shooter", "Rogue-lite", "Arène", "Canvas 2D"],
+        tags: ["Tir", "Roguelite", "Arène", "Mutations", "2D"],
         icon: "OA",
         link: "https://octo-arsenal.vercel.app",
         status: "Vercel",
@@ -2166,7 +2195,7 @@
         name: "BREACH BLITZ",
         category: "Jeux",
         playStyle: "Compilation de micro-jeux d’arcade",
-        description: "Un spin-off arcade de Brèche Multiverselle qui enchaîne des micro-jeux issus de dix univers, accélère progressivement et échange fragments et records par code de liaison.",
+        description: "L’Ancre n’a que quatre vies pour traverser les dix univers de la Brèche. Chaque épreuve accélère la cadence. Quand tes vies sont épuisées, le code de liaison permet de rapporter tes fragments et ton record à Brèche Multiverselle.",
         pitch: "Stabilise l'Ancre, traverse les micro-univers et tiens le rythme avant que la Brèche ne s'effondre.",
         tags: ["Micro-jeux", "Arcade", "Multivers", "Spin-off"],
         icon: "BB",
@@ -2226,7 +2255,7 @@
         name: "Yautja: Apex Hunt",
         category: "Jeux",
         playStyle: "Chasse et traque en 3D",
-        description: "Dans le croiseur, prépare ton chasseur Yautja : forge, trophées et paquetages limités imposent de choisir les bons outils avant la descente. Quinze contrats et neuf biomes opposent proies, rivaux et prédateurs majeurs ; la traque mêle visions, camouflage, armement et retour au vaisseau.",
+        description: "La place est comptée dans ton paquetage. À la forge du croiseur, prépare ce que tu emporteras pour l’un des quinze contrats. Des proies et des chasseurs rivaux parcourent neuf biomes. Il faudra encore regagner le vaisseau pour exposer ton trophée.",
         pitch: "Au croiseur, arme le chasseur. Sur la planète, mérite le trophée.",
         tags: ["Chasse 3D", "Yautja", "Boss", "Lore"],
         icon: "AH",
@@ -2238,12 +2267,12 @@
       },
       {
         id: "valkyrie-sweeper-dark-siege",
-        name: "Valkyrie Sweeper: Dark Siege",
+        name: "Infernal City: Valkyrie Sweeper",
         category: "Jeux",
-        playStyle: "Tower defense et auto-battler roguelite",
-        description: "Un roguelite auto-battler de défense de citadelle avec vingt tourelles et pièges, Valkyries, drones compagnons, mercenaires, progression permanente et tour de cent étages.",
-        pitch: "Construis ton périmètre, déclenche l'Overdrive et empêche la citadelle de tomber.",
-        tags: ["Tower defense", "Rogue-lite", "Auto-battler", "Cyberpunk"],
+        playStyle: "Défense de citadelle et combats automatiques",
+        description: "Les quinze vagues de l’opération Haven s’achèvent avec l’arrivée du Léviathan. Poste tes Valkyries sur la route de la Citadelle, dispose tes pièges et garde l’Overdrive pour le moment où ta ligne menace de céder.",
+        pitch: "Le Léviathan marche sur Haven. Combien de tes défenses tiendront jusqu’à son arrivée ?",
+        tags: ["Défense de tours", "Roguelite", "Valkyries", "Dark Siege", "18+"],
         icon: "VS",
         link: "https://infernal-city-five.vercel.app",
         status: "Vercel",
@@ -2256,7 +2285,7 @@
         name: "Dead Ground: Satellite Survival",
         category: "Jeux",
         playStyle: "Gestion de refuge et survie géolocalisée",
-        description: "Un jeu de survie zombie géolocalisé où une position réelle devient une base fortifiée, avec communauté, météo, blessures, recherche, véhicule, avant-postes et campagne d'évacuation.",
+        description: "Installe ton refuge à l’endroit de ton choix sur la carte. La radio signale des survivants à secourir et des réserves à récupérer. Quand le brouillard tombe, décide qui part en reconnaissance et qui reste pour protéger la communauté jusqu’à l’évacuation.",
         pitch: "Choisis ton refuge, organise les survivants et rétablis le signal avant la prochaine vague.",
         tags: ["Survie", "Zombies", "Géolocalisation", "PWA"],
         icon: "DG",
@@ -2357,7 +2386,6 @@
     const GAME_KINDS = ["Jeux originaux", "Fan games"];
     const GAME_GENRE_NAMES = new Set(GAME_GENRE_GROUPS.map((group) => group.name));
     const EXISTING_FAN_GAME_BASES = new Map([
-      ["sg2d-expedition", "Stargate"],
       ["jigsaw-mastermind", "Saw"],
       ["shadow-codec-ops", "Metal Gear Solid"],
       ["hellbound-hotel-manager", "Hazbin Hotel"],
@@ -2394,6 +2422,78 @@
     const OFFICIAL_SYNC_FIELDS = ["link", "distributionLabel", "launchInstructions", "includedModes", "hostGameId", "parentGameId", "genre", "playStyle", "downloadUrl", "downloadLabel", "status", "releaseState", "addedAt", "description", "pitch", "accessPolicy", "mediaPendingReview"];
     // Only replace known obsolete official media paths: preserve intentional local customizations.
     const PREVIOUS_GAME_TAGS = {
+      "adhd-rpg": ["RPG", "Productivite", "Focus", "Prototype"],
+      "cainos": ["Terminal", "Lore", "Simulation", "Horreur"],
+      "can-i-eat-it": ["OCR", "Menu", "Sante", "Voyage"],
+      "xenomorph-tamagotchi": ["Sci-fi", "Mainframe", "Gestion", "Horreur"],
+      "shadow-codec-ops": ["Tactique", "Codec", "Infiltration", "Retro"],
+      "jigsaw-mastermind": ["Puzzle", "Strategie", "Sombre", "Jeu"],
+      "hellbound-hotel-manager": ["Gestion", "Horreur", "Hotel", "Jeu"],
+      "combine-administrator-simulator": ["Dystopie", "Administration", "Simulation", "Decision"],
+      "sg2d-expedition": ["Sci-fi", "Exploration", "Tactique", "2.5D"],
+      "xion-operator-node": ["Terminal", "Sci-fi", "Équipage", "Simulation"],
+      "kc-holographics": ["Cartes", "Duel", "Hologrammes", "Stratégie"],
+      "octo-arsenal": ["Shooter", "Rogue-lite", "Arène", "Canvas 2D"],
+      "valkyrie-sweeper-dark-siege": ["Tower defense", "Rogue-lite", "Auto-battler", "Cyberpunk"],
+      "chord-of-dread": ["Jeu original", "Rythme & arcade", "Horreur", "Survie", "Rythme", "Stratégie"],
+      "echo-forest": ["Jeu original", "Aventure & exploration", "Aventure", "Horreur", "Survie", "Stratégie"],
+      "l-envers-service-de-nuit": ["Jeu original", "Survie & horreur", "Horreur", "Survie", "Stratégie", "Action"],
+      "echo-weave": ["Jeu original", "Puzzle & cartes", "Puzzle", "Rythme", "Stratégie", "Gestion"],
+      "xeno-trace": ["Fan game", "RPG & progression", "RPG", "Stratégie", "Collection"],
+      "digirift-go": ["Fan game", "RPG & progression", "RPG", "Action", "Collection"],
+      "duel-spirits-worldbound": ["Fan game", "RPG & progression", "RPG", "Rythme", "Action"],
+      "snake-no-signal": ["Jeu original", "Survie & horreur", "Horreur", "Survie", "Rythme", "Action"],
+      "rift-titan-protocol": ["Jeu original", "Action & tir", "Gestion", "Action", "3D"],
+      "retro-room-prototype": ["Jeu original", "Gestion & simulation", "Aventure", "Action", "Collection", "3D"],
+      "nocturne-dead-frequency": ["Jeu original", "Rythme & arcade", "Horreur", "Survie", "Rythme", "Exploration"],
+      "neon-rift-racers": ["Jeu original", "Rythme & arcade", "Rythme", "3D"],
+      "moustique-the-video-game": ["Jeu original", "Action & tir", "Survie", "Action", "3D"],
+      "bounce-arena-prototype-fan-jouable": ["Fan game", "Rythme & arcade", "Rythme", "Stratégie", "Action"],
+      "arcade-null-high-score-protocol": ["Jeu original", "Rythme & arcade", "Survie", "Rythme", "Action", "Exploration"],
+      "brigade-premier-degre": ["Jeu original", "Aventure & exploration", "Aventure"],
+      "intravore": ["Jeu original", "RPG & progression", "Science-fiction", "Coopération", "Bio-colosses", "Disponible"],
+      "deadline-outbreak": ["Jeu original", "Survie", "Shooter", "Trois voies", "Math gates", "Hordes"],
+      "death-stranding-2d": ["Death Stranding", "Campagne", "Combat 2D", "Duel", "Relais"],
+      "le-registre-creux-les-epreuves-du-solde": ["Jeu original", "Survie & horreur", "Survie", "Horreur", "Action", "3D"],
+      "echo-drive": ["Jeu original", "Rythme & arcade", "Survie", "Rythme", "Stratégie", "Action"],
+      "derriere-le-tain": ["Jeu original", "Survie & horreur", "Survie", "Horreur", "Stratégie", "Action"],
+      "fractal-chaos-recursive-rift": ["Jeu original", "Action & tir", "Rythme", "Stratégie", "Gestion", "Action"],
+      "croq-collect-le-tresor-au-fond-du-paquet": ["Jeu original", "Aventure & exploration", "Aventure", "Action", "Collection", "3D"],
+      "carrion-walk-la-faim-des-rues": ["Jeu original", "Survie & horreur", "Survie", "Stratégie", "Gestion", "Action"],
+      "feather-beat-parade-nuptiale": ["Jeu original", "Rythme & arcade", "Rythme", "Stratégie", "Action", "Collection"],
+      "dicebound-rpg": ["Jeu original", "RPG & progression", "Stratégie", "RPG", "Gestion", "Action"],
+      "fractal-chaos-studio": ["Jeu original", "Puzzle & cartes", "Aventure", "Stratégie", "Puzzle"],
+      "le-rocher-qui-te-connait": ["Jeu original", "Survie & horreur", "Survie", "Horreur", "Rythme", "Stratégie"],
+      "lazarus-assembly": ["Jeu original", "Gestion & simulation", "Survie", "Stratégie", "Gestion", "Action"],
+      "encrevivante-le-livre-qui-vous-regarde": ["Jeu original", "Aventure & exploration", "Aventure", "Rythme", "Stratégie", "Action"],
+      "emu-simulator-la-longue-marche": ["Jeu original", "Gestion & simulation", "Gestion", "Survie", "Stratégie", "Action"],
+      "steel-stride-walker-front": ["Jeu original", "Action & tir", "Rythme", "Stratégie", "Action"],
+      "hearts-and-horns-maid-bar": ["Jeu original", "Gestion & simulation", "Rythme", "Stratégie", "Gestion", "Action"],
+      "world-hive-wars": ["Fan game", "Stratégie & tactique", "Survie", "Stratégie", "Gestion"],
+      "tiffany-pixelverse-omniverse": ["Fan game", "Action & tir", "Rythme", "Stratégie", "Action"],
+      "dead-feed": ["Jeu original", "Survie & horreur", "Survie", "Horreur", "Action"],
+      "le-vide-doit-manger": ["Jeu original", "Gestion & simulation", "Gestion", "Action", "Collection"],
+      "la-riviere-des-absents": ["Jeu original", "Puzzle & cartes", "Puzzle", "Rythme", "Gestion", "Action"],
+      "voie-13-peage-de-nuit": ["Jeu original", "Gestion & simulation", "Horreur", "Gestion", "Action", "3D"],
+      "vesper-rite-les-dettes-de-la-maison-creuse": ["Jeu original", "RPG & progression", "RPG"],
+      "tetracrypt-the-well": ["Jeu original", "Puzzle & cartes", "Puzzle", "Horreur", "Gestion", "Action"],
+      "suture-noire-les-heritiers-du-gouffre": ["Jeu original", "RPG & progression", "RPG", "Horreur", "Stratégie", "Action"],
+      "neon-descent": ["Jeu original", "Action & tir", "Stratégie", "Action", "3D", "Narratif"],
+      "mr-bean-total-chaos-collection": ["Fan game", "Rythme & arcade", "Rythme", "Gestion", "Action"],
+      "meme-battle-internet-legends": ["Fan game", "Combat & versus", "Rythme", "Action"],
+      "manga-break-le-dernier-brouillon": ["Jeu original", "Action & tir", "Rythme", "Action", "Narratif"],
+      "gamevault-room-3d": ["Jeu original", "Gestion & simulation", "Aventure", "Stratégie", "Gestion", "Action"],
+      "black-gospel-the-ninth-cadaver": ["Jeu original", "Survie & horreur", "Survie", "Rythme", "Stratégie", "Action"],
+      "astral-dominion": ["Jeu original", "Stratégie & tactique", "Survie", "Rythme", "Stratégie", "Gestion"],
+      "petits-poissons-red-tide": ["Fan game", "Puzzle & cartes", "Puzzle", "Rythme", "Gestion"],
+      "umbra-les-heures-noires": ["Jeu original", "Survie & horreur", "Horreur", "Survie", "Stratégie", "Action"],
+      "nocturne-signal": ["Jeu original", "Rythme & arcade", "Horreur", "Survie", "Rythme", "Stratégie"],
+      "strike-command-desert-thunder": ["Jeu original", "Action & tir", "Stratégie", "Action", "Narratif"],
+      "nexus-of-torment": ["Jeu original", "Survie & horreur", "FPS", "Horde", "Boss", "Disponible"],
+      "jawa-the-duskmen": ["Fan-game", "Gestion & simulation", "Star Wars", "Jawas", "Récupération", "Disponible"],
+      "mecha-overdrive": ["Jeu original", "Rythme & arcade", "Course", "Mechas", "Science-fiction", "Disponible"],
+      "spermatozoid-kart-omega": ["Jeu original", "Rythme & arcade", "Kart", "Course", "Arcade", "Disponible"],
+      "riff-rush": ["Jeu original", "Rythme & arcade", "Course", "Musique", "Rythme", "Disponible"],
       "dustline-last-convoy": ["Jeu original", "Stratégie & tactique", "Stratégie", "Survie", "Rythme", "Action"],
       "eclipse-frontline-afterfall": ["Jeu original", "Stratégie & tactique", "Rythme", "Stratégie", "Action"],
       "l-envers-du-salut": ["Jeu original", "Survie & horreur", "Survie", "Rythme", "Stratégie", "RPG"]
@@ -2461,6 +2561,7 @@
     let illustrationsLoaded = false;
     let nativeCoversLoaded = false;
     const nativeCovers = new Map();
+    const officialPreviews = new Map();
     const mediaViewer = document.getElementById("mediaViewer");
     const viewerImage = document.getElementById("viewerImage");
     const viewerCaption = document.getElementById("viewerCaption");
@@ -2616,6 +2717,18 @@
       if (!saved) return starterApps.map(normalizeApp);
 
       const starterById = new Map(starterApps.map((starter) => [String(starter.id), starter]));
+      const priorStarterNames = new Map([
+        ["ragtime-rumble", "Ragtime Rumble — Complete Tour"],
+        ["cainos", "C&A Mainframe Terminal"],
+        ["sg2d-expedition", "SG2D Expedition"],
+        ["hive-ascension-cycle", "HIVE ASCENSION : Cycle Évolutif"],
+        ["kc-holographics", "Yu-Gi-Oh! 2.5D Duel Simulator"],
+        ["valkyrie-sweeper-dark-siege", "Valkyrie Sweeper: Dark Siege"],
+        ["echobound", "ECHObound — Édition Codex Professionnelle"],
+        ["bounce-arena-prototype-fan-jouable", "Bounce Arena — édition fan complète"],
+        ["brigade-premier-degre", "Brigade Premier Degre"],
+        ["intravore", "INTRAVORE // LEVIATHAN DESCENT"]
+      ]);
       const loaded = saved
         .filter((app) => app && typeof app === "object")
         .map((savedApp) => {
@@ -2639,8 +2752,8 @@
           OFFICIAL_SYNC_FIELDS.forEach((field) => {
             synchronized[field] = starter[field] ?? "";
           });
-          // Correct the former official edition label while retaining custom names.
-          if (clean.id === "ragtime-rumble" && clean.name === "Ragtime Rumble — Complete Tour") {
+          // Migrate only known official titles. Keep names chosen by the user.
+          if (priorStarterNames.has(clean.id) && clean.name === priorStarterNames.get(clean.id)) {
             synchronized.name = starter.name;
           }
           // Official source-native captures may arrive after a user stored an
@@ -2717,6 +2830,12 @@
       }
 
       return `linear-gradient(135deg, ${sanitizeAccent(app.accent)}, #232a31 52%, #101214)`;
+    }
+
+    function conceptTitle(app) {
+      if (app.id === "the-interview") return '<span class="concept-title interview" aria-hidden="true">THE INTERVIEW</span>';
+      if (app.id === "tempo-bounty-hunter") return '<span class="concept-title" aria-hidden="true">TEMPO<br>BOUNTY HUNTER</span>';
+      return "";
     }
 
     function appIconMarkup(app) {
@@ -3207,7 +3326,7 @@
           <article class="app-card ${app.id === selectedId ? "active" : ""}" data-id="${escapeHtml(app.id)}" data-popularity="${popularityCount(app.id)}">
             <button class="card-select" type="button" data-action="select" data-id="${escapeHtml(app.id)}" aria-pressed="${app.id === selectedId}" aria-label="Afficher les détails de ${escapeHtml(app.name)}"></button>
             <div class="app-image">
-              ${cover ? `<img src="${escapeHtml(cover.url)}" alt="" loading="${position < 3 ? "eager" : "lazy"}" decoding="async">` : ""}
+              ${cover ? `<img src="${escapeHtml(cover.url)}" alt="" loading="${position < 3 ? "eager" : "lazy"}" decoding="async">` : conceptTitle(app)}
               <div class="app-topbar">
                 <span class="app-icon">${appIconMarkup(app)}</span>
                 <span class="status-pill ${statusClass(app)}">${statusLabel(app)}</span>
@@ -3328,6 +3447,7 @@
       details.innerHTML = `
         <button type="button" class="back-to-card" data-back-to-card>Retour à la sélection</button>
         <div class="hero-preview" role="group" aria-label="Galerie de ${escapeHtml(app.name)} · ${escapeHtml(mediaLabel(app, activeMediaIndex))}">
+          ${images.length ? "" : conceptTitle(app)}
           <span class="detail-media-label" aria-hidden="true">${escapeHtml(mediaLabel(app, activeMediaIndex))}</span>
           ${images.length ? `<button class="icon-button detail-expand" type="button" data-enlarge-media aria-haspopup="dialog" aria-controls="mediaViewer" aria-label="Agrandir le visuel de ${escapeHtml(app.name)}" title="Agrandir le visuel">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -3522,7 +3642,10 @@
       const personalizedPresentation = isPersonalizedMedia(app, "presentation");
       const personalizedPreview = isPersonalizedMedia(app, "image");
       const cover = nativeCovers.get(app.id);
-      const showConcept = !cover && (nativeCoversLoaded || gameKindFor(app) !== "Fan games");
+      const showConcept = !cover && nativeCoversLoaded;
+      const preview = officialPreviews.get(app.id);
+      // Wait for the reviewed list before displaying a stored official preview or gallery.
+      const reviewed = Boolean(preview) || !appIconIds.has(app.id);
       const nativePresentation = ["source-native-interface", "source-native-title-screen"].includes(app.presentationReview);
       const targets = [
         ...(!personalizedPresentation && cover ? [cover] : []),
@@ -3535,13 +3658,17 @@
               : app.recoveredGame && !app.captureType ? "Présentation" : "Illustration conceptuelle",
           url: sanitizeImageUrl(app.presentation)
         }] : []),
-        { label: personalizedPreview ? "Aperçu personnalisé" : ["real-gameplay", "real-local-gameplay"].includes(app.captureType) ? "Aperçu du jeu réel" : app.captureType === "real-engine-qa"
+        ...((personalizedPreview || (reviewed && !preview?.hidden)) ? [{
+          label: personalizedPreview ? "Aperçu personnalisé" : preview?.label ? preview.label
+            : ["real-gameplay", "real-local-gameplay"].includes(app.captureType) ? "Aperçu du jeu réel" : app.captureType === "real-engine-qa"
           ? "Rendu natif WebGL2 · cadrage QA" : app.captureType === "real-ui-navigation"
             ? "Aperçu de l’interface réelle"
             : app.captureType === "real-module-ui"
-              ? app.id === "cainos" ? "Aperçu du bureau CainOS" : "Aperçu de l’interface réelle" : "Aperçu", url: sanitizeImageUrl(app.image) },
+              ? app.id === "cainos" ? "Aperçu du bureau CainOS" : "Aperçu de l’interface réelle" : "Aperçu",
+          url: sanitizeImageUrl(app.image)
+        }] : []),
         ...(cover?.scenes || []),
-        ...(Array.isArray(app.gallery) ? app.gallery.map((url, index) => ({
+        ...(reviewed && Array.isArray(app.gallery) ? app.gallery.map((url, index) => ({
           label: app.galleryLabels?.[index] || `Capture ${index + 1}`,
           url: sanitizeImageUrl(url)
         })) : []),
@@ -3634,6 +3761,7 @@
       apps.forEach((app) => {
         const targets = mediaTargets(app);
         const missing = [];
+        if (app.mediaPendingReview && availabilityFor(app) === "En préparation" && !targets.length) return;
         if (app.mediaPendingReview) {
           const cover = nativeCovers.get(app.id);
           if (!cover) missing.push("Visuel à compléter");
@@ -3881,6 +4009,10 @@
           const rawImages = Array.isArray(entry) ? entry : entry?.images;
           if (!Array.isArray(rawImages)) return app;
           const gallery = [...new Set(rawImages.map(sanitizeImageUrl).filter(Boolean))].slice(0, 10);
+          officialPreviews.set(app.id, {
+            hidden: entry.hidePreview === true,
+            label: String(entry.previewLabel || "").trim().slice(0, 90)
+          });
           // The public gallery is deliberately free of archival artwork.
           return normalizeApp({
             ...app,
