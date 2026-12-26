@@ -3463,6 +3463,49 @@
         810
       ],
       "captureMethod": "Vue en jeu depuis la cabine au début du premier service, sur la version Vercel."
+    },
+    {
+      "id": "rails-girls-vs-zombie",
+      "asset": "assets/covers/rails-girls-vs-zombie.webp",
+      "label": "Campagne · départ de Dead Downtown, première mission de l’acte I",
+      "type": "interface",
+      "source": "https://github.com/darknigthmare/RailsGirlsVSZombie/blob/d5df2f9e8ff784dd7fac99a107e38681f42d362f/src/ui/screens/campaign.js",
+      "sourceRevision": "d5df2f9e8ff784dd7fac99a107e38681f42d362f",
+      "sourceGitBlob": "beb0ac2d1057f5fe9de9a50cf475f3d907bb896c",
+      "sourceSha256": "847efdad82e42ff05c595327c3d9049da50ae146710c855bd5e7c7aea03d91df",
+      "captureSha256": "ce886b9888fe4f477512fd02884a942c98ce950c13142d5512826af280d9133c",
+      "sha256": "0132c3bb8250f9ac8bcbe7f1421b0d546727a5da608371286bbf4d6b7927a7e7",
+      "captureDate": "2026-12-26",
+      "captureVersion": "0.80.0",
+      "captureMethod": "Interface native du prototype ouverte avec UI.go dans Chromium, en isolation sans rendu 3D. Profil initial, écran campaign.",
+      "nativeDimensions": [
+        1366,
+        768
+      ],
+      "scenes": [
+        {
+          "asset": "assets/screenshots/rails-girls-vs-zombie/01-ui-modes.webp",
+          "label": "Choix du mode · préparer un Boss Rush à Dead Downtown",
+          "type": "interface",
+          "source": "https://github.com/darknigthmare/RailsGirlsVSZombie/blob/d5df2f9e8ff784dd7fac99a107e38681f42d362f/src/ui/screens/modes.js",
+          "sourceRevision": "d5df2f9e8ff784dd7fac99a107e38681f42d362f",
+          "sourceGitBlob": "ccf201bd25a3c81dfd0f405179b17cad5748ad3c",
+          "sourceSha256": "cdd2276529a80b5ee83e1f7ec3d9dc441ac32677571918985f2529fc12e53591",
+          "captureSha256": "9f169b8637fb3aee74e2f4d20d9365b3d3c5cfe9102581c8b84b1b5482e5e43b",
+          "sha256": "32400eb06f4b8a296bae44f4b42acce93662ab27fdf15388278d09aebc77e5a4",
+          "captureDate": "2026-12-26",
+          "captureVersion": "0.80.0",
+          "captureMethod": "Interface native du prototype ouverte avec UI.go dans Chromium, en isolation sans rendu 3D. Profil initial, écran modes.",
+          "sourceDimensions": [
+            1366,
+            768
+          ],
+          "dimensions": [
+            1366,
+            768
+          ]
+        }
+      ]
     }
   ]
 }

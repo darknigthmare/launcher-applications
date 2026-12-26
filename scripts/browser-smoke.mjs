@@ -69,7 +69,38 @@ try {
  await browser.waitFor(`(async()=>Boolean(navigator.serviceWorker.controller) && (await caches.keys()).includes(${JSON.stringify(expectedShellCache)}))()`,30000);
  await verify(`(async()=>{const c=await caches.open(${JSON.stringify(expectedShellCache)});return !!(await c.match('/assets/app-gallery.json')) && !!(await c.match('/assets/recent-games.js'));})()`,'Updated PWA shell caches current catalogue and gallery');
  await verify("apps.length === starterApps.length && apps.length >= 158",'Complete catalogue renders');
- await verify("apps.filter(a=>a.category==='Jeux').length===apps.length-13",'Game count matches catalogue');
+ await verify("apps.filter(a=>a.category==='Jeux').length===apps.length-7",'Game count matches catalogue');
+ const gamesToggle = 'document.getElementById("gamesDrawer")';
+ const appsToggle = 'document.getElementById("appsDrawer")';
+ const displayed = 'Array.from(grid.querySelectorAll(".app-card"), card => apps.find(app => app.id === card.dataset.id))';
+ await verify(`!drawerButtons.hidden && ${gamesToggle}.getAttribute('aria-expanded') === 'true'
+   && Number(${gamesToggle}.querySelector('.drawer-count').textContent) === apps.length-7
+   && ${displayed}.length === PAGE_SIZE && ${displayed}.every(a => a.category === 'Jeux')`, 'All opens a games-only drawer with the complete game count');
+ await browser.evaluate('pageControls[0].querySelector("[data-page-next]").click()');
+ await verify(`cataloguePage === 2 && ${displayed}.every(a => a.category === 'Jeux')`, 'Paging stays within the open drawer');
+ await browser.evaluate(`${appsToggle}.click()`);
+ await verify(`cataloguePage === 1 && ${appsToggle}.getAttribute('aria-expanded') === 'true'
+   && ${displayed}.length === 7 && ${displayed}.every(a => a.category !== 'Jeux')
+   && new URL(location.href).searchParams.get("tiroir")==="applications"
+   && Array.from(pageControls).every(nav => nav.hidden)`, 'Applications has its own count, pages and shareable address');
+ await browser.call('Page.reload',{ignoreCache:true});
+ await browser.waitFor("typeof apps!=='undefined' && nativeCoversLoaded && illustrationsLoaded && activeDrawer==='Applications'");
+ await browser.evaluate(`${appsToggle}.click();renderGrid()`);
+ await verify(`drawerPanel.hidden && ${appsToggle}.getAttribute("aria-expanded")==="false"`, 'A drawer stays folded during media refresh');
+ await browser.evaluate("searchInput.value='Xeno Trials'; searchInput.dispatchEvent(new Event('input'))");
+ await verify(`!drawerPanel.hidden && ${appsToggle}.disabled && ${gamesToggle}.getAttribute("aria-expanded")==="true"
+   && ${displayed}.some(a=>a.id==='xeno-trials')`, 'A search opens the matching game drawer');
+ await browser.evaluate("searchInput.value='Budgetia'; searchInput.dispatchEvent(new Event('input'))");
+ await verify(`!drawerPanel.hidden && ${gamesToggle}.disabled && ${displayed}.length===1 && selectedId==='budgetia'`, 'Search also finds an application from the games drawer');
+ await browser.evaluate("searchInput.value='zz-aucune-fiche-zz'; searchInput.dispatchEvent(new Event('input'))");
+ await verify(`!drawerPanel.hidden && ${gamesToggle}.disabled && ${appsToggle}.disabled && !!grid.querySelector('.empty')`, 'Empty searches leave a visible result message');
+ await browser.evaluate("document.getElementById('clearFilters').click(); selectApp('xion-operator-node')");
+ await verify("activeDrawer==='Jeux' && !drawerPanel.hidden && grid.querySelector('.app-card.active')?.dataset.id==='xion-operator-node'",'A direct selection reveals a reclassified game on its page');
+ await browser.evaluate("selectApp('souvenirs-retrouves')");
+ await verify("activeDrawer==='Applications' && details.querySelector('a.primary-button')?.textContent==='Ouvrir'",'The interactive museum opens as an application');
+ await browser.evaluate("document.querySelector('[data-category=Jeux]').click()");
+ await verify("drawerButtons.hidden && !drawerPanel.hidden && activeCategory==='Jeux'",'The focused collection retains its existing navigation');
+ await browser.evaluate("document.querySelector('[data-category=Tous]').click()");
  const archives = JSON.parse(await readFile(resolve(root, 'assets/app-gallery-admin.json'), 'utf8'));
  const archivedFiles = [...archives.retired.map(item => item.asset), ...Object.values(archives.previousPresentations),
    ...Object.values(archives.previousPreviews), ...Object.values(archives.previousScreenshots).flat()];
@@ -80,7 +111,7 @@ try {
  await verify("apps.filter(a=>a.category==='Jeux'&&a.link).every(a=>mediaTargets(a).length>1 || (a.mediaPendingReview && conceptTitle(a)))", "Each available game has a gallery or an explicit placeholder pending the first captures");
  await verify("[...document.querySelectorAll('.availability-button')].every(el=>el.scrollWidth<=el.clientWidth)", "Availability counts stay inside their controls");
  await verify("!document.getElementById('devArchives').getClientRects().length", "Archive navigation is hidden outside edit mode");
- for (const id of ['the-interview', 'tempo-bounty-hunter']) {
+ for (const id of ['the-interview', 'tempo-bounty-hunter', 'abyssarium-invocation', 'rails-girls-vs-zombie']) {
    await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
    await verify("apps.find(a=>a.id===selectedId).releaseState==='published' || (details.querySelector('button.primary-button')?.disabled && !details.querySelector('a.primary-button'))", "Upcoming games have no unverified play link: " + id);
  }
@@ -99,31 +130,41 @@ try {
  }
  for (const [id, web, archive] of [
   ['aliens-survivor','https://aliens-survivor-nine.vercel.app/','https://github.com/darknigthmare/Aliens-Survivor/archive/refs/heads/main.zip'],
-  ['the-tower-descent','https://darknigthmare.github.io/The-Descents/','https://github.com/darknigthmare/The-Descents/releases/download/nacre-6/The-Tower-Descent-Nacre-6-Windows-x64.zip']
+  ['the-tower-descent','https://the-tower-descent.vercel.app/','https://github.com/darknigthmare/The-Descents/releases/download/nacre-6/The-Tower-Descent-Nacre-6-Windows-x64.zip']
  ]) {
   await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
   await verify(`document.querySelector('#details a.primary-button')?.href === ${JSON.stringify(web)} && Array.from(document.querySelectorAll('#details .details-actions a')).some(a=>a.href === ${JSON.stringify(archive)})`, 'Playable web edition with its download alternative: '+id);
  }
- for (const [id, slug] of [['gear-of-wars-combats', 'gears'], ['halo-combats', 'halo']]) {
+ for (const [id, web] of [
+  ['gear-of-wars-combats', 'https://gear-of-wars-combats.vercel.app/'],
+  ['halo-combats', 'https://halo-combats.vercel.app/prototype/halo_combats_lab_v8.html'],
+  ['death-stranding-2d', 'https://death-stranding-2d.vercel.app/'],
+  ['echos-de-la-greve', 'https://death-stranding-2d.vercel.app/modes/echos-de-la-greve/'],
+  ['xeno-trials', 'https://aliens-tantalus-frontier.vercel.app/xeno-trials']
+ ]) {
   await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
   await verify(`(() => {
     const play = details.querySelector('a.primary-button');
     const backup = details.querySelector('.download-alternative');
     if (!play || !backup || !play.textContent.includes('Jouer')) return false;
-    const url = new URL(play.href);
-    return url.pathname === '/jouer/combat.html' && url.searchParams.get('jeu') === ${JSON.stringify(slug)}
+    const app = apps.find(a => a.id === selectedId);
+    return play.href === ${JSON.stringify(web)} && matchesAvailability(app, "Jouable en ligne")
+      && matchesAvailability(app, "À télécharger") && statusLabel(app) !== "Version locale"
       && new URL(backup.href).pathname.endsWith('.zip');
-  })()`, 'The fighting prototype has its own web reader and ZIP download: '+id);
+  })()`, 'Direct Vercel launch and alternative ZIP: '+id);
  }
- for (const id of ['the-eyes','dossier-curien','echos-de-la-greve','xeno-trials']) {
+ for (const id of ['the-eyes','dossier-curien']) {
   await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
   await verify(`(()=>{const a=apps.find(app=>app.id===${JSON.stringify(id)});const link=document.querySelector('#details a.primary-button');return link?.href===a.link && link.textContent.startsWith('Télécharger') && document.querySelector('#details').textContent.includes(a.launchInstructions)})()`, 'Confirmed local archive with instructions: '+id);
  }
  await browser.evaluate("selectApp('stargate-chevron')");
  await verify("!!document.querySelector('#details button.primary-button:disabled') && !document.querySelector('#details a.primary-button')",'Undistributed game does not expose a launch URL');
- await browser.evaluate("localStorage.setItem(storeKey,JSON.stringify([{id:'diva-pulse',name:'Ma bibliothèque de rythme',link:'https://github.com/darknigthmare/Diva-Pulse',accessPolicy:'local-download',status:'GitHub · téléchargement local'},{id:'ragtime-rumble',name:'Ragtime Rumble — Complete Tour',link:'https://ragtime-rumble-complete-tour.vercel.app'}]));localStorage.setItem(favoriteKey,JSON.stringify(['diva-pulse','ragtime-rumble']))");
+ await browser.evaluate("localStorage.setItem(storeKey,JSON.stringify([{id:'death-stranding-2d',link:'https://launcher-applications.vercel.app/assets/downloads/death-stranding-2d.zip',distributionLabel:'Télécharger le lanceur'},{id:'xion-operator-node',category:'Simulation'},{id:'souvenirs-retrouves',category:'Jeux'},{id:'diva-pulse',name:'Ma bibliothèque de rythme',link:'https://github.com/darknigthmare/Diva-Pulse',accessPolicy:'local-download',status:'GitHub · téléchargement local'},{id:'ragtime-rumble',name:'Ragtime Rumble — Complete Tour',link:'https://ragtime-rumble-complete-tour.vercel.app'}]));localStorage.setItem(favoriteKey,JSON.stringify(['diva-pulse','ragtime-rumble']))");
  await browser.call('Page.reload',{ignoreCache:true});
  await browser.waitFor("typeof apps!=='undefined' && illustrationsLoaded && apps.length===starterApps.length && nativeCoversLoaded");
+ await verify("apps.find(a=>a.id==='xion-operator-node').category==='Jeux' && apps.find(a=>a.id==='souvenirs-retrouves').category==='Applications'",'Saved cards migrate to their new drawer');
+ await browser.evaluate("selectApp('death-stranding-2d')");
+ await verify("details.querySelector('a.primary-button')?.href==='https://death-stranding-2d.vercel.app/' && details.querySelector('a.primary-button').textContent==='Jouer' && details.querySelector('a.download-alternative')?.href.endsWith('/death-stranding-2d.zip')", 'A saved launcher ZIP migrates to the web edition with a secondary download');
  await browser.evaluate("selectApp('diva-pulse')");
  await verify("apps.find(a=>a.id==='diva-pulse').name==='Ma bibliothèque de rythme' && favorites.has('diva-pulse') && !apps.find(a=>a.id==='diva-pulse').accessPolicy && document.querySelector('#details a.primary-button')?.href==='https://diva-pulse.vercel.app/'",'Old local-only saved card gains public play and preserves custom name and favorite');
  await verify("apps.find(a=>a.id==='ragtime-rumble').name==='Ragtime Rumble — Édition originale' && apps.find(a=>a.id==='ragtime-rumble').link==='https://ragtime-rumble.vercel.app/' && apps.find(a=>a.id==='ragtime-rumble-complete-tour').link!==apps.find(a=>a.id==='ragtime-rumble').link && favorites.has('ragtime-rumble')",'Former official Ragtime label and URL migrate without merging distinct editions');

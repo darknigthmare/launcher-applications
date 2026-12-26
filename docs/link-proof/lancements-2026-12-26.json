@@ -1,0 +1,77 @@
+{
+  "checkedAt": "2026-12-26T02:14:44Z",
+  "scope": "Six destinations Vercel de production vérifiées sans authentification par HTTP. Les parcours dans Chromium portent sur l’ouverture du jeu ou du mode, sans validation exhaustive des campagnes.",
+  "games": [
+    {
+      "id": "death-stranding-2d",
+      "url": "https://death-stranding-2d.vercel.app/",
+      "finalUrl": "https://death-stranding-2d.vercel.app/JOUER.html",
+      "title": "Death Stranding 2D · Production 0.57 · Commandes maîtrisées",
+      "http": 200,
+      "project": "death-stranding-2d",
+      "source": "https://github.com/darknigthmare/Death-Stranding-2D/commit/695c484c70405e083e8273e6d821c31260a6dc7d",
+      "tested": "Depuis l’accueil, le jeu charge JOUER.html. Nouvelle expédition affiche Préparation de l’expédition et le premier briefing."
+    },
+    {
+      "id": "echos-de-la-greve",
+      "url": "https://death-stranding-2d.vercel.app/modes/echos-de-la-greve/",
+      "finalUrl": "https://death-stranding-2d.vercel.app/modes/echos-de-la-greve/",
+      "title": "Échos de la Grève · Death Stranding 2D",
+      "http": 200,
+      "project": "death-stranding-2d",
+      "source": "https://github.com/darknigthmare/Death-Stranding-2D/commit/695c484c70405e083e8273e6d821c31260a6dc7d",
+      "tested": "Le menu propose les modes de combat. Jouer l’histoire ouvre la sélection des combattants avec Sam."
+    },
+    {
+      "id": "xeno-trials",
+      "url": "https://aliens-tantalus-frontier.vercel.app/xeno-trials",
+      "finalUrl": "https://aliens-tantalus-frontier.vercel.app/xeno-trials",
+      "title": "Xeno Trials",
+      "http": 200,
+      "project": "aliens-tantalus-frontier",
+      "source": "https://github.com/darknigthmare/aliens-tantalus-frontier/commit/77f51ec936c26032be80f0c65735933509c99f54",
+      "tested": "Ouvrir le terminal donne accès à MIRE, aux combattants et aux arènes. La page affiche 202 spécimens admis."
+    },
+    {
+      "id": "gear-of-wars-combats",
+      "url": "https://gear-of-wars-combats.vercel.app/",
+      "finalUrl": "https://gear-of-wars-combats.vercel.app/",
+      "title": "Gears of War Combats — Prototype",
+      "http": 200,
+      "project": "gear-of-wars-combats",
+      "source": "https://github.com/darknigthmare/gear-of-wars-combats/commit/176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+      "tested": "Le prototype V16 propose les trois rencontres du ZIP. Entrer dans l’arène démarre le duel Marcus contre RAAM. Le chronomètre et les points de vie évoluent."
+    },
+    {
+      "id": "halo-combats",
+      "url": "https://halo-combats.vercel.app/prototype/halo_combats_lab_v8.html",
+      "finalUrl": "https://halo-combats.vercel.app/prototype/halo_combats_lab_v8.html",
+      "title": "Halo Combats — Laboratoire V8",
+      "http": 200,
+      "project": "halo-combats",
+      "source": "https://github.com/darknigthmare/halo-combats-/commit/706960e7b70f0c07875271ebb3f852f6e8fdd859",
+      "tested": "Le laboratoire V8 propose l’entraînement, le duel contre IA et le Scarab. Sélection du duel et affichage de l’arène."
+    },
+    {
+      "id": "the-tower-descent",
+      "url": "https://the-tower-descent.vercel.app/",
+      "finalUrl": "https://the-tower-descent.vercel.app/",
+      "title": "The Tower Descent",
+      "http": 200,
+      "project": "the-tower-descent",
+      "source": "https://github.com/darknigthmare/The-Descents/commit/afe39bb2bab73d1dd33df9f7566e9386b4b0abba",
+      "tested": "Chargement complet du moteur Godot 4.7.2 et du paquet de jeu. Chromium initialise WebGL 2. Le paquet contient les scripts de l’île de Nacre, du prologue et du Belvédère.",
+      "resources": [
+        {
+          "url": "https://the-tower-descent.vercel.app/index.wasm",
+          "http": 200
+        },
+        {
+          "url": "https://the-tower-descent.vercel.app/index.pck",
+          "http": 200
+        }
+      ],
+      "edition": "Le paquet de la production Vercel contient 40 179 544 octets. L’archive Windows reste celle de l’édition Nacre 6."
+    }
+  ]
+}

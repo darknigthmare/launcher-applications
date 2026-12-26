@@ -199,7 +199,7 @@ const officialSyncFields = syncFieldDeclaration
   : [];
 assert(
   ["link", "status", "releaseState", "addedAt", "description", "pitch",
-    "accessPolicy", "mediaPendingReview"].every((field) => officialSyncFields.includes(field)),
+    "accessPolicy", "mediaPendingReview", "distributionLabel", "downloadUrl", "downloadLabel", "launchInstructions"].every((field) => officialSyncFields.includes(field)),
   "la migration locale synchronise les champs de publication officiels"
 );
 // Execute the real launcher hydration function in isolation with representative
@@ -356,7 +356,7 @@ assert(recoveredApps.length >= 14 && recoveredApps.length === pendingMediaApps.l
 assert(new Set(recoveredApps.map((app) => app.id)).size === recoveredApps.length,
   "les nouvelles fiches sont uniques");
 assert(apps.length === 140 + recoveredApps.length, "les 140 applications initiales sont complétées par tous les jeux retrouvés");
-assert(apps.filter((app) => app?.category === "Jeux").length === 127 + recoveredApps.length,
+assert(apps.filter((app) => app?.category === "Jeux").length === 133 + recoveredApps.length,
   "le nombre de jeux intègre les nouvelles fiches vérifiées");
 const connectedGames = new Map([
   ["diva-pulse", "Diva-Pulse"],
@@ -469,7 +469,9 @@ const trackedWaveIds = new Set([
   "spermatozoid-kart-omega",
   "riff-rush",
   "tempo-bounty-hunter",
-  "the-interview"
+  "the-interview",
+  "abyssarium-invocation",
+  "rails-girls-vs-zombie"
 ]);
 for (const id of trackedWaveIds) {
   const app = apps.find((entry) => entry?.id === id);
@@ -824,11 +826,28 @@ const combatProof = JSON.parse(await readFile(path.join(root, "docs/link-proof/c
 for (const [id, record] of Object.entries(combatProof).filter(([, item]) => item.portableKit)) {
   const kit = record.portableKit;
   const app = apps.find(item => item.id === id);
-  assert(app?.link === "https://launcher-applications.vercel.app/" + kit.path &&
+  assert(app?.downloadUrl === kit.path && Boolean(app.downloadLabel) && !app.distributionLabel &&
+    new URL(app.link).hostname.endsWith(".vercel.app") &&
     /^[a-f0-9]{40}$/.test(kit.revision) && kit.entry.endsWith(".html"),
     `distribution locale épinglée : ${id}`);
   assert(createHash("sha256").update(await readFile(path.join(root, kit.path))).digest("hex") === kit.zipSha256,
     `empreinte du lanceur distribué : ${id}`);
+}
+const webEditions = JSON.parse(await readFile(path.join(root, "docs/link-proof/lancements-2026-12-26.json"), "utf8"));
+assert(new Set(webEditions.games.map(game => game.id)).size === 6, "six accès Vercel documentés");
+for (const game of webEditions.games) {
+  const app = apps.find(item => item.id === game.id);
+  const url = new URL(game.url);
+  assert(app && app.link === game.url && !app.distributionLabel && !app.accessPolicy &&
+    app.downloadLabel && app.downloadUrl && url.origin === "https://" + game.project + ".vercel.app" &&
+    new URL(game.finalUrl).origin === url.origin && game.http === 200 && game.tested && game.title,
+    "accès web direct et téléchargement distinct pour " + game.id);
+}
+const additions = JSON.parse(await readFile(path.join(root, "docs/link-proof/jeux-2026-12-26.json"), "utf8"));
+for (const record of additions.additions) {
+  const app = apps.find(item => item.id === record.id);
+  assert(trackedWaveIds.has(record.id) && record.source.startsWith(app?.sourceRepository + "/blob/") &&
+    app.name === record.name, "provenance de la nouvelle fiche " + record.id);
 }
 const portableGears = combatProof["public-distribution"]["gear-of-wars-combats"];
 assert(createHash("sha256").update(await readFile(path.join(root, portableGears.zip))).digest("hex") === portableGears.zipSha256,
@@ -1616,7 +1635,7 @@ for (const game of upcomingConfig?.games || []) {
 }
 assert(
   configuredUpcomingIds.size === trackedWaveIds.size && [...trackedWaveIds].every((id) => configuredUpcomingIds.has(id)),
-  "la configuration upcoming couvre exactement les huit jeux suivis"
+  "la configuration upcoming couvre exactement les dix jeux suivis"
 );
 assert(await exists("scripts/sync-upcoming-games.mjs"), "le script de synchronisation upcoming existe");
 assert(await exists(".github/workflows/sync-upcoming-games.yml"), "le workflow de synchronisation upcoming existe");
@@ -1664,8 +1683,8 @@ for (const asset of appShell) {
 assert(appShell.includes("/assets/openai-art-manifest.json"), "le manifeste OpenAI fait partie du shell hors ligne");
 assert(appShell.includes("/assets/illustration-manifest.json"), "la revue des nouvelles illustrations fait partie du shell hors ligne");
 assert(appShellBytes <= 5 * 1024 * 1024, "le préchargement APP_SHELL reste inférieur à 5 Mo");
-assert(serviceWorker.includes('const CACHE_NAME = "launcher-shell-v39"'), "le cache applicatif v1.22 utilise launcher-shell-v39");
-assert(serviceWorker.includes('const RUNTIME_CACHE = "launcher-media-runtime-v7"'), "le cache média renouvelé utilise launcher-media-runtime-v7");
+assert(serviceWorker.includes('const CACHE_NAME = "launcher-shell-v40"'), "le cache applicatif v1.23 utilise launcher-shell-v40");
+assert(serviceWorker.includes('const RUNTIME_CACHE = "launcher-media-runtime-v8"'), "le cache média renouvelé utilise launcher-media-runtime-v8");
 assert(serviceWorker.includes("const MAX_RUNTIME_ENTRIES = 120"), "le cache média différé est borné");
 const mediaRuleMatch = serviceWorker.match(/if\s*\((\/(?:\\.|[^/\n])+\/[a-z]*)\.test\(url\.pathname\)\)/);
 let mediaRule = null;

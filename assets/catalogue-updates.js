@@ -1,5 +1,16 @@
 window.LAUNCHER_RELEASES = [
   {
+    "version": "1.23.0",
+    "date": "2026-12-26",
+    "title": "Deux tiroirs et six accès directs",
+    "highlights": [
+      "Dans Tous, ouvre Jeux ou Applications. Chaque tiroir indique le nombre de résultats de ta recherche.",
+      "Découvre deux jeux en préparation. Invoque les créatures d’ABYSSARIUM ou défends le réseau d’Elysium dans DEAD SIEGE.",
+      "Joue directement dans le navigateur à Death Stranding 2D, Échos de la Grève, Xeno Trials, Gears of War Combats, Halo Combats et The Tower Descent. Leurs téléchargements restent disponibles."
+    ],
+    "appIds": ["abyssarium-invocation", "rails-girls-vs-zombie", "death-stranding-2d", "echos-de-la-greve", "xeno-trials", "gear-of-wars-combats", "halo-combats", "the-tower-descent"]
+  },
+  {
     "version": "1.22.0",
     "date": "2026-12-15",
     "title": "Deux jeux en préparation et de nouvelles galeries",
