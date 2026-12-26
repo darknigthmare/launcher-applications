@@ -1,6 +1,14 @@
 # Mon Launcher
 
-Version du dépôt **1.22.0** · **179 fiches, dont 166 dans la collection Jeux** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
+Version du dépôt **1.23.0** · **181 fiches, dont 174 jeux et 7 applications** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
+
+## Version 1.23 — Jeux et applications (26 décembre 2026)
+
+La vue [Tous](https://launcher-applications.vercel.app/) ouvre le tiroir Jeux par défaut. Le tiroir [Applications](https://launcher-applications.vercel.app/?tiroir=applications) regroupe les outils, la console C&A et le musée Souvenirs Retrouvés. Les compteurs tiennent compte de la recherche et des filtres. Un lien de fiche ouvre directement le bon tiroir et la bonne page.
+
+[ABYSSARIUM — Invocation](https://launcher-applications.vercel.app/?fiche=abyssarium-invocation) et [RailsGirlsVSZombie — DEAD SIEGE](https://launcher-applications.vercel.app/?fiche=rails-girls-vs-zombie) sont [en préparation](docs/link-proof/jeux-2026-12-26.json). Le bouton Jouer attend une adresse publique vérifiée.
+
+Les [six accès Vercel contrôlés](docs/link-proof/lancements-2026-12-26.json) ouvrent Death Stranding 2D, Échos de la Grève, Xeno Trials, Gears of War Combats, le laboratoire V8 de Halo Combats et The Tower Descent. Les téléchargements restent accessibles sur chaque fiche. THE EYES et Dossier Curien restent disponibles par téléchargement pour Windows et Godot respectivement.
 
 ## Version 1.22 — Galeries et archives visuelles (15 décembre 2026)
 

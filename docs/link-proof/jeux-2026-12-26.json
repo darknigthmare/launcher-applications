@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-26",
+  "additions": [
+    {
+      "id": "abyssarium-invocation",
+      "name": "ABYSSARIUM — Invocation",
+      "source": "https://github.com/darknigthmare/Invocation/blob/f6655787bdd9738a6d96e1812f05aa9fb8419650/docs/GAME_DESIGN.md",
+      "state": "upcoming",
+      "evidence": "La bible décrit la demeure, les cercles et le bestiaire. Le README indique que le jeu est en préproduction. Aucun lancement web public vérifié."
+    },
+    {
+      "id": "rails-girls-vs-zombie",
+      "name": "RailsGirlsVSZombie — DEAD SIEGE",
+      "source": "https://github.com/darknigthmare/RailsGirlsVSZombie/blob/d5df2f9e8ff784dd7fac99a107e38681f42d362f/README.md",
+      "design": "https://github.com/darknigthmare/RailsGirlsVSZombie/blob/d5df2f9e8ff784dd7fac99a107e38681f42d362f/docs/bible/02-classic-siege.md",
+      "state": "upcoming",
+      "evidence": "Le dépôt public contient la version 0.80 du jeu WebGL 2. Aucune adresse de production publique vérifiée."
+    }
+  ]
+}

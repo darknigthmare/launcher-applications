@@ -9,6 +9,8 @@
     {"id":"spermatozoid-kart-omega","githubRepos":["sperm-rush-genesis-grand-prix"],"vercelProjects":["sperm-rush-genesis-grand-prix"],"publicCandidates":["https://sperm-rush-genesis-grand-prix.vercel.app"]},
     {"id":"riff-rush","githubRepos":["riff-rush"],"vercelProjects":["riff-rush"],"publicCandidates":["https://riff-rush-nu.vercel.app"]},
     {"id":"tempo-bounty-hunter","githubRepos":["TempoBountyHunter"],"vercelProjects":["tempo-bounty-hunter","tempobountyhunter"],"publicCandidates":["https://tempo-bounty-hunter.vercel.app","https://tempobountyhunter.vercel.app"]},
-    {"id":"the-interview","githubRepos":["TheInterview"],"vercelProjects":["the-interview","theinterview"],"publicCandidates":["https://the-interview.vercel.app","https://theinterview.vercel.app"]}
+    {"id":"the-interview","githubRepos":["TheInterview"],"vercelProjects":["the-interview","theinterview"],"publicCandidates":["https://the-interview.vercel.app","https://theinterview.vercel.app"]},
+    {"id":"abyssarium-invocation","githubRepos":["Invocation"],"vercelProjects":["invocation","abyssarium-invocation"],"publicCandidates":["https://invocation.vercel.app","https://abyssarium-invocation.vercel.app"]},
+    {"id":"rails-girls-vs-zombie","githubRepos":["RailsGirlsVSZombie"],"vercelProjects":["rails-girls-vs-zombie","railsgirlsvszombie","dead-siege"],"publicCandidates":["https://rails-girls-vs-zombie.vercel.app","https://railsgirlsvszombie.vercel.app","https://dead-siege.vercel.app"]}
   ]
 }

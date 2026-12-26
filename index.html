@@ -559,6 +559,64 @@
       cursor: pointer;
     }
     .back-to-card { display: none; }
+    .catalogue-drawers:not([hidden]) {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .drawer-toggle {
+      --tint: #83d8ff;
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #191e24;
+      color: var(--text);
+      font-weight: 650;
+      cursor: pointer;
+    }
+    .drawer-toggle[data-drawer="Jeux"] { --tint: #ff9188; }
+    .drawer-toggle[aria-expanded="true"] {
+      background: color-mix(in srgb, var(--tint) 11%, #15191e);
+      border-color: color-mix(in srgb, var(--tint) 64%, transparent);
+    }
+    .drawer-toggle:hover:enabled { border-color: var(--tint); }
+    .drawer-toggle:disabled { opacity: .56; cursor: default; }
+    .drawer-toggle svg { color: var(--tint); flex: none; }
+    .drawer-toggle .drawer-count {
+      padding: 3px 8px;
+      margin-right: auto;
+      background: #ffffff10;
+      border-radius: 12px;
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+      font-size: .82rem;
+    }
+    .drawer-toggle::after {
+      content: "";
+      flex: none;
+      width: 7px;
+      height: 7px;
+      margin-right: 3px;
+      border: solid currentColor;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg) translate(-1px, -1px);
+    }
+    .drawer-toggle[aria-expanded="true"]::after { transform: rotate(225deg) translate(-1px, -1px); }
+    @media (max-width: 600px) {
+      .catalogue-drawers:not([hidden]) { gap: 6px; grid-template-columns: auto 1fr; }
+      .drawer-toggle { gap: 6px; font-size: .9rem; padding: 8px 10px; min-height: 46px; }
+      .drawer-toggle .drawer-count { padding-inline: 5px; }
+      .drawer-toggle svg { display: none; }
+    }
+    @media (max-width: 365px) {
+      .catalogue-drawers:not([hidden]) { grid-template-columns: 1fr; }
+    }
     .grid > .empty { grid-column: 1 / -1; }
     .catalogue-pages:not([hidden]) {
       display: flex;
@@ -647,6 +705,14 @@
       letter-spacing: .13em;
       background: repeating-linear-gradient(115deg, transparent 0 16px, #62ecc514 17px 18px),
         linear-gradient(120deg, #164442, #091c28 60%, #214944);
+    }
+    .concept-title.abyssarium {
+      color: #e5d6ff;
+      background: radial-gradient(circle, #422666, #160e2c 60%, #090713);
+    }
+    .concept-title.siege {
+      color: #ffdab9;
+      background: repeating-linear-gradient(130deg, #0002 0 8px, transparent 8px 18px), #502419;
     }
     .concept-title.interview {
       color: #ffe4cd;
@@ -1470,9 +1536,27 @@
           <button type="button" id="clearFilters">Effacer les filtres</button>
         </div>
       </div>
-      <nav class="catalogue-pages" aria-label="Pages du catalogue" hidden></nav>
-      <div class="grid" id="appGrid"></div>
-      <nav class="catalogue-pages" aria-label="Pages du catalogue en bas de liste" hidden></nav>
+      <div class="catalogue-drawers" id="catalogueDrawers" role="group" aria-label="Tiroirs du catalogue" hidden>
+        <button type="button" class="drawer-toggle" id="gamesDrawer" data-drawer="Jeux" aria-controls="drawerPanel" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <path d="M7 6h10c2 0 3 2 3.5 4l1.2 6a2.6 2.6 0 0 1-4.4 2.3L14 15H10l-3.3 3.3A2.6 2.6 0 0 1 2.3 16l1.2-6C4 8 5 6 7 6Z"/>
+            <path d="M6 11h4m-2-2v4m7-1h.1M18 10h.1"/>
+          </svg>
+          Jeux <span class="drawer-count"></span>
+        </button>
+        <button type="button" class="drawer-toggle" id="appsDrawer" data-drawer="Applications" aria-controls="drawerPanel" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>
+          </svg>
+          Applications <span class="drawer-count"></span>
+        </button>
+      </div>
+      <div id="drawerPanel" role="region" aria-labelledby="viewTitle">
+        <nav class="catalogue-pages" aria-label="Pages du catalogue" hidden></nav>
+        <div class="grid" id="appGrid"></div>
+        <nav class="catalogue-pages" aria-label="Pages du catalogue en bas de liste" hidden></nav>
+      </div>
     </section>
 
     <aside class="details" id="details" tabindex="-1" aria-label="Détails de l'application"></aside>
@@ -1616,6 +1700,21 @@
   <script>
     const starterApps = [
       {
+        id: "souvenirs-retrouves",
+        name: "Souvenirs Retrouvés",
+        category: "Applications",
+        description: "Parcours un musée d’objets et de produits disparus. Examine-les en trois dimensions, manipule-les et consigne les souvenirs qu’ils font revenir.",
+        pitch: "Retrouve un objet oublié et laisse remonter le souvenir qui l’accompagne.",
+        tags: ["Musée interactif", "Nostalgie", "Collection", "3D"],
+        icon: "SR",
+        link: "https://souvenirs-retrouves.vercel.app",
+        status: "Vercel",
+        accent: "#e949e9",
+        presentation: "assets/presentations/souvenirs-retrouves.webp",
+        image: "assets/previews/souvenirs-retrouves.webp",
+        formerCategory: "Jeux"
+      },
+      {
         id: "adhd-rpg",
         name: "NeuroQuest",
         category: "Applications",
@@ -1647,7 +1746,8 @@
       {
         id: "cainos",
         name: "C&A Mainframe Console",
-        category: "Simulation",
+        category: "Applications",
+        formerCategory: "Simulation",
         description: "Une fois la console C&A calibrée, fouille les courriels et les journaux du système. Relance la simulation pour guider Pomni vers la sortie ou prendre les commandes du service chez Spudsy’s. L’icône Circus Combat ouvre aussi la scène d’Encore.",
         pitch: "Dans les archives de C&A, même les épisodes du Cirque sont des programmes que tu peux relancer.",
         tags: ["Terminal", "Archives", "Simulation", "Digital Circus"],
@@ -1732,7 +1832,12 @@
       {
         id: "xenomorph-tamagotchi",
         name: "MU/TH/UR 6000",
-        category: "Simulation",
+        category: "Jeux",
+        formerCategory: "Simulation",
+        playStyle: "Gestion de colonie et recherche",
+        gameKind: "Fan games",
+        baseGame: "Alien",
+        genre: "Gestion & simulation",
         description: "Choisis ton affectation chez Weyland-Yutani, de LV-426 à la station Sevastopol. Depuis le terminal MU/TH/UR, répartis les moyens de la colonie entre les expéditions, la recherche et la surveillance du spécimen.",
         pitch: "La Compagnie veut ses résultats. La colonie voudrait garder le spécimen sous contrôle.",
         tags: ["Alien", "Weyland-Yutani", "Terminal", "Gestion", "Horreur"],
@@ -1776,7 +1881,12 @@
       {
         id: "apertire-enrichment-os",
         name: "Aperture Enrichment OS",
-        category: "Simulation",
+        category: "Jeux",
+        formerCategory: "Simulation",
+        playStyle: "Simulation de laboratoire",
+        gameKind: "Fan games",
+        baseGame: "Portal",
+        genre: "Gestion & simulation",
         description: "Depuis le noyau central d’Aperture Science, modifie la géométrie des chambres et lance une simulation. Suis les essais des cobayes et des androïdes en gardant un œil sur les diagnostics du réacteur.",
         pitch: "La console attend ton prochain ordre. Le laboratoire, lui, reste étrangement calme.",
         tags: ["Laboratoire", "Sci-fi", "Simulation", "Interface"],
@@ -1790,7 +1900,12 @@
       {
         id: "umbrella-hive-manager",
         name: "Red Queen Hive OS",
-        category: "Simulation",
+        category: "Jeux",
+        formerCategory: "Simulation",
+        playStyle: "Gestion et confinement souterrain",
+        gameKind: "Fan games",
+        baseGame: "Resident Evil",
+        genre: "Gestion & simulation",
         description: "Choisis la ville sous laquelle Umbrella a dissimulé la Ruche. Sur le plan de la Reine Rouge, surveille les secteurs et répartis ton budget entre les laboratoires et le confinement. Une fuite mettrait en danger la ville entière.",
         pitch: "En surface, la ville s’éveille. Sous ses rues, la Reine Rouge attend tes ordres.",
         tags: ["Umbrella", "Red Queen", "Horreur", "Gestion"],
@@ -1819,7 +1934,12 @@
       {
         id: "combine-administrator-simulator",
         name: "Combine Administrator Simulator",
-        category: "Simulation",
+        category: "Jeux",
+        formerCategory: "Simulation",
+        playStyle: "Gestion de cité et décisions",
+        gameKind: "Fan games",
+        baseGame: "Half-Life",
+        genre: "Gestion & simulation",
         description: "La Citadelle exige ses quotas. Chaque matin, tu disposes d’un nombre limité d’ordres pour répartir les rations, maintenir la production et contenir les incursions de Xen. Pendant ce temps, le réseau Lambda s’organise dans ta cité.",
         pitch: "La Citadelle lira ton rapport. Les habitants, eux, compteront les rations.",
         tags: ["Half-Life", "Administration", "Simulation", "Décisions"],
@@ -1848,7 +1968,10 @@
       {
         id: "spinframe",
         name: "SpinFrame",
-        category: "Création",
+        category: "Jeux",
+        formerCategory: "Création",
+        playStyle: "Jeu de dessin sur disque rotatif",
+        genre: "Rythme & arcade",
         description: "Garde la pointe du crayon immobile sur le disque en rotation pour tracer un cercle. Déplace-la lentement pour dessiner une spirale, puis superpose les traits et anime ta rosace.",
         pitch: "La table tourne. Un petit mouvement du poignet suffit à changer tout le motif.",
         tags: ["Dessin", "Animation", "Rythme", "Création"],
@@ -1998,7 +2121,10 @@
       {
         id: "chroma-forge",
         name: "Chroma Forge",
-        category: "Création",
+        category: "Jeux",
+        formerCategory: "Création",
+        playStyle: "Puzzle de mélange de couleurs",
+        genre: "Puzzle & cartes",
         description: "Une commande arrive à l’atelier avec un échantillon de couleur. Retrouve la nuance en dosant tes pigments, conserve la recette et compose tes propres palettes.",
         pitch: "Une pointe de bleu de plus, et ta commande est prête.",
         tags: ["Couleur", "Création", "Atelier", "Collection"],
@@ -2058,7 +2184,12 @@
       {
         id: "xion-operator-node",
         name: "XION // Operator Node",
-        category: "Simulation",
+        category: "Jeux",
+        formerCategory: "Simulation",
+        playStyle: "Infiltration et gestion d’équipage",
+        gameKind: "Fan games",
+        baseGame: "Matrix",
+        genre: "Stratégie & tactique",
         description: "Un signal résiduel vient de surgir en D-09. À bord de l’Aletheia, veille sur l’équipage et repère les lignes de sortie. Dans le Voile, évite les Arbitres et rejoins le téléphone avant que les Machines ne localisent le vaisseau.",
         pitch: "Le vaisseau doit rester invisible jusqu’au retour du dernier opératif.",
         tags: ["Matrix", "Infiltration", "Équipage", "Simulation"],
@@ -2422,6 +2553,7 @@
     const OFFICIAL_SYNC_FIELDS = ["link", "distributionLabel", "launchInstructions", "includedModes", "hostGameId", "parentGameId", "genre", "playStyle", "downloadUrl", "downloadLabel", "status", "releaseState", "addedAt", "description", "pitch", "accessPolicy", "mediaPendingReview"];
     // Only replace known obsolete official media paths: preserve intentional local customizations.
     const PREVIOUS_GAME_TAGS = {
+      "souvenirs-retrouves": ["Jeu original", "Gestion & simulation", "Aventure", "Collection", "3D"],
       "adhd-rpg": ["RPG", "Productivite", "Focus", "Prototype"],
       "cainos": ["Terminal", "Lore", "Simulation", "Horreur"],
       "can-i-eat-it": ["OCR", "Menu", "Sante", "Voyage"],
@@ -2536,6 +2668,10 @@
     const catalogueMenu = document.querySelector(".catalogue-menu");
     const sidebarFilters = document.getElementById("sidebarFilters");
     const compactSidebar = window.matchMedia("(max-width: 760px)");
+    const drawerButtons = document.getElementById("catalogueDrawers");
+    const drawerPanel = document.getElementById("drawerPanel");
+    let activeDrawer = "Jeux";
+    let drawerClosed = false;
     const PAGE_SIZE = 24;
     const pageControls = document.querySelectorAll(".catalogue-pages");
     const frenchNames = new Intl.Collator("fr", { sensitivity: "base", numeric: true });
@@ -2745,6 +2881,11 @@
           const starter = starterById.get(String(clean.id));
           if (!starter) return normalizeApp(clean);
           const synchronized = { ...clean };
+          if (starter.formerCategory && clean.category === starter.formerCategory) {
+            synchronized.category = starter.category;
+            synchronized.gameKind = starter.gameKind || "";
+            synchronized.baseGame = starter.baseGame || "";
+          }
           if (Object.hasOwn(PREVIOUS_GAME_TAGS, clean.id) &&
               JSON.stringify(clean.tags) === JSON.stringify(PREVIOUS_GAME_TAGS[clean.id])) {
             synchronized.tags = starter.tags;
@@ -2833,6 +2974,8 @@
     }
 
     function conceptTitle(app) {
+      if (app.id === "abyssarium-invocation") return '<span class="concept-title abyssarium" aria-hidden="true">ABYSSARIUM<br>INVOCATION</span>';
+      if (app.id === "rails-girls-vs-zombie") return '<span class="concept-title siege" aria-hidden="true">DEAD SIEGE</span>';
       if (app.id === "the-interview") return '<span class="concept-title interview" aria-hidden="true">THE INTERVIEW</span>';
       if (app.id === "tempo-bounty-hunter") return '<span class="concept-title" aria-hidden="true">TEMPO<br>BOUNTY HUNTER</span>';
       return "";
@@ -3262,13 +3405,47 @@
       }
     }
 
+    function drawerFor(app) {
+      return app.category === "Jeux" ? "Jeux" : "Applications";
+    }
+
+    function renderDrawers(matches, revealId) {
+      drawerButtons.hidden = activeCategory !== "Tous";
+      drawerPanel.hidden = false;
+      drawerPanel.setAttribute("aria-labelledby", "viewTitle");
+      if (drawerButtons.hidden) return matches;
+
+      // Split before pagination. A direct link always opens its own drawer.
+      const groups = { Jeux: [], Applications: [] };
+      for (const app of matches) groups[drawerFor(app)].push(app);
+      const target = revealId && matches.find(app => app.id === revealId);
+      if (target) activeDrawer = drawerFor(target);
+      if (matches.length && !groups[activeDrawer].length) activeDrawer = drawerFor(matches[0]);
+      drawerPanel.hidden = drawerClosed && matches.length > 0;
+      for (const button of drawerButtons.querySelectorAll("[data-drawer]")) {
+        const name = button.dataset.drawer;
+        const count = groups[name].length;
+        const open = count > 0 && name === activeDrawer && !drawerClosed;
+        button.querySelector(".drawer-count").textContent = count;
+        button.disabled = !count;
+        button.setAttribute("aria-expanded", String(open));
+        if (open) drawerPanel.setAttribute("aria-labelledby", button.id);
+      }
+      return groups[activeDrawer];
+    }
+
     function renderGrid({ revealId } = {}) {
       const candidates = catalogueCandidates();
       renderAvailabilityFilters(candidates);
-      const visibleApps = filteredApps(candidates);
+      const matches = filteredApps(candidates);
       const view = JSON.stringify([activeCategory, activeGameKind, activeGameGenre, activeUniverse, activeTag,
         activeAvailability, searchInput.value.trim(), sortMode]);
-      if (previousView !== null && previousView !== view) cataloguePage = 1;
+      if (previousView !== null && previousView !== view) {
+        cataloguePage = 1;
+        drawerClosed = false;
+      }
+      if (revealId) drawerClosed = false;
+      const visibleApps = renderDrawers(matches, revealId);
       previousView = view;
       const match = revealId ? visibleApps.findIndex((app) => app.id === revealId) : -1;
       if (match >= 0) cataloguePage = Math.floor(match / PAGE_SIZE) + 1;
@@ -3291,7 +3468,11 @@
       const gamesOnly = activeCategory === "Jeux" || activeGameGenre !== "Tous" || activeUniverse !== "Tous";
       const noun = gamesOnly ? (visibleApps.length > 1 ? "jeux" : "jeu") : (visibleApps.length > 1 ? "fiches" : "fiche");
       const range = pageCount > 1 ? `${start + 1} à ${start + pageApps.length} sur ` : "";
-      resultCount.textContent = `${range}${visibleApps.length} ${noun}${availabilityStatus}${popularityStatus}`;
+      const count = activeCategory === "Tous"
+        ? `${matches.length} ${matches.length === 1 ? "fiche" : "fiches"}` +
+          (range && !drawerClosed ? ` · ${activeDrawer} ${range}${visibleApps.length}` : "")
+        : `${range}${visibleApps.length} ${noun}`;
+      resultCount.textContent = count + availabilityStatus + popularityStatus;
       const baseViewTitle = activeCategory === "Tous"
         ? "Le catalogue"
         : activeCategory === "Jeux"
@@ -3903,6 +4084,7 @@
     function restoreBrowseView() {
       const params = new URLSearchParams(location.search);
       const collection = params.get("collection");
+      if (params.get("tiroir") === "applications") activeDrawer = "Applications";
       const kind = params.get("typeJeu");
       if (["Favoris", ...apps.map((app) => app.category)].includes(collection)) activeCategory = collection;
       if (activeCategory === "Jeux" && GAME_KINDS.includes(kind)) activeGameKind = kind;
@@ -3928,6 +4110,7 @@
         else url.searchParams.delete("fiche");
       }
       const state = {
+        tiroir: activeCategory === "Tous" && activeDrawer === "Applications" ? "applications" : "",
         collection: activeCategory, typeJeu: activeGameKind, genre: activeGameGenre, univers: activeUniverse,
         tag: activeTag, disponibilite: activeAvailability, recherche: searchInput.value.trim(),
         tri: sortMode === "featured" ? "" : sortMode, page: cataloguePage > 1 ? String(cataloguePage) : ""
@@ -4153,6 +4336,15 @@
       availabilityFilter.querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true });
     });
 
+    drawerButtons.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-drawer]");
+      if (!button || button.disabled) return;
+      drawerClosed = button.getAttribute("aria-expanded") === "true";
+      if (activeDrawer !== button.dataset.drawer) cataloguePage = 1;
+      activeDrawer = button.dataset.drawer;
+      renderGrid();
+    });
+
     grid.addEventListener("mouseover", (event) => {
       const card = event.target.closest(".app-card");
       if (!card) return;
@@ -4201,6 +4393,7 @@
 
     details.addEventListener("click", (event) => {
       if (event.target.closest("[data-back-to-card]")) {
+        if (drawerPanel.hidden) selectApp(selectedId);
         const card = grid.querySelector(".app-card.active .card-select");
         card?.focus({ preventScroll: true });
         card?.scrollIntoView({ block: "center" });
@@ -4334,7 +4527,7 @@
     });
 
     document.getElementById("randomButton").addEventListener("click", () => {
-      const visibleApps = filteredApps();
+      const visibleApps = filteredApps().filter(app => activeCategory !== "Tous" || drawerFor(app) === activeDrawer);
       const randomApp = visibleApps[Math.floor(Math.random() * visibleApps.length)];
       if (!randomApp) return;
       selectApp(randomApp.id, true);
