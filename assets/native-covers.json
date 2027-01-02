@@ -3506,6 +3506,266 @@
           ]
         }
       ]
+    },
+    {
+      "id": "survival-from-the-dead",
+      "asset": "assets/covers/survival-from-the-dead.webp",
+      "label": "Écran d’accueil · Massilia en feu sous les parachutes",
+      "type": "interface",
+      "source": "https://survival-from-the-dead.vercel.app/",
+      "captureDate": "2027-01-02",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+      "captureVersion": "0.19",
+      "captureSha256": "4c9fd35379d69db21b44b8f113c2cf557fd9d5c6d7dffcb06b8effe624a1e057",
+      "sha256": "a748a6ffba760c8b5bd24a05af9872a7b0d169e2be293448db3ffb49ea9f8f80",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/survival-from-the-dead/01-en-jeu.webp",
+          "label": "L’AC-130J en approche du port de Massilia",
+          "type": "gameplay",
+          "source": "https://survival-from-the-dead.vercel.app/",
+          "captureDate": "2027-01-02",
+          "nativeDimensions": [
+            1280,
+            720
+          ],
+          "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+          "captureVersion": "0.19",
+          "captureSha256": "759d70546ecccee9ea5ff07e13205bffcf92a47b52dd2596bc2d220f7d7956ae",
+          "sha256": "3326a5c910bb74ee7398fc4062b02822cf7592302edf9d33edcaba8c49fb7139"
+        }
+      ]
+    },
+    {
+      "id": "dead-world",
+      "asset": "assets/covers/dead-world.webp",
+      "label": "Écran d’accueil · un mort contre la vitre du bus",
+      "type": "interface",
+      "source": "https://dead-world-one.vercel.app/",
+      "captureDate": "2027-01-02",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+      "captureVersion": "0.8.0",
+      "captureSha256": "7261931f9c459236085234bcdb1ddfc2f405cab7a622f63c970accfe4b1c5a59",
+      "sha256": "fc2137d64c04bdb35cfd43d6d240f97f03319c5b06008d48716a371f9dfafcd7",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/dead-world/01-en-jeu.webp",
+          "label": "Aubagne · choix du départ sur le plan du quartier · © IGN 2026 · © OpenStreetMap",
+          "type": "interface",
+          "source": "https://dead-world-one.vercel.app/",
+          "captureDate": "2027-01-02",
+          "nativeDimensions": [
+            1280,
+            720
+          ],
+          "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+          "captureVersion": "0.8.0",
+          "captureSha256": "b5a84944d306af5ae1100709f845c5cd62640584ae491b407cf35d3cef263133",
+          "sha256": "cba7906ffada2f016817191457b81a61216d979924ec33bb018ec5c706058517"
+        }
+      ]
+    },
+    {
+      "id": "sector-zero",
+      "asset": "assets/covers/sector-zero.webp",
+      "label": "Écran d’accueil · le pupitre face au couloir",
+      "type": "interface",
+      "source": "https://thehive-sector-zero.vercel.app/",
+      "captureDate": "2027-01-02",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+      "captureSha256": "d7953ec29b03bf441baac245dd37d1db5980159a2af14b1736c4fd9cf0cbbb4e",
+      "sha256": "d1af39893bf9277104edbefa2234220b6dfc21cd9215f2332464402392d0d96d",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/sector-zero/01-en-jeu.webp",
+          "label": "Le couloir en survie directe, première seconde",
+          "type": "gameplay",
+          "source": "https://thehive-sector-zero.vercel.app/",
+          "captureDate": "2027-01-02",
+          "nativeDimensions": [
+            1280,
+            720
+          ],
+          "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+          "captureSha256": "b2c4af1e2f1004ba1c02ee98a9314c8cd34d14c84a12b4eeeb19d612f86ab135",
+          "sha256": "dd075732222a499d4ed4264bc5490ce8897a891286746da85384b971f1581884"
+        }
+      ]
+    },
+    {
+      "id": "vrmania",
+      "asset": "assets/covers/vrmania.webp",
+      "label": "Écran d’accueil · Tokyo Arcade",
+      "type": "interface",
+      "source": "https://vrmania.vercel.app/",
+      "captureDate": "2027-01-02",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+      "captureVersion": "0.5",
+      "captureSha256": "51e8ebf2ad94be83ea302c7b3146790e5ac7c406f58225dbabdcb1947698dfc8",
+      "sha256": "ace37e35c94e5e251585f164e9c1b136c191d52227ac273c0cb8d90215693f62",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/vrmania/01-en-jeu.webp",
+          "label": "Jour 1 · Jun t’accueille à Akihabara",
+          "type": "interface",
+          "source": "https://vrmania.vercel.app/",
+          "captureDate": "2027-01-02",
+          "nativeDimensions": [
+            1280,
+            720
+          ],
+          "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+          "captureVersion": "0.5",
+          "captureSha256": "134ac175c76ec42938559b0d0293ffb2d48c574295ed89d6be0110d91511c5dd",
+          "sha256": "25488dd219fd30677fc786095ce191b43f94f25a62f51b569f9d53260ad06656"
+        }
+      ]
+    },
+    {
+      "id": "space-baby-in-disguise",
+      "asset": "assets/covers/space-baby-in-disguise.webp",
+      "label": "Écran d’accueil · Milo aux commandes de Martin",
+      "type": "interface",
+      "source": "https://space-baby-in-disguise.vercel.app/",
+      "captureDate": "2027-01-02",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+      "captureVersion": "0.2.0",
+      "captureSha256": "2a7759372568c69f22c9da1ccaa8864d99ed06bde96fe7b1384128792350ab13",
+      "sha256": "9e44b7e38dc060628bb826a9022db3dc4ec00ee7bd9202889083bf1450e93d01",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/space-baby-in-disguise/01-en-jeu.webp",
+          "label": "Mission 03 · deux cafés à préparer depuis le cockpit",
+          "type": "gameplay",
+          "source": "https://space-baby-in-disguise.vercel.app/",
+          "captureDate": "2027-01-02",
+          "nativeDimensions": [
+            1280,
+            720
+          ],
+          "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+          "captureVersion": "0.2.0",
+          "captureSha256": "0de34276a66189bbd8db84f09c4dd6fa241daff153446e07b1f6be668bf9ae8f",
+          "sha256": "ea14fd4bfe90ba8932c42dc4074f59f645a63fbcf4403b29114da4d8ce16763e"
+        }
+      ]
+    },
+    {
+      "id": "iron-crew",
+      "asset": "assets/covers/iron-crew.webp",
+      "label": "Écran d’accueil · le Bélier dans la boue",
+      "type": "interface",
+      "source": "https://iron-crew-tau.vercel.app/",
+      "captureDate": "2027-01-02",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+      "captureVersion": "0.12.0",
+      "captureSha256": "421e25727bc718be0cc7c0c10a43652b535a87c6952de9afc41a85a44fa3afef",
+      "sha256": "5d038b5313259273dfba16a386607cb7d6e26104471b2e32a1f3cab98c6650a9",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/iron-crew/01-en-jeu.webp",
+          "label": "Opération Iris · préparation de la route au Val d’Orne",
+          "type": "interface",
+          "source": "https://iron-crew-tau.vercel.app/",
+          "captureDate": "2027-01-02",
+          "nativeDimensions": [
+            1280,
+            720
+          ],
+          "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+          "captureVersion": "0.12.0",
+          "captureSha256": "5b55b46e3d0c5d16b53896a2a05afe36ddaf211f02f8bf37dcfb7262f97324c8",
+          "sha256": "36d8049fae718786296d20c6cc056d3fc4a6c61206e6aa445960543960d68223"
+        }
+      ]
+    },
+    {
+      "id": "xeno-tracker",
+      "asset": "assets/covers/xeno-tracker.webp",
+      "label": "Écran d’accueil · mission Conduits, Soute 12",
+      "type": "interface",
+      "source": "https://xeno-motions-trackers.vercel.app/",
+      "captureDate": "2027-01-02",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+      "captureVersion": "0.88",
+      "captureSha256": "a6a56388a56449418f78bf0dd49207bd5820ce90466b22dc87aba7fc38e46f99",
+      "sha256": "452fd2ad62fe028540bf7978ad67ab046d0caa95ad3f33c1d8ddda5b2cf24491",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/xeno-tracker/01-en-jeu.webp",
+          "label": "Choix du programme et du détecteur avant la mission",
+          "type": "interface",
+          "source": "https://xeno-motions-trackers.vercel.app/",
+          "captureDate": "2027-01-02",
+          "nativeDimensions": [
+            1280,
+            720
+          ],
+          "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+          "captureVersion": "0.88",
+          "captureSha256": "fdb26411010f871ed95755fbb642a02764527da5c6611001f3521d9436c2f029",
+          "sha256": "bbe99a917a6a536a6a60b57a708ead712e6b08a0a05b7fc8d90603a0a36cc1cf"
+        }
+      ]
+    },
+    {
+      "id": "tempo-bounty-hunter",
+      "asset": "assets/covers/tempo-bounty-hunter.webp",
+      "label": "Écran d’accueil · le chasseur devant Vesper",
+      "type": "interface",
+      "source": "https://tempo-bounty-hunter.vercel.app/",
+      "captureDate": "2027-01-02",
+      "nativeDimensions": [
+        1280,
+        720
+      ],
+      "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+      "captureSha256": "f1347c8c362eaf4d50e091aa16a0904c9f79d39ec52666fd087667d33f83433e",
+      "sha256": "9bd00c72e885c871fa6259f636874a169355429216ec58cd2cfd2c3325fafb7f",
+      "scenes": [
+        {
+          "asset": "assets/screenshots/tempo-bounty-hunter/01-en-jeu.webp",
+          "label": "Campagne · Licence, premier chapitre à la Tour de Vesper",
+          "type": "interface",
+          "source": "https://tempo-bounty-hunter.vercel.app/",
+          "captureDate": "2027-01-02",
+          "nativeDimensions": [
+            1280,
+            720
+          ],
+          "captureMethod": "Page de production ouverte dans Chromium à 1280 × 720, sans retouche.",
+          "captureSha256": "e392e92276d9728ca6c7c490a8709daac190de7688b1aff6a8bdc5560eaadda8",
+          "sha256": "05345f7a94ca76f05494d7eb9e64f183b37e826480b19cc9d5fd29af4bf2dc96"
+        }
+      ]
     }
   ]
 }

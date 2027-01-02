@@ -1,6 +1,16 @@
 # Mon Launcher
 
-Version du dépôt **1.23.0** · **181 fiches, dont 174 jeux et 7 applications** · [Ouvrir le launcher](https://launcher-applications.vercel.app/)
+Version du dépôt **1.24.0** · **191 fiches, dont 184 jeux et 7 applications** · [Ouvrir le launcher](https://launcher-applications.vercel.app/) · [La bible des jeux](docs/BIBLE_DES_JEUX.md)
+
+## Version 1.24 — Nouveaux jeux et bible des jeux (2 janvier 2027)
+
+Sept jeux rejoignent le catalogue et se lancent dans le navigateur : Survival From The Dead, Dead World, Sector Zero, VRmania, Space Baby in Disguise, IRON CREW et Xeno Tracker. TempoBountyHunter et RailsGirlsVSZombie ont maintenant leur bouton Jouer. TIME WARP, TCHOO TCHOO et BrokenPast sont en préparation. [Contrôle des adresses](docs/link-proof/jeux-2027-01-02.json)
+
+[La bible des jeux](https://launcher-applications.vercel.app/bible.html) réunit le concept du launcher, ses piliers, treize familles et la boucle de jeu de chaque titre. Elle se modifie dans `docs/bible.json`. `npm run bible` régénère la page et sa [version Markdown](docs/BIBLE_DES_JEUX.md). `npm test` échoue si un jeu n’a pas de boucle ou si la bible n’est plus à jour.
+
+Les cartes du catalogue chargent des vignettes WebP à la place des grandes illustrations. La visionneuse conserve les fichiers d’origine.
+
+La synchronisation des publications exige un secret GitHub `VERCEL_TOKEN` autorisé sur l’équipe Vercel. En cas de refus, le journal nomme le secret à renouveler.
 
 ## Version 1.23 — Jeux et applications (26 décembre 2026)
 

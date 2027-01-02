@@ -1,9 +1,12 @@
 const CACHE_PREFIX = "launcher-";
-const CACHE_NAME = "launcher-shell-v40";
+const CACHE_NAME = "launcher-shell-v41";
 const RUNTIME_CACHE = "launcher-media-runtime-v8";
 const MAX_RUNTIME_ENTRIES = 120;
 const APP_SHELL = [
   "/index.html",
+  "/bible.html",
+  "/assets/bible.css",
+  "/assets/bible.js",
   "/jouer/combat.html",
   "/jouer/anthologie-curien.html",
   "/manifest.webmanifest",
@@ -87,7 +90,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (/^\/assets\/(?:previews|presentations|screenshots|illustrations|covers)\//.test(url.pathname)) {
+  if (/^\/assets\/(?:previews|presentations|screenshots|illustrations|covers|thumbs)\//.test(url.pathname)) {
     // Galleries reuse stable filenames: revalidate refreshed native captures.
     const networkResponse = fetch(request, { cache: "no-cache" });
     const updatePromise = networkResponse

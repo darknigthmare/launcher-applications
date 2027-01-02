@@ -35,6 +35,11 @@ async function requestJson(url, token, headers = {}) {
       signal: controller.signal
     });
     if (response.status === 404) return null;
+    if (response.status === 401 || response.status === 403) {
+      const secret = new URL(url).hostname === "api.vercel.com" ? "VERCEL_TOKEN" : "CATALOG_GITHUB_TOKEN";
+      throw new Error("HTTP " + response.status + " pour " + url + " : accès refusé. Renouvelle le secret " + secret
+        + " avec un jeton autorisé sur l’équipe ou les dépôts suivis.");
+    }
     if (!response.ok) throw new Error("HTTP " + response.status + " pour " + url);
     return await response.json();
   } finally {
