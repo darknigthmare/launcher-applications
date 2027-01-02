@@ -10,7 +10,10 @@
     {"id":"riff-rush","githubRepos":["riff-rush"],"vercelProjects":["riff-rush"],"publicCandidates":["https://riff-rush-nu.vercel.app"]},
     {"id":"tempo-bounty-hunter","githubRepos":["TempoBountyHunter"],"vercelProjects":["tempo-bounty-hunter","tempobountyhunter"],"publicCandidates":["https://tempo-bounty-hunter.vercel.app","https://tempobountyhunter.vercel.app"]},
     {"id":"the-interview","githubRepos":["TheInterview"],"vercelProjects":["the-interview","theinterview"],"publicCandidates":["https://the-interview.vercel.app","https://theinterview.vercel.app"]},
-    {"id":"abyssarium-invocation","githubRepos":["Invocation"],"vercelProjects":["invocation","abyssarium-invocation"],"publicCandidates":["https://invocation.vercel.app","https://abyssarium-invocation.vercel.app"]},
-    {"id":"rails-girls-vs-zombie","githubRepos":["RailsGirlsVSZombie"],"vercelProjects":["rails-girls-vs-zombie","railsgirlsvszombie","dead-siege"],"publicCandidates":["https://rails-girls-vs-zombie.vercel.app","https://railsgirlsvszombie.vercel.app","https://dead-siege.vercel.app"]}
+    {"id":"abyssarium-invocation","githubRepos":["Invocation"],"vercelProjects":["invocation","abyssarium-invocation"],"publicCandidates":["https://abyssarium-invocation.vercel.app"]},
+    {"id":"rails-girls-vs-zombie","githubRepos":["RailsGirlsVSZombie"],"vercelProjects":["rails-girls-vs-zombie","railsgirlsvszombie","dead-siege"],"publicCandidates":["https://rails-girls-vs-zombie.vercel.app","https://railsgirlsvszombie.vercel.app","https://dead-siege.vercel.app"]},
+    {"id":"time-warp","githubRepos":["TimeWarp"],"vercelProjects":["time-warp","timewarp"],"publicCandidates":["https://time-warp.vercel.app","https://timewarp.vercel.app"]},
+    {"id":"tchoo-tchoo","githubRepos":["TchooTchoo"],"vercelProjects":["tchoo-tchoo","tchootchoo"],"publicCandidates":["https://tchoo-tchoo.vercel.app","https://tchootchoo.vercel.app"]},
+    {"id":"broken-past","githubRepos":["BrokenPast"],"vercelProjects":["brokenpast","broken-past"],"publicCandidates":["https://brokenpast.vercel.app","https://broken-past.vercel.app"]}
   ]
 }

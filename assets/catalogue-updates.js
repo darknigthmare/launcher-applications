@@ -1,5 +1,17 @@
 window.LAUNCHER_RELEASES = [
   {
+    "version": "1.24.0",
+    "date": "2027-01-02",
+    "title": "Neuf jeux à lancer et la bible des jeux",
+    "highlights": [
+      "Saute sur le port de Massilia, prends ton poste dans un blindé ou pilote un faux adulte au bureau. Sept jeux rejoignent le catalogue et s’ouvrent dans le navigateur.",
+      "TempoBountyHunter et RailsGirlsVSZombie quittent la préparation. TIME WARP, TCHOO TCHOO et BrokenPast y entrent.",
+      "La bible des jeux présente l’idée et la boucle de chaque jeu, puis les range par familles.",
+      "Les pages du catalogue chargent des vignettes plus légères. La visionneuse garde les images d’origine."
+    ],
+    "appIds": ["survival-from-the-dead", "dead-world", "sector-zero", "vrmania", "space-baby-in-disguise", "iron-crew", "xeno-tracker", "tempo-bounty-hunter", "rails-girls-vs-zombie", "time-warp", "tchoo-tchoo", "broken-past"]
+  },
+  {
     "version": "1.23.0",
     "date": "2026-12-26",
     "title": "Deux tiroirs et six accès directs",

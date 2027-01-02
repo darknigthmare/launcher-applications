@@ -1,0 +1,1199 @@
+{
+  "schemaVersion": 1,
+  "concept": [
+    "Mon Launcher est une étagère. Chaque jeu y tient en une idée que tu comprends en une phrase et que tu peux essayer tout de suite, le plus souvent dans ton navigateur.",
+    "Les genres changent d’une fiche à l’autre, mais un goût revient : une règle simple qui se retourne contre toi. Un miroir te protège tant que tu le regardes. Un escargot ne s’arrête jamais. Un train approche pendant que tu cherches un boulon."
+  ],
+  "piliers": [
+    {
+      "titre": "Une règle forte par jeu",
+      "texte": "Le joueur sait dès la première minute ce qui rend ce jeu différent des autres. Les modes et les contenus viennent ensuite."
+    },
+    {
+      "titre": "On joue avant de lire",
+      "texte": "Un bouton Jouer mène à une partie, pas à une page d’attente. Un jeu sans adresse publique vérifiée reste annoncé « en préparation »."
+    },
+    {
+      "titre": "Chaque choix se paie",
+      "texte": "Bruit, batterie, chaleur, place dans le sac, souffle : une ressource limitée donne son poids à la décision."
+    },
+    {
+      "titre": "L’ambiance fait partie de la règle",
+      "texte": "La lumière, le son et la musique servent à jouer. Ils préviennent, mentent ou donnent la cadence."
+    },
+    {
+      "titre": "Des hommages nommés",
+      "texte": "Un fan game cite l’univers dont il s’inspire. Un jeu original ne prétend pas appartenir à une licence."
+    }
+  ],
+  "familles": [
+    {
+      "id": "marseille-demain",
+      "name": "Marseille, demain",
+      "lien": "La ville et ses environs servent de terrain à trois avenirs : sous surveillance, sous le Mistral ou sous les pas des morts.",
+      "jeux": [
+        "massilia-cyberpunk",
+        "soma-massilia",
+        "fallout-marseille-mistral",
+        "survival-from-the-dead",
+        "dead-world"
+      ]
+    },
+    {
+      "id": "ruches-et-chasseurs",
+      "name": "Ruches et chasseurs",
+      "lien": "Le même détecteur, trois points de vue : celui qui fuit, celui qui traque et la ruche elle-même.",
+      "jeux": [
+        "xenomorph-tamagotchi",
+        "hive-ascension",
+        "hive-ascension-cycle",
+        "world-hive-wars",
+        "aliens-tantalus-frontier",
+        "aliens-survivor",
+        "xeno-trace",
+        "xeno-tracker",
+        "xeno-trials",
+        "avp-hunt-hive-tcg",
+        "avp-blood-arena",
+        "yautja-la-longue-chasse",
+        "yautja-apex-hunt",
+        "yautja-hive-warriors",
+        "the-pit"
+      ]
+    },
+    {
+      "id": "apres-la-contagion",
+      "name": "Après la contagion",
+      "lien": "Tenir un refuge, un convoi ou une route. La nuit revient toujours, et les réserves baissent.",
+      "jeux": [
+        "dead-ground",
+        "deadwall-last-enclosure",
+        "another-day-z",
+        "derniere-ligne-zero-repli",
+        "deadline-outbreak",
+        "reclaimed-after-dark",
+        "carrion-walk-la-faim-des-rues",
+        "rails-girls-vs-zombie",
+        "survival-from-the-dead",
+        "dead-world",
+        "the-house-of-the-dead-25d",
+        "dossier-curien",
+        "umbrella-hive-manager",
+        "resident-evil-bow-protocol",
+        "sector-zero"
+      ]
+    },
+    {
+      "id": "la-musique-commande",
+      "name": "La musique commande",
+      "lien": "Le morceau dessine le niveau, règle les tirs ou retient la créature. Perdre le rythme a toujours un prix.",
+      "jeux": [
+        "ragtime-rumble",
+        "ragtime-rumble-complete-tour",
+        "miyabi-rhythm",
+        "hellsync-choirbreach",
+        "echo-drive",
+        "pulse-rail",
+        "harmonic-terraform",
+        "riff-rush",
+        "chrono-recoil",
+        "echo-weave",
+        "chord-of-dread",
+        "nocturne-dead-frequency",
+        "nocturne-signal",
+        "feather-beat-parade-nuptiale",
+        "diva-pulse",
+        "jingle-duel",
+        "echo-rift"
+      ]
+    },
+    {
+      "id": "le-reel-se-decale",
+      "name": "Le réel se décale",
+      "lien": "Quelque chose cloche dans l’image. Il faut le voir à temps, puis décider quoi en faire.",
+      "jeux": [
+        "derriere-le-tain",
+        "l-envers-service-de-nuit",
+        "dead-feed",
+        "good-morning-hollowbrook",
+        "arcade-null-high-score-protocol",
+        "parallaxe-protocole-9",
+        "voie-13-peage-de-nuit",
+        "le-rocher-qui-te-connait",
+        "the-interview",
+        "kidz-tv-after-hours",
+        "umbra-les-heures-noires",
+        "spiralis-prototype",
+        "backrooms-liminal-escape",
+        "echo-forest"
+      ]
+    },
+    {
+      "id": "bouge-fige-toi",
+      "name": "Bouge, fige-toi",
+      "lien": "La présence réagit à un geste, à un bruit ou à un regard. Le bon réflexe d’hier peut devenir une faute.",
+      "jeux": [
+        "soleil-mort",
+        "dont-look-when-they-say-soleil",
+        "the-eyes",
+        "snail-dette-immortelle",
+        "le-registre-creux-les-epreuves-du-solde",
+        "sector-zero",
+        "snake-no-signal",
+        "tetracrypt-the-well"
+      ]
+    },
+    {
+      "id": "equipages-d-acier",
+      "name": "Équipages d’acier",
+      "lien": "Une machine lourde, des postes à tenir et une route à ouvrir. La chaleur et le carburant comptent autant que le tir.",
+      "jeux": [
+        "iron-crew",
+        "iron-tempest",
+        "steel-stride-walker-front",
+        "imperium-march",
+        "dustline-last-convoy",
+        "strike-command-desert-thunder",
+        "another-day-z",
+        "rails-girls-vs-zombie",
+        "mecha-overdrive",
+        "gearstorm-boss-circuit"
+      ]
+    },
+    {
+      "id": "petites-creatures",
+      "name": "Petites créatures, grands mondes",
+      "lien": "Vu d’en bas, un salon devient un continent et un organisme, un champ de bataille.",
+      "jeux": [
+        "pip-le-tresor-des-huit-pattes",
+        "moustique-the-video-game",
+        "space-baby-in-disguise",
+        "emu-simulator-la-longue-marche",
+        "terra-testudo-les-mondes-dos",
+        "catrpg-neuf-royaumes",
+        "cells-at-work-immune-alert",
+        "arenes-immunitaires",
+        "spermatozoid-kart-omega",
+        "echelle-cosmique-evolution-totale",
+        "le-vide-doit-manger",
+        "octo-arsenal",
+        "la-riviere-des-absents",
+        "petits-poissons-red-tide"
+      ]
+    },
+    {
+      "id": "ouvrir-et-collectionner",
+      "name": "Ouvrir, ranger, collectionner",
+      "lien": "Le plaisir de tenir l’objet, de lui trouver une place et d’y revenir.",
+      "jeux": [
+        "vitrineverse",
+        "croq-collect-le-tresor-au-fond-du-paquet",
+        "gamevault-room-3d",
+        "retro-room-prototype",
+        "vrmania",
+        "fossil-frontier",
+        "genomescan-bioarena",
+        "ombre-geek",
+        "black-case-inventory-protocol",
+        "bounce-arena-prototype-fan-jouable",
+        "yugioh-25d-holograms",
+        "kc-holographics"
+      ]
+    },
+    {
+      "id": "derriere-le-comptoir",
+      "name": "Derrière le comptoir",
+      "lien": "Une commande arrive, le temps passe. Sers, répare ou confine avant la suivante.",
+      "jeux": [
+        "la-petite-fiole",
+        "chroma-forge",
+        "moonlit-maid-cafe-simulator",
+        "maid-cafe-simulator-deluxe",
+        "hearts-and-horns-maid-bar",
+        "hellbound-hotel-manager",
+        "scp-foundation-site-director",
+        "apertire-enrichment-os",
+        "combine-administrator-simulator",
+        "jawa-the-duskmen",
+        "lazarus-assembly",
+        "abyssarium-invocation"
+      ]
+    },
+    {
+      "id": "a-travers-les-epoques",
+      "name": "À travers les époques",
+      "lien": "Le passé n’est pas un décor : on y cherche une preuve, une pièce détachée ou une erreur à corriger.",
+      "jeux": [
+        "tempo-bounty-hunter",
+        "time-warp",
+        "chrono-recoil",
+        "yomi-no-kage",
+        "shadow-codec-ops",
+        "son-of-a-legacy-forge",
+        "aziz-la-lumiere-dort",
+        "broken-past"
+      ]
+    },
+    {
+      "id": "ames-et-dettes",
+      "name": "Âmes et dettes",
+      "lien": "Des morts réclament leur dû. Négocier, libérer ou condamner change la fin.",
+      "jeux": [
+        "vesper-rite-les-dettes-de-la-maison-creuse",
+        "l-envers-du-salut",
+        "neon-descent",
+        "broken-past",
+        "soma-massilia",
+        "black-gospel-the-ninth-cadaver",
+        "suture-noire-les-heritiers-du-gouffre",
+        "nexus-of-torment",
+        "la-riviere-des-absents"
+      ]
+    },
+    {
+      "id": "l-arene",
+      "name": "L’arène",
+      "lien": "Deux adversaires, une distance à lire, puis le bon moment pour répondre.",
+      "jeux": [
+        "meme-battle-internet-legends",
+        "digital-circus-encore",
+        "silent-hill-halo-of-flesh",
+        "infernal-versus",
+        "cqc-versus-legacy",
+        "matrix-protocole-de-combat",
+        "resonance-boss-battle",
+        "stargate-chevron",
+        "xeno-trials",
+        "dossier-curien",
+        "echos-de-la-greve",
+        "the-pit",
+        "armax-relay-clash",
+        "gear-of-wars-combats",
+        "halo-combats",
+        "neon-clash-arena-protocol"
+      ]
+    }
+  ],
+  "boucles": {
+    "multiverse-breach": [
+      "Forme ton escouade au Nexus",
+      "Explore une faille et son boss",
+      "Rapporte données et fragments à A.R.C.A."
+    ],
+    "la-petite-fiole": [
+      "Choisis une commande au registre",
+      "Broie, sèche et brasse",
+      "Teste la potion, puis livre-la"
+    ],
+    "xenomorph-tamagotchi": [
+      "Choisis ton affectation",
+      "Répartis les moyens de la colonie",
+      "Surveille le spécimen et poursuis la recherche"
+    ],
+    "shadow-codec-ops": [
+      "Observe les patrouilles",
+      "Passe par leurs angles morts",
+      "Accomplis la mission avec l’aide du Codec"
+    ],
+    "jigsaw-mastermind": [
+      "Fouille la salle",
+      "Relie objets, archives et cassettes",
+      "Ouvre le passage et assume ta décision"
+    ],
+    "apertire-enrichment-os": [
+      "Modifie la géométrie d’une chambre",
+      "Lance la simulation",
+      "Lis les diagnostics avant le prochain essai"
+    ],
+    "umbrella-hive-manager": [
+      "Choisis la ville qui cache la Ruche",
+      "Répartis le budget entre laboratoires et confinement",
+      "Contiens la fuite avant la surface"
+    ],
+    "hellbound-hotel-manager": [
+      "Accueille les clients et leurs contrats",
+      "Organise les séjours",
+      "Garde l’hôtel ouvert malgré les dangers"
+    ],
+    "combine-administrator-simulator": [
+      "Reçois les quotas du matin",
+      "Dépense tes ordres limités",
+      "Fais face à Xen et au réseau Lambda"
+    ],
+    "sg2d-expedition": [
+      "Prépare l’équipe et compose l’adresse",
+      "Défends la balise sur place",
+      "Trouve le retour et soigne la fatigue"
+    ],
+    "spinframe": [
+      "Pose la pointe sur le disque",
+      "Déplace-la lentement",
+      "Superpose les traits et anime la rosace"
+    ],
+    "vortex-command": [
+      "Répartis les unités entre convois et dépôts",
+      "Évacue les districts",
+      "Adapte tes plans au kaiju qui apprend"
+    ],
+    "ragtime-rumble": [
+      "Écoute le battement",
+      "Tire en rythme et pare les projectiles roses",
+      "Libère l’Encore contre le boss"
+    ],
+    "fossil-frontier": [
+      "Finance une expédition",
+      "Dégage les os et rapporte-les au laboratoire",
+      "Restaure, publie et expose"
+    ],
+    "kaiju-rupture": [
+      "Entre dans un quartier",
+      "Renverse les bâtiments",
+      "Tiens tête à l’armée et aux titans rivaux"
+    ],
+    "jurassic-arsenal": [
+      "Choisis un prédateur libre",
+      "Survis à la vague",
+      "Adapte mutations et arsenal jusqu’à l’Apex"
+    ],
+    "genomescan-bioarena": [
+      "Scanne un code",
+      "Déchiffre l’ADN et affronte la créature",
+      "Capture-la et fais-la évoluer"
+    ],
+    "triarche-ciel-rouge": [
+      "Choisis l’envahisseur ou la résistance",
+      "Mène l’opération dans la ville",
+      "Renforce ton camp pour la suivante"
+    ],
+    "hive-ascension": [
+      "Sors de l’œuf et grandis",
+      "Transmets tes mutations au cycle suivant",
+      "Deviens Reine et dirige la ruche"
+    ],
+    "snail-dette-immortelle": [
+      "Garde l’escargot à distance",
+      "Traverse l’épreuve",
+      "Repousse encore l’instant du contact"
+    ],
+    "chroma-forge": [
+      "Observe l’échantillon commandé",
+      "Dose les pigments",
+      "Conserve la recette et compose ta palette"
+    ],
+    "yautja-la-longue-chasse": [
+      "Choisis un contrat à bord",
+      "Traque ta proie sur la planète",
+      "Retrouve les traces du clan pour sa Chronique"
+    ],
+    "yomi-no-kage": [
+      "Franchis le niveau au katana",
+      "Passe en vue subjective dans les lieux contaminés",
+      "Suis la faille vers une autre époque"
+    ],
+    "iron-tempest": [
+      "Déploie tes trois équipiers",
+      "Brise les plaques du Titan en surveillant la chaleur",
+      "Rejoins l’extraction"
+    ],
+    "xion-operator-node": [
+      "Repère les lignes de sortie",
+      "Traverse le Voile sans croiser les Arbitres",
+      "Atteins le téléphone et protège l’équipage"
+    ],
+    "another-day-z": [
+      "Affecte les survivants aux postes",
+      "Roule jusqu’à l’escale et fouille",
+      "Répare et aménage les wagons"
+    ],
+    "hive-ascension-cycle": [
+      "Infiltre la station avec tes visions",
+      "Grandis de l’Ovomorphe à la Reine",
+      "Étends la ruche par les phéromones"
+    ],
+    "miyabi-rhythm": [
+      "Choisis le koto ou le taiko",
+      "Joue la mélodie",
+      "Décroche un sceau ou édite ta partition"
+    ],
+    "kc-holographics": [
+      "Prépare ton deck",
+      "Résous le défi en enchaînant les invocations",
+      "Reviens chercher la médaille manquante"
+    ],
+    "catrpg-neuf-royaumes": [
+      "Crée ton compagnon d’après ton chat",
+      "Explore et donne tes ordres en combat",
+      "Retrouve-le au Refuge"
+    ],
+    "cells-at-work-immune-alert": [
+      "Livre l’oxygène",
+      "Élimine les pathogènes",
+      "Colmate la blessure avec tes alliés"
+    ],
+    "port-de-pluie-baie-vivante": [
+      "Choisis l’heure, la météo et la marée",
+      "Marche le long du port",
+      "Compose ta photo"
+    ],
+    "octo-arsenal": [
+      "Affronte la vague avec huit armes",
+      "Choisis une mutation",
+      "Ouvre la route du boss abyssal"
+    ],
+    "breach-blitz-spinoff": [
+      "Comprends l’épreuve en un instant",
+      "Réussis avant que la cadence monte",
+      "Rapporte fragments et record"
+    ],
+    "echelle-cosmique-evolution-totale": [
+      "Nourris ta protocellule",
+      "Mute et surmonte les prédateurs",
+      "Passe à l’échelle supérieure"
+    ],
+    "hellsync-choirbreach": [
+      "Choisis un morceau",
+      "Combats à sa cadence",
+      "Abats le boss qu’il fait surgir"
+    ],
+    "yautja-hive-warriors": [
+      "Équipe ton chasseur à la forge",
+      "Fends la horde, seul ou à deux",
+      "Ouvre le territoire suivant"
+    ],
+    "yautja-apex-hunt": [
+      "Remplis un paquetage trop petit",
+      "Traque proies et rivaux",
+      "Regagne le vaisseau pour exposer le trophée"
+    ],
+    "valkyrie-sweeper-dark-siege": [
+      "Poste Valkyries et pièges",
+      "Laisse la vague approcher",
+      "Déclenche l’Overdrive au bon moment"
+    ],
+    "dead-ground": [
+      "Installe le refuge sur la carte",
+      "Envoie une équipe secourir ou récupérer",
+      "Protège la communauté jusqu’à l’évacuation"
+    ],
+    "aziz-la-lumiere-dort": [
+      "Maintiens le projecteur en vie",
+      "Explore les vestiges",
+      "Rassemble les archives sans réveiller les ombres"
+    ],
+    "scp-foundation-site-director": [
+      "Creuse et recrute sous terre",
+      "Répartis les ressources entre secteurs",
+      "Contiens la crise sans alerter les voisins"
+    ],
+    "soma-massilia": [
+      "Choisis châssis et implants",
+      "Combats, pirate ou commande au Cortex",
+      "Décide, et vois ta dette changer"
+    ],
+    "avp-hunt-hive-tcg": [
+      "Constitue ton deck",
+      "Déploie tes unités sur trois voies",
+      "Développe ta collection pour la campagne"
+    ],
+    "echobound": [
+      "Pars avec un partenaire vivant",
+      "Combats dans la cité morte",
+      "Restaure un quartier et resserre l’Unisson"
+    ],
+    "deadwall-last-enclosure": [
+      "Fouille les routes et les bâtiments",
+      "Installe et répare l’enceinte",
+      "Tiens face à la horde"
+    ],
+    "echo-rift": [
+      "Écoute l’écho",
+      "Retrouve sa source",
+      "Progresse dans les secteurs de l’Archive"
+    ],
+    "ombre-geek": [
+      "Observe la silhouette",
+      "Réponds, avec un indice au besoin",
+      "Complète ta collection"
+    ],
+    "son-of-a-legacy-forge": [
+      "Forge un héritier à partir de deux origines",
+      "Traverse vagues et boss",
+      "Transmets son héritage"
+    ],
+    "veilbound-les-visages-du-monde-brise": [
+      "Change de masque",
+      "Ouvre un passage que l’autre forme manquait",
+      "Affronte le gardien du Sceau"
+    ],
+    "jingle-duel": [
+      "Écoute le jingle",
+      "Reproduis-le au micro",
+      "Corrige mélodie, rythme et durée"
+    ],
+    "black-case-inventory-protocol": [
+      "Examine les objets du contrat",
+      "Fais-les pivoter sur la grille",
+      "Combine l’équipement dans la place restante"
+    ],
+    "vitrineverse": [
+      "Choisis objets et étagères",
+      "Organise la collection",
+      "Accueille les visiteurs et gagne du prestige"
+    ],
+    "pip-le-tresor-des-huit-pattes": [
+      "Équipe chacune des huit pattes",
+      "Explore et combats",
+      "Garde tes découvertes pour la région suivante"
+    ],
+    "elyra-grand-pas": [
+      "Marche dans le monde réel",
+      "Choisis l’issue de la rencontre",
+      "Fais évoluer ton refuge"
+    ],
+    "le-seuil-noir-protocole-orphee": [
+      "Compose les sept glyphes",
+      "Accomplis l’objectif et trouve l’extraction",
+      "Assume les traces rapportées au Site"
+    ],
+    "le-registre-creux-les-epreuves-du-solde": [
+      "Entre dans l’épreuve",
+      "Mesure ton bruit et surveille tes reflets",
+      "Survis aux concurrents et à la créature"
+    ],
+    "echo-drive": [
+      "Charge ta musique",
+      "Choisis course, arène ou grille",
+      "Suis les ruptures du morceau"
+    ],
+    "derriere-le-tain": [
+      "Lève le miroir",
+      "Garde la créature dans son reflet",
+      "Avance sans la perdre de vue"
+    ],
+    "dustline-last-convoy": [
+      "Choisis ton véhicule",
+      "Maintiens le convoi en mouvement",
+      "Repousse l’abordage jusqu’à Haven"
+    ],
+    "fractal-chaos-recursive-rift": [
+      "Matérialise une courbe",
+      "Place les ennemis dans son tracé",
+      "Combine une autre fractale"
+    ],
+    "chord-of-dread": [
+      "Lis les cinq pistes",
+      "Commande pas, souffle et lampe",
+      "Relie les indices et choisis ton chemin"
+    ],
+    "croq-collect-le-tresor-au-fond-du-paquet": [
+      "Choisis les céréales",
+      "Termine le paquet",
+      "Ouvre la capsule et range la figurine"
+    ],
+    "echo-forest": [
+      "Suis les indices",
+      "Écoute les totems",
+      "Rétablis les relais avant le Chœur"
+    ],
+    "l-envers-service-de-nuit": [
+      "Compare les états du lieu",
+      "Choisis les preuves à sauver",
+      "Referme la porte et protège les habitants"
+    ],
+    "carrion-walk-la-faim-des-rues": [
+      "Attends le bon moment",
+      "Approche et contamine",
+      "Rassemble la horde"
+    ],
+    "feather-beat-parade-nuptiale": [
+      "Lis la direction",
+      "Danse en rythme",
+      "Prolonge la chorégraphie et le décor"
+    ],
+    "l-envers-du-salut": [
+      "Parle aux habitants",
+      "Combats ou épargne",
+      "Vois les deux mondes répondre"
+    ],
+    "chrono-recoil": [
+      "Lis la trajectoire à rebours",
+      "Récupère les projectiles",
+      "Rembobine pour corriger l’erreur"
+    ],
+    "dicebound-rpg": [
+      "Lance cinq dés",
+      "Transforme la main en actions",
+      "Choisis la route du prochain risque"
+    ],
+    "fractal-chaos-studio": [
+      "Observe la signature",
+      "Règle la construction",
+      "Retrouve la géométrie"
+    ],
+    "echo-weave": [
+      "Place-toi pour la phrase en cours",
+      "Anticipe le double qui te copie",
+      "Fais coïncider tous les sceaux"
+    ],
+    "eclipse-frontline-afterfall": [
+      "Trouve une trajectoire",
+      "Laisse tirer tes armes",
+      "Déclenche ta compétence et prépare l’incursion"
+    ],
+    "le-rocher-qui-te-connait": [
+      "Relève les empreintes",
+      "Aligne ta posture avec la pierre",
+      "Fige le Correspondant à la lampe"
+    ],
+    "lazarus-assembly": [
+      "Assemble les modules",
+      "Réanime et soigne",
+      "Éduque le revenant sous le regard de la ville"
+    ],
+    "encrevivante-le-livre-qui-vous-regarde": [
+      "Lis la page",
+      "Choisis la route et les objets",
+      "Découvre ce que ta décision a changé"
+    ],
+    "emu-simulator-la-longue-marche": [
+      "Cherche l’eau",
+      "Construis le nid et protège les œufs",
+      "Guide les petits au sanctuaire"
+    ],
+    "steel-stride-walker-front": [
+      "Équipe le marcheur au garage",
+      "Pilote et vise séparément",
+      "Remplis l’objectif et adapte le châssis"
+    ],
+    "hearts-and-horns-maid-bar": [
+      "Assure le service",
+      "Réussis les mini-jeux",
+      "Fais connaissance avec les héroïnes"
+    ],
+    "world-hive-wars": [
+      "Vérifie les signaux",
+      "Prépare ressources et spécialistes",
+      "Ouvre l’opération CONTACT"
+    ],
+    "tiffany-pixelverse-omniverse": [
+      "Franchis un portail",
+      "Récupère armes et reliques",
+      "Bats le boss qui garde la sortie"
+    ],
+    "dead-feed": [
+      "Surveille les chaînes",
+      "Repère l’écart dans l’image",
+      "Réagis avant que le flux change encore"
+    ],
+    "xeno-trace": [
+      "Suis l’écho au radar",
+      "Synchronise tes impulsions",
+      "Confine le spécimen et note l’observation"
+    ],
+    "digirift-go": [
+      "Rejoins une Digi-Balise",
+      "Réussis le lancer et la mission",
+      "Fais digivolver et pars en raid"
+    ],
+    "duel-spirits-worldbound": [
+      "Approche la signature",
+      "Lance le bon sceau",
+      "Forme un trio d’affinités"
+    ],
+    "le-vide-doit-manger": [
+      "Trouve un objet",
+      "Donne-le au Vide",
+      "Retrouve-le dans son catalogue translucide"
+    ],
+    "la-riviere-des-absents": [
+      "Choisis quel poisson avancer",
+      "Garde le groupe hors de portée",
+      "Atteins la mer avant le Veilleur"
+    ],
+    "voie-13-peage-de-nuit": [
+      "Contrôle le véhicule",
+      "Cherche le détail qui cloche",
+      "Ouvre, refuse ou verrouille"
+    ],
+    "vesper-rite-les-dettes-de-la-maison-creuse": [
+      "Rassemble trois offrandes",
+      "Choisis le gage et prononce l’incantation",
+      "Lie, négocie ou fuis le Créancier"
+    ],
+    "tetracrypt-the-well": [
+      "Guide les blocs",
+      "Surveille la pièce derrière toi",
+      "Complète la ligne et ménage la lampe"
+    ],
+    "suture-noire-les-heritiers-du-gouffre": [
+      "Capture des Vestiges",
+      "Sacrifie deux parents au rituel",
+      "Pars avec leur descendance"
+    ],
+    "spiralis-prototype": [
+      "Photographie l’anomalie",
+      "Cours quand le motif approche",
+      "Brise les sceaux"
+    ],
+    "soleil-mort": [
+      "Écoute la comptine",
+      "Bouge ou fige-toi",
+      "Oublie tes réflexes quand la règle s’inverse"
+    ],
+    "snake-no-signal": [
+      "Avale un fragment du numéro",
+      "Évite ta propre trace",
+      "Rejoins l’antenne"
+    ],
+    "rift-titan-protocol": [
+      "Suis le rail",
+      "Intercepte les projectiles",
+      "Grimpe sur Asterion"
+    ],
+    "retro-room-prototype": [
+      "Choisis un boîtier",
+      "Insère le jeu dans la bonne console",
+      "Allume et joue devant le téléviseur"
+    ],
+    "pulse-rail": [
+      "Charge ton morceau",
+      "Frappe les notes et suis les impulsions",
+      "Nourris ton combo"
+    ],
+    "nocturne-dead-frequency": [
+      "Tiens les notes et évite les maudites",
+      "Repousse la créature à la lampe",
+      "Garde de la batterie pour le troisième morceau"
+    ],
+    "neon-rift-racers": [
+      "Choisis ton bolide",
+      "Protège le bouclier dans les virages",
+      "Libère le turbo à la sortie"
+    ],
+    "neon-descent": [
+      "Brise la vague",
+      "Absous ou condamne le vaincu",
+      "Descends vers le Directeur"
+    ],
+    "mr-bean-total-chaos-collection": [
+      "Comprends la situation",
+      "Réussis le geste demandé",
+      "Change la catastrophe en étoiles"
+    ],
+    "moustique-the-video-game": [
+      "Repère une ouverture",
+      "Approche sans être vu",
+      "Pique et échappe-toi"
+    ],
+    "moonlit-maid-cafe-simulator": [
+      "Lis la commande",
+      "Prépare et sers à temps",
+      "Réinvestis la recette"
+    ],
+    "meme-battle-internet-legends": [
+      "Choisis ta légende",
+      "Charge la viralité par tes combos",
+      "Déclenche le super"
+    ],
+    "manga-break-le-dernier-brouillon": [
+      "Combats dans les cases",
+      "Dépense l’encre en techniques",
+      "Choisis la suite du récit"
+    ],
+    "kidz-tv-after-hours": [
+      "Respecte la consigne de la caméra",
+      "Passe par le téléviseur",
+      "Rassemble les archives dans l’épisode changé"
+    ],
+    "harmonic-terraform": [
+      "Charge un morceau",
+      "Saute sur le relief qu’il façonne",
+      "Change de fréquence pour passer"
+    ],
+    "gamevault-room-3d": [
+      "Choisis un jeu en rayon",
+      "Examine boîtier, fascicule et support",
+      "Organise la salle et monte en rang"
+    ],
+    "black-gospel-the-ninth-cadaver": [
+      "Brise les protections",
+      "Révèle le nœud d’âme",
+      "Excise-le pour éviter la Seconde Mort"
+    ],
+    "bounce-arena-prototype-fan-jouable": [
+      "Compose l’équipe",
+      "Règle la puissance et cherche le ricochet",
+      "Éjecte le rival et complète ta collection"
+    ],
+    "black-signal-bastion-zero": [
+      "Défends le relais",
+      "Combine armes et mutations",
+      "Décide jusqu’où pousser"
+    ],
+    "astral-dominion": [
+      "Développe systèmes et recherche",
+      "Arme et approvisionne la flotte",
+      "Conquiers ou négocie, province par province"
+    ],
+    "arcade-null-high-score-protocol": [
+      "Mémorise la salle",
+      "Cherche ce qui a bougé",
+      "Joue ou rebrousse chemin"
+    ],
+    "good-morning-hollowbrook": [
+      "Tiens ton rôle",
+      "Relève les anomalies",
+      "Passe en coulisses avec tes preuves"
+    ],
+    "petits-poissons-red-tide": [
+      "Lance le dé",
+      "Avance un poisson ou retire une plaque",
+      "Vois qui atteint la mer"
+    ],
+    "brigade-premier-degre": [
+      "Interroge les témoins",
+      "Active le radar à gags",
+      "Prends l’expression au pied de la lettre"
+    ],
+    "umbra-les-heures-noires": [
+      "Observe à la caméra spectrale",
+      "Découvre la règle du lieu",
+      "Emporte les preuves avec assez de lumière"
+    ],
+    "nocturne-signal": [
+      "Tiens la transmission",
+      "Charge le Feedback pour repousser l’intrus",
+      "Choisis la voix qui survivra"
+    ],
+    "terra-testudo-les-mondes-dos": [
+      "Bâtis sur la carapace",
+      "Nourris la tortue",
+      "Repousse les raids et explore l’archipel"
+    ],
+    "strike-command-desert-thunder": [
+      "Prépare l’opération sur la carte",
+      "Frappe, secours et récupère au treuil",
+      "Ravitaille avant la panne"
+    ],
+    "intravore": [
+      "Escalade la carapace",
+      "Ouvre un passage vers l’organe",
+      "Choisis le sort du titan"
+    ],
+    "nexus-of-torment": [
+      "Choisis ta doctrine",
+      "Tiens la horde avec tes reliques",
+      "Maîtrise la Souillure jusqu’au boss"
+    ],
+    "jawa-the-duskmen": [
+      "Récupère ferraille et droïdes",
+      "Répare à bord du char",
+      "Négocie pour nourrir le clan"
+    ],
+    "mecha-overdrive": [
+      "Choisis un châssis",
+      "Dose boost et surchauffe",
+      "Franchis la ligne avant la casse"
+    ],
+    "spermatozoid-kart-omega": [
+      "Choisis ton pilote",
+      "Dérape dans les courants",
+      "Remonte le peloton avec les objets"
+    ],
+    "riff-rush": [
+      "Frappe les notes",
+      "Charge ton riff",
+      "Garde la cadence dans le virage"
+    ],
+    "backrooms-liminal-escape": [
+      "Explore le niveau",
+      "Ménage lumière et inventaire",
+      "Évite l’entité et trouve la sortie"
+    ],
+    "malaise-party": [
+      "Avance sur le plateau",
+      "Passe l’épreuve avec les autres",
+      "Rassemble les Clés avant la finale"
+    ],
+    "neon-clash-arena-protocol": [
+      "Attaque pour marquer",
+      "Garde pour réduire la pression",
+      "Bats ton score au chronomètre"
+    ],
+    "planck-antimatter-dominion": [
+      "Extrais l’antimatière",
+      "Renforce tes secteurs",
+      "Réponds au tour de l’intelligence rivale"
+    ],
+    "the-house-of-the-dead-25d": [
+      "Vise ce qui surgit",
+      "Épargne et protège les survivants",
+      "Gagne le passage suivant"
+    ],
+    "gearstorm-boss-circuit": [
+      "Lis la phase de la machine",
+      "Adapte ta forme",
+      "Romps sa défense"
+    ],
+    "aliens-tantalus-frontier": [
+      "Lis les signaux d’Echo-9",
+      "Rouvre les secteurs reliés",
+      "Garde de quoi revenir au vaisseau"
+    ],
+    "mass-effect-relay-chronicles": [
+      "Forme un trio",
+      "Donne les ordres quand la jauge est pleine",
+      "Rééquipe-toi à la Citadelle"
+    ],
+    "resident-evil-bow-protocol": [
+      "Choisis deux créatures",
+      "Étudie leurs techniques",
+      "Lance la confrontation"
+    ],
+    "digital-circus-encore": [
+      "Choisis artiste, tenue et décor",
+      "Répète au laboratoire",
+      "Monte sur scène en duel ou en tournoi"
+    ],
+    "yugioh-25d-holograms": [
+      "Construis ton deck",
+      "Joue sur le plateau ou en Vue Réelle",
+      "Retrouve tes invocations dans l’Atlas"
+    ],
+    "riftcasters-3d": [
+      "Choisis un arcaniste",
+      "Ferme une faille et améliore ta voie",
+      "Extrais-toi ou affronte le Tyran"
+    ],
+    "riftcasters-chaos-anglers": [
+      "Consulte les dossiers de relève",
+      "Explore les quais avec la Cloueuse",
+      "Poursuis la mission sous un autre ciel"
+    ],
+    "reclaimed-after-dark": [
+      "Entre dans un secteur",
+      "Rétablis le relais sans te faire entendre",
+      "Rapporte au refuge ce que tu peux porter"
+    ],
+    "deadline-outbreak": [
+      "Compare les calculs des portiques",
+      "Change de voie",
+      "Garde assez de recrues pour le Gardien"
+    ],
+    "ragtime-rumble-complete-tour": [
+      "Lis le rythme du boss",
+      "Tire, pare et danse",
+      "Tiens le changement de perspective"
+    ],
+    "silent-hill-halo-of-flesh": [
+      "Choisis ton personnage",
+      "Travaille ses mouvements",
+      "Affronte la figure de l’Autre Monde"
+    ],
+    "diva-pulse": [
+      "Édite la partition",
+      "Synchronise la scène",
+      "Joue le morceau et travaille le geste"
+    ],
+    "derniere-ligne-zero-repli": [
+      "Répartis le budget de jour",
+      "Tiens la route de nuit",
+      "Compte ce qu’il reste à l’aube"
+    ],
+    "fallout-marseille-mistral": [
+      "Consulte le Pip-Boy",
+      "Parcours les quartiers brisés",
+      "Équipe-toi et écoute les holodisques"
+    ],
+    "parallaxe-protocole-9": [
+      "Mémorise le lieu",
+      "Compare ce que chacun perçoit",
+      "Rends un diagnostic commun"
+    ],
+    "massilia-cyberpunk": [
+      "Ouvre la carte du Cortex",
+      "Parcours un secteur surveillé",
+      "Déchiffre ses signaux au cyberdeck"
+    ],
+    "dont-look-when-they-say-soleil": [
+      "Avance pour marquer",
+      "Fige-toi au signal",
+      "Repars dès que possible"
+    ],
+    "maid-cafe-simulator-deluxe": [
+      "Prends la commande",
+      "Sers avant le chronomètre",
+      "Évite l’incident suivant"
+    ],
+    "avp-blood-arena": [
+      "Récupère le Nexus",
+      "Dépense les points d’action",
+      "Protège le porteur jusqu’au but"
+    ],
+    "imperium-march": [
+      "Reçois l’ordre",
+      "Cale tes appuis et ta ligne de tir",
+      "Porte ses conséquences à la mission suivante"
+    ],
+    "angel-of-the-dead": [
+      "Découvre un nom et un visage",
+      "Agis par le Nécrologe",
+      "Échappe aux recherches"
+    ],
+    "gear-of-wars-combats": [
+      "Garde, esquive et tire",
+      "Cale la recharge active",
+      "Passe au boss suivant"
+    ],
+    "halo-combats": [
+      "Trouve ta portée",
+      "Gagne le duel contre l’Élite",
+      "Monte sur le Scarab et brise son noyau"
+    ],
+    "the-tower-descent": [
+      "Descends dans les étages",
+      "Dégage l’accès et repère les isolés",
+      "Escorte-les au refuge"
+    ],
+    "the-eyes": [
+      "Reste hors de la ligne de vue",
+      "Brise trois sceaux",
+      "Sors avec ceux qui restent"
+    ],
+    "aliens-survivor": [
+      "Quitte la plateforme",
+      "Repère les Xénomorphes au détecteur",
+      "Remplis le contrat et extrais-toi"
+    ],
+    "death-stranding-2d": [
+      "Accepte la tournée",
+      "Répartis les colis et marche",
+      "Livre et rétablis le lien"
+    ],
+    "infernal-versus": [
+      "Choisis ton combattant",
+      "Trouve ses techniques",
+      "Gagne le duel dans la Pentagram Arena"
+    ],
+    "cqc-versus-legacy": [
+      "Choisis l’agent et sa période",
+      "Lis la spécialité de l’adversaire",
+      "Poursuis les chroniques"
+    ],
+    "matrix-protocole-de-combat": [
+      "Charge une simulation",
+      "Combats et passe le relais",
+      "Sauve un itinéraire de la purge"
+    ],
+    "arenes-immunitaires": [
+      "Choisis ta cellule",
+      "Confirme tes coups et gère l’ATP",
+      "Avance dans l’histoire ou le tournoi"
+    ],
+    "resonance-boss-battle": [
+      "Choisis pilote et équipement",
+      "Comprends l’objectif du boss",
+      "Exploite-le avant la prochaine rencontre"
+    ],
+    "stargate-chevron": [
+      "Choisis le style de Carter ou de Teal’c",
+      "Travaille sur le mannequin",
+      "Rejoins la finale à huit"
+    ],
+    "xeno-trials": [
+      "Choisis ton spécimen",
+      "Combats haut, bas et garde de l’endurance",
+      "Ouvre les simulations Arbiter"
+    ],
+    "dossier-curien": [
+      "Choisis agent ou créature",
+      "Compte tes cartouches et ta distance",
+      "Termine l’histoire en trois combats"
+    ],
+    "echos-de-la-greve": [
+      "Choisis un porteur et ses outils",
+      "Impose ta distance",
+      "Traverse Les Nœuds rompus"
+    ],
+    "the-pit": [
+      "Choisis ton chasseur",
+      "Joue de l’allonge et de la projection",
+      "Remporte les huit rencontres"
+    ],
+    "armax-relay-clash": [
+      "Cède du terrain",
+      "Observe la garde",
+      "Riposte au bon pas"
+    ],
+    "tempo-bounty-hunter": [
+      "Suis la balise",
+      "Change d’époque pour retrouver la trace",
+      "Capture la cible vivante"
+    ],
+    "the-interview": [
+      "Guide la caméra de Lucas",
+      "Garde Mathieu dans le cadre",
+      "Protège les témoins et rapporte les preuves"
+    ],
+    "abyssarium-invocation": [
+      "Pèse les ingrédients et trace le cercle",
+      "Stabilise la manifestation",
+      "Observe ses mutations en cellule"
+    ],
+    "rails-girls-vs-zombie": [
+      "Fais glisser la tourelle",
+      "Répare le réseau à la nuit",
+      "Déclenche Judgment et fais face au réveil"
+    ],
+    "survival-from-the-dead": [
+      "Saute sur le port et fouille",
+      "Attire ou détourne la horde",
+      "Choisis le moment de partir"
+    ],
+    "dead-world": [
+      "Choisis ton départ sur la carte",
+      "Traverse le quartier avec un seul corps",
+      "Garde des réserves pour le retour"
+    ],
+    "sector-zero": [
+      "Règle l’arène et les lasers",
+      "Lis la trame et change de posture",
+      "Tiens jusqu’à la fin du protocole"
+    ],
+    "vrmania": [
+      "Marche dans Tokyo",
+      "Entre jouer dans une salle d’arcade",
+      "Note la trouvaille et passe au jour suivant"
+    ],
+    "space-baby-in-disguise": [
+      "Dirige chaque bras de Martin",
+      "Souris avant que quelqu’un doute",
+      "Termine la journée sans être découvert"
+    ],
+    "iron-crew": [
+      "Lis la carte et observe",
+      "Transmets l’ordre à l’interphone",
+      "Coordonne les postes jusqu’à l’objectif"
+    ],
+    "xeno-tracker": [
+      "Suis la distance de l’écho",
+      "Repère la grille qui vibre",
+      "Scelle le conduit à temps"
+    ],
+    "time-warp": [
+      "Survis à l’ère et bâtis un abri",
+      "Répare un module du vaisseau",
+      "Ouvre l’époque suivante"
+    ],
+    "tchoo-tchoo": [
+      "Observe ce qui est à portée",
+      "Combine les objets",
+      "Provoque la réaction avant l’impact"
+    ],
+    "broken-past": [
+      "Enquête sur un lieu hanté",
+      "Libère les âmes et ranime l’endroit",
+      "Mesure ce que ce geste rapproche"
+    ]
+  }
+}

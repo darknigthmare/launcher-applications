@@ -471,7 +471,10 @@ const trackedWaveIds = new Set([
   "tempo-bounty-hunter",
   "the-interview",
   "abyssarium-invocation",
-  "rails-girls-vs-zombie"
+  "rails-girls-vs-zombie",
+  "time-warp",
+  "tchoo-tchoo",
+  "broken-past"
 ]);
 for (const id of trackedWaveIds) {
   const app = apps.find((entry) => entry?.id === id);
@@ -848,6 +851,24 @@ for (const record of additions.additions) {
   const app = apps.find(item => item.id === record.id);
   assert(trackedWaveIds.has(record.id) && record.source.startsWith(app?.sourceRepository + "/blob/") &&
     app.name === record.name, "provenance de la nouvelle fiche " + record.id);
+}
+const playable = JSON.parse(await readFile(path.join(root, "docs/link-proof/jeux-2027-01-02.json"), "utf8"));
+for (const record of playable.jouables) {
+  const app = apps.find(item => item.id === record.id);
+  assert(app?.link === record.url && app.releaseState === "published" && record.httpStatus === 200 && record.etatVercel === "READY",
+    "adresse publique vérifiée de " + record.id);
+}
+for (const record of playable.enPreparation) {
+  const app = apps.find(item => item.id === record.id);
+  assert(app?.sourceRepository === record.source && app.releaseState === "upcoming", "provenance du jeu en préparation " + record.id);
+}
+const coveredIds = new Set(JSON.parse(await readFile(path.join(root, "assets/native-covers.json"), "utf8")).covers.map(item => item.id));
+for (const app of apps.filter(item => !coveredIds.has(item.id))) {
+  for (const original of [app.illustration, app.presentation].filter(Boolean)) {
+    const thumb = original.replace(/^assets\/(presentations|illustrations)\/(.+)\.\w+$/, "assets/thumbs/$1/$2.webp");
+    assert(thumb !== original && await exists(thumb) && (await stat(path.join(root, thumb))).size < 150_000,
+      "vignette légère présente pour " + app.id + ": " + thumb);
+  }
 }
 const portableGears = combatProof["public-distribution"]["gear-of-wars-combats"];
 assert(createHash("sha256").update(await readFile(path.join(root, portableGears.zip))).digest("hex") === portableGears.zipSha256,
@@ -1635,7 +1656,7 @@ for (const game of upcomingConfig?.games || []) {
 }
 assert(
   configuredUpcomingIds.size === trackedWaveIds.size && [...trackedWaveIds].every((id) => configuredUpcomingIds.has(id)),
-  "la configuration upcoming couvre exactement les dix jeux suivis"
+  "la configuration upcoming couvre exactement les jeux suivis"
 );
 assert(await exists("scripts/sync-upcoming-games.mjs"), "le script de synchronisation upcoming existe");
 assert(await exists(".github/workflows/sync-upcoming-games.yml"), "le workflow de synchronisation upcoming existe");
@@ -1683,7 +1704,7 @@ for (const asset of appShell) {
 assert(appShell.includes("/assets/openai-art-manifest.json"), "le manifeste OpenAI fait partie du shell hors ligne");
 assert(appShell.includes("/assets/illustration-manifest.json"), "la revue des nouvelles illustrations fait partie du shell hors ligne");
 assert(appShellBytes <= 5 * 1024 * 1024, "le préchargement APP_SHELL reste inférieur à 5 Mo");
-assert(serviceWorker.includes('const CACHE_NAME = "launcher-shell-v40"'), "le cache applicatif v1.23 utilise launcher-shell-v40");
+assert(serviceWorker.includes('const CACHE_NAME = "launcher-shell-v41"'), "le cache applicatif v1.24 utilise launcher-shell-v41");
 assert(serviceWorker.includes('const RUNTIME_CACHE = "launcher-media-runtime-v8"'), "le cache média renouvelé utilise launcher-media-runtime-v8");
 assert(serviceWorker.includes("const MAX_RUNTIME_ENTRIES = 120"), "le cache média différé est borné");
 const mediaRuleMatch = serviceWorker.match(/if\s*\((\/(?:\\.|[^/\n])+\/[a-z]*)\.test\(url\.pathname\)\)/);
@@ -1695,7 +1716,7 @@ if (mediaRuleMatch) {
     failures.push(`règle de cache média illisible: ${error.message}`);
   }
 }
-assert(Boolean(mediaRule) && ["previews", "presentations", "screenshots", "illustrations"]
+assert(Boolean(mediaRule) && ["previews", "presentations", "screenshots", "illustrations", "covers", "thumbs"]
   .every((directory) => mediaRule.test(`/assets/${directory}/example.png`)) &&
   !mediaRule.test("/assets/recent-games.js"),
   "les captures et illustrations utilisent le cache média différé");

@@ -115,6 +115,19 @@ try {
    await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
    await verify("apps.find(a=>a.id===selectedId).releaseState==='published' || (details.querySelector('button.primary-button')?.disabled && !details.querySelector('a.primary-button'))", "Upcoming games have no unverified play link: " + id);
  }
+ for (const id of ['survival-from-the-dead','dead-world','sector-zero','vrmania','space-baby-in-disguise','iron-crew','xeno-tracker','tempo-bounty-hunter','rails-girls-vs-zombie']) {
+  await browser.evaluate(`selectApp(${JSON.stringify(id)})`);
+  await verify(`(()=>{const a=apps.find(a=>a.id===${JSON.stringify(id)});const link=details.querySelector('a.primary-button');
+   return link?.textContent==='Jouer' && link.href===new URL(a.link).href && mediaTargets(a)[0]?.url===nativeCovers.get(a.id)?.url
+    && details.querySelector('a[href="/bible.html#${id}"]')!==null;})()`,'New game opens with its native cover and bible entry: '+id);
+ }
+ await browser.evaluate("selectApp('kaiju-rupture')");
+ await browser.waitFor("[...grid.querySelectorAll('.app-image img')].slice(0,3).every(img=>img.complete&&img.naturalWidth)");
+ await verify("[...grid.querySelectorAll('.app-image img')].every(img=>!/\\/assets\\/(presentations|illustrations)\\//.test(img.src))",'Grid cards never load full-size artwork');
+ await verify(`(async()=>{const img=grid.querySelector('.app-image img');const full=img.dataset.full;img.src='/assets/thumbs/absente.webp';
+  for(let i=0;i<50&&img.src!==full;i++)await new Promise(r=>setTimeout(r,50));return img.src===full;})()`,'A missing thumbnail falls back to the original image');
+ await verify(`(async()=>{const html=await(await fetch('/bible.html')).text();const doc=new DOMParser().parseFromString(html,'text/html');
+  return apps.filter(a=>a.category==='Jeux').every(a=>doc.getElementById(a.id)?.querySelectorAll('li').length===3);})()`,'The bible describes every catalogue game');
  await browser.evaluate("selectApp('malaise-party')");
  await verify("details.querySelector('a.primary-button')?.href==='https://malaise-party.vercel.app/' && details.querySelector('a.primary-button').textContent==='Jouer'", "Malaise Party opens without the obsolete SSO link");
  const linkedIds=['diva-pulse','derniere-ligne-zero-repli','fallout-marseille-mistral','parallaxe-protocole-9','massilia-cyberpunk','ragtime-rumble','imperium-march','angel-of-the-dead'];

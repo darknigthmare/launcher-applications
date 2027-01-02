@@ -1,0 +1,111 @@
+{
+  "controle": "2027-01-02",
+  "methode": "Ouverture dans Chromium de chaque adresse publique sans session Vercel, puis correspondance avec le projet et le déploiement de production. Une adresse homonyme appartenant à un tiers n’est jamais retenue.",
+  "limites": "Le contrôle couvre l’ouverture et les premiers écrans. Il ne certifie pas une partie complète. Le dernier déploiement de Sector Zero est en erreur : l’adresse publique sert une version antérieure.",
+  "jouables": [
+    {
+      "id": "survival-from-the-dead",
+      "name": "Survival From The Dead — Massilia",
+      "url": "https://survival-from-the-dead.vercel.app",
+      "httpStatus": 200,
+      "etatVercel": "READY",
+      "projet": "prj_ULFtlFRSJ820VkWJ8XSpPoiDh8Gs",
+      "deploiement": "dpl_R9WDm6MvbHovXPMaYodGrJPNXvLA"
+    },
+    {
+      "id": "dead-world",
+      "name": "Dead World — Le Bruit des vivants",
+      "url": "https://dead-world-one.vercel.app",
+      "httpStatus": 200,
+      "etatVercel": "READY",
+      "projet": "prj_iujmENxKsCfNo3GdezzRf6uO0wJz",
+      "deploiement": "dpl_7wNHoFfePAdfzjtndMHb3ZiKZu7h"
+    },
+    {
+      "id": "sector-zero",
+      "name": "Sector Zero — Laser Survival Protocol",
+      "url": "https://thehive-sector-zero.vercel.app",
+      "httpStatus": 200,
+      "etatVercel": "READY",
+      "projet": "prj_0sZWaXX1ozfIWdCpuwbEdk4BI21w",
+      "deploiement": "dpl_5DoRxmmzgB8xe9coDv9fgeTwZfZV"
+    },
+    {
+      "id": "vrmania",
+      "name": "VRmania — Tokyo Arcade",
+      "url": "https://vrmania.vercel.app",
+      "httpStatus": 200,
+      "etatVercel": "READY",
+      "projet": "prj_2dHt76BcbD0wc91zXZjcUhorBEdC",
+      "deploiement": "dpl_4yp3r7cLBH75VUShJtLyVoKU3V2n"
+    },
+    {
+      "id": "space-baby-in-disguise",
+      "name": "Space Baby in Disguise",
+      "url": "https://space-baby-in-disguise.vercel.app",
+      "httpStatus": 200,
+      "etatVercel": "READY",
+      "projet": "prj_kraDu80ElIqcphRY1ZHSE1KjBPT4",
+      "deploiement": "dpl_Cwj8cx31J1wusLcd7KXe3fEjoAJR"
+    },
+    {
+      "id": "iron-crew",
+      "name": "IRON CREW — Simulateur de blindés",
+      "url": "https://iron-crew-tau.vercel.app",
+      "httpStatus": 200,
+      "etatVercel": "READY",
+      "projet": "prj_Rv219TUlXCXtPeHh8o7gZwK2A9l8",
+      "deploiement": "dpl_7Ge76pxfnwsrw5bpvRkxCoEx7ji4"
+    },
+    {
+      "id": "xeno-tracker",
+      "name": "Xeno Tracker — Poste central",
+      "url": "https://xeno-motions-trackers.vercel.app",
+      "httpStatus": 200,
+      "etatVercel": "READY",
+      "projet": "prj_4z2AIl3dwBEZCCHptzLBt2Pzfuhh",
+      "deploiement": "dpl_CTggP8c1xjzHxx7tGmkzLmHHhmE4"
+    },
+    {
+      "id": "tempo-bounty-hunter",
+      "name": "TempoBountyHunter",
+      "url": "https://tempo-bounty-hunter.vercel.app",
+      "httpStatus": 200,
+      "etatVercel": "READY",
+      "projet": "prj_Ph7dbqYdUQRPhAuDlrZiLKY8o7KR",
+      "deploiement": "dpl_5eovSiMstDbXimCE5hXM3fVdH5W3"
+    },
+    {
+      "id": "rails-girls-vs-zombie",
+      "name": "RailsGirlsVSZombie — DEAD SIEGE",
+      "url": "https://rails-girls-vs-zombie.vercel.app",
+      "httpStatus": 200,
+      "etatVercel": "READY",
+      "projet": "prj_ZPHFXNuK3mzywBe9e5DkLzObMH15",
+      "deploiement": "dpl_3NAtpNYBt8oAmzg3VY5XZvpQ7qGH"
+    }
+  ],
+  "enPreparation": [
+    {
+      "id": "time-warp",
+      "name": "TIME WARP — Echoes of Evolution",
+      "source": "https://github.com/darknigthmare/TimeWarp",
+      "revision": "2554d606b59babd7b14879e89c2ad09503ee6a16",
+      "document": "https://github.com/darknigthmare/TimeWarp/blob/2554d606b59babd7b14879e89c2ad09503ee6a16/docs/GAME_DESIGN.md"
+    },
+    {
+      "id": "tchoo-tchoo",
+      "name": "TCHOO TCHOO — Escape Before Impact",
+      "source": "https://github.com/darknigthmare/TchooTchoo",
+      "revision": "e653a455d441c4af2b8584de93cd0ec115b08791",
+      "document": "https://github.com/darknigthmare/TchooTchoo/blob/e653a455d441c4af2b8584de93cd0ec115b08791/docs/GDD.md"
+    },
+    {
+      "id": "broken-past",
+      "name": "BrokenPast — Subject 666",
+      "source": "https://github.com/darknigthmare/BrokenPast",
+      "revision": "de66ad13ebb3ea82cb802b53009e1d9754af7c52",
+      "document": "https://github.com/darknigthmare/BrokenPast/blob/de66ad13ebb3ea82cb802b53009e1d9754af7c52/README.md"
+    }
+  ]
+}
